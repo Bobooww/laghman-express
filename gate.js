@@ -419,7 +419,103 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
+  /* Catering (2026-10): a nav link and one invitation band before the
+     locations. Both live outside React's tree, so a re-render can only drop
+     them, never break them; catering() puts back whatever is missing. */
+  var CAT = {
+    en: { nav: "Catering", eyebrow: "Catering is open", h: "We bring the whole table.",
+      p: "Hand-pulled laghman, dapanji and plov for 10 to 400 guests. Get an estimate in a minute.", btn: "Order catering" },
+    ru: { nav: "Кейтеринг", eyebrow: "Кейтеринг уже работает", h: "Привезём весь стол.",
+      p: "Лагман ручной тяги, дапанджи и плов на компанию от 10 до 400 гостей. Оценка стоимости за минуту.", btn: "Заказать кейтеринг" },
+    zh: { nav: "宴席外送", eyebrow: "宴席外送 现已开放", h: "整桌宴席，我们送到。",
+      p: "手工拉面、大盘鸡和抓饭，10 至 400 位宾客都能承办。一分钟即可估价。", btn: "预订宴席" }
+  };
+  function catering() {
+    var t = CAT[lang()] || CAT.en, href = BASE + "catering";
+    if (!document.getElementById("lx-cat-css")) {
+      var css = document.createElement("style");
+      css.id = "lx-cat-css";
+      css.textContent =
+        ".lx-catband{position:relative;overflow:hidden;isolation:isolate;color:#10261a;" +
+        "background:linear-gradient(180deg,#8fc0b1 0%,#cfe0c8 48%,#f6e3bb 80%,#ecd6a8 80.2%,#ecd6a8 100%)}" +
+        ".lx-catband__in{width:min(1180px,92vw);margin:0 auto;padding:clamp(3.4rem,7vw,5.4rem) 0 clamp(2.6rem,5vw,3.6rem);" +
+        "display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:end}" +
+        ".lx-catband__eb{display:inline-block;font:700 .72rem/1 'Instrument Sans',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;" +
+        "padding:.45rem .85rem;border-radius:100px;background:rgba(255,250,238,.62);box-shadow:inset 0 0 0 1px rgba(22,48,31,.18)}" +
+        ".lx-catband h2{font-family:Fraunces,'Noto Serif SC','Playfair Display',Georgia,serif;font-weight:600;letter-spacing:-.03em;" +
+        "font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.06;margin:.9rem 0 .8rem;color:#10261a;text-wrap:balance}" +
+        ".lx-catband p{margin:0 0 1.5rem;max-width:38ch;font-size:1.04rem;color:#1d3a29}" +
+        ".lx-catband__btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.55rem;border-radius:100px;background:#16301f;color:#f6f1e4;" +
+        "font:600 .98rem/1 'Instrument Sans',system-ui,sans-serif;text-decoration:none;box-shadow:0 10px 26px -12px rgba(15,36,23,.7);" +
+        "transition:transform .35s cubic-bezier(.19,1,.22,1),background .3s}" +
+        ".lx-catband__btn:hover{background:#1f4029;transform:translateY(-2px)}" +
+        ".lx-catband__btn:focus-visible{outline:2px solid #16301f;outline-offset:3px}" +
+        ".lx-catband__van{width:100%;max-width:520px;justify-self:end;transform:translateX(-46%);opacity:0;" +
+        "transition:transform 1.6s cubic-bezier(.19,1,.22,1),opacity .6s}" +
+        ".lx-catband.in .lx-catband__van{transform:none;opacity:1}" +
+        ".lx-cat-nav{white-space:nowrap}" +
+        "@media(max-width:760px){.lx-catband__in{grid-template-columns:1fr;gap:1.2rem}.lx-catband__van{justify-self:center;max-width:340px}" +
+        ".lx-catband{background:linear-gradient(180deg,#8fc0b1 0%,#cfe0c8 55%,#f6e3bb 86%,#ecd6a8 86.2%)}}" +
+        "@media(prefers-reduced-motion:reduce){.lx-catband__van{transform:none;opacity:1;transition:none}}";
+      document.head.appendChild(css);
+    }
+    [".hdr__nav", ".mnav"].forEach(function (sel) {
+      var host = document.querySelector(sel);
+      if (!host) return;
+      var a = host.querySelector(".lx-cat-nav");
+      if (!a) {
+        a = document.createElement("a");
+        a.className = "lx-cat-nav";
+        a.href = href;
+        var menu = host.querySelector('a[href$="/menu"]');
+        host.insertBefore(a, menu ? menu.nextSibling : null);
+      }
+      if (a.textContent !== t.nav) a.textContent = t.nav;
+    });
+    var where = document.getElementById("where");
+    if (!where || !where.parentNode) return;
+    var band = document.querySelector(".lx-catband");
+    if (!band) {
+      band = document.createElement("section");
+      band.className = "lx-catband";
+      band.setAttribute("aria-labelledby", "lx-cat-h");
+      band.innerHTML = '<div class="lx-catband__in"><div><span class="lx-catband__eb"></span><h2 id="lx-cat-h"></h2><p></p>' +
+        '<a class="lx-catband__btn" href="' + href + '"><span></span><span aria-hidden="true">→</span></a></div>' +
+        '<img class="lx-catband__van" src="' + BASE + 'assets/catering/van.svg" alt="" width="462" height="304" loading="lazy" decoding="async"></div>';
+      where.parentNode.insertBefore(band, where);
+      if (REDUCED || !("IntersectionObserver" in window)) band.classList.add("in");
+      else {
+        var io = new IntersectionObserver(function (es) {
+          if (es[0].isIntersecting) { band.classList.add("in"); io.disconnect(); }
+        }, { rootMargin: "0px 0px -15% 0px" });
+        io.observe(band);
+      }
+    } else if (band.nextElementSibling !== where) {
+      where.parentNode.insertBefore(band, where);
+    }
+    /* write only on change: every write is a mutation the watcher below hears */
+    function put(sel, v) { var el = band.querySelector(sel); if (el && el.textContent !== v) el.textContent = v; }
+    put(".lx-catband__eb", t.eyebrow);
+    put("h2", t.h);
+    put("p", t.p);
+    put(".lx-catband__btn span", t.btn);
+  }
+  function cateringWatch() {
+    catering();
+    /* a language switch re-renders the header; relabel or restore after it */
+    document.addEventListener("click", function (e) {
+      if (e.target && e.target.closest && e.target.closest(".lang")) setTimeout(catering, 60);
+    });
+    if (!("MutationObserver" in window)) return;
+    var pend = null;
+    new MutationObserver(function () {
+      clearTimeout(pend);
+      pend = setTimeout(catering, 150);
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   function boot() {
+    cateringWatch();
     /* the craft section is retired (client 2026-08-22): stop its videos, drop the node */
     /* the NYT section takes the dark cloth; its stylesheet resists a head
        override, so paint it inline where nothing outranks it */
