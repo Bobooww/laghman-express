@@ -236,8 +236,8 @@ img{max-width:100%;display:block}
 .map-tip::after{content:"";position:absolute;left:50%;bottom:-7px;width:14px;height:14px;background:var(--card);transform:translateX(-50%) rotate(45deg)}
 .map-tip b{display:block;font-family:var(--display);font-weight:600;font-size:1.12rem;margin-bottom:.15rem}
 .map-tip span{display:block;color:var(--on-paper2)}
-.map-tip .tip-links{display:flex;gap:1rem;margin-top:.55rem}
-.map-tip a{color:var(--pine);font-weight:600;border-bottom:1px solid currentColor}
+.map-tip .tip-links{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.55rem}
+.map-tip a{color:var(--pine);font-weight:600;border-bottom:1px solid currentColor;white-space:nowrap}
 .map-reset{position:absolute;top:.8rem;right:.8rem;z-index:2;padding:.45rem .85rem;border-radius:100px;background:var(--card);border:1px solid var(--rule);font-size:.8rem;font-weight:600;color:var(--on-paper);box-shadow:0 6px 16px -8px rgba(0,0,0,.3)}
 .map-result{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:baseline;justify-content:space-between;margin-top:.9rem;min-height:2.8rem}
 .map-result p{font-size:.95rem;color:var(--on-paper);max-width:48ch}
