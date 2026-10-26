@@ -139,7 +139,8 @@ img{max-width:100%;display:block}
 .slice-bar b{font-family:var(--display);font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;margin-left:.35rem}
 .slice-bar button{min-height:36px;padding:.4rem .95rem;border-radius:100px;background:var(--cream20);font-size:.85rem;font-weight:600;transition:background .3s var(--ease)}
 .slice-bar button:hover{background:rgba(246,241,228,.26)}
-.table.slicing{touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair}
+/* a vertical swipe still scrolls the page; sideways and diagonal swipes slice */
+.table.slicing{touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:crosshair}
 .table.slicing .menu-card a,.table.slicing .menu-card button{cursor:pointer}
 .menu-card{position:relative;z-index:2;width:min(440px,90vw);rotate:-1.4deg;padding:2.4rem 2.2rem 2.1rem;text-align:center;color:var(--on-paper);
   background:var(--card) radial-gradient(120% 80% at 50% 0%,#fffdf6 0%,var(--card) 60%,#f1e8d4 100%);
@@ -1092,7 +1093,7 @@ var SHEET="assets/catering/game-food.webp", sheet=null, gamePlayed=false;
 function wantGame(){
   if(gamePlayed||reduce||!$("#slice")||location.hash||scrollY>40)return false;
   try{if(sessionStorage.getItem("lx_sliced"))return false}catch(e){}
-  if(!sheet){sheet=new Image();sheet.decoding="async";sheet.src=SHEET}
+  if(!sheet){sheet=new Image();sheet.decoding="async";sheet.onerror=function(){sheet.failed=true};sheet.src=SHEET}
   return true;
 }
 function game(tl){
@@ -1103,10 +1104,12 @@ function game(tl){
   /* the picture may still be on its way: give it a moment, otherwise just serve the food */
   if(!sheet||!sheet.complete||!sheet.naturalWidth){
     var waited=0,poll=setInterval(function(){waited+=100;
-      if(sheet&&sheet.complete&&sheet.naturalWidth){clearInterval(poll);start()}else if(waited>=1500){clearInterval(poll);tl.play()}},100);
+      if(sheet&&sheet.complete&&sheet.naturalWidth){clearInterval(poll);start()}else if(waited>=1500||sheet.failed){clearInterval(poll);tl.play()}},100);
   }else start();
 
   function start(){
+    /* they have already scrolled on: no game, just the table */
+    if(scrollY>table.offsetHeight*.35){tl.play();return}
     root.hidden=false;table.classList.add("slicing");fit();
     $("#sliceN").textContent="0 / "+NEED;
     gsap.fromTo(bar,{y:-14,autoAlpha:0},{y:0,autoAlpha:1,duration:.6,ease:"expo.out"});
