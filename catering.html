@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="index, follow">
 <title>Catering | Laghman Express, Brooklyn</title>
-<meta name="description" content="Laghman Express catering for 10 to 400 guests: hand-pulled laghman, dapanji, plov, manty and samsa, delivered and set up across Brooklyn. Get an instant estimate.">
+<meta name="description" content="Laghman Express catering for 10 to 400 guests: hand-pulled laghman, dapanji, plov, manty and samsa from our Brooklyn kitchens. See the menus and price your event in a minute.">
 <link rel="canonical" href="https://laghmanexpress.com/catering">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Laghman Express">
 <meta property="og:title" content="Catering | Laghman Express">
-<meta property="og:description" content="We bring the whole table. Hand-pulled laghman, dapanji and plov for 10 to 400 guests, delivered and set up.">
+<meta property="og:description" content="Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our Brooklyn kitchens.">
 <meta property="og:url" content="https://laghmanexpress.com/catering">
 <meta property="og:image" content="https://laghmanexpress.com/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,41 +25,46 @@
 <link rel="icon" href="assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<script>/* hide the arrival until GSAP builds it; give up after 3 s so nothing stays hidden */
+<script>/* hide the table-setting until GSAP builds it; give up after 3 s so nothing stays hidden */
 (function(d){if(!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("motion");setTimeout(function(){d.classList.remove("motion")},3000)})(document.documentElement);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://laghman-orders.onrender.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Instrument+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","serviceType":"Catering","name":"Laghman Express Catering","areaServed":{"@type":"City","name":"Brooklyn, NY"},"provider":{"@type":"Restaurant","name":"Laghman Express","url":"https://laghmanexpress.com/","servesCuisine":["Central Asian","Uyghur","Halal"],"telephone":"+1-718-232-0525"},"url":"https://laghmanexpress.com/catering"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the minimum order?","acceptedAnswer":{"@type":"Answer","text":"10 guests. For smaller groups, order online for pickup or delivery."}},{"@type":"Question","name":"Is the food halal?","acceptedAnswer":{"@type":"Answer","text":"Our menu is halal."}},{"@type":"Question","name":"Where do you cater?","acceptedAnswer":{"@type":"Answer","text":"We cook in Brooklyn: Bensonhurst, Gravesend and Sheepshead Bay. Send the address and we will confirm delivery."}},{"@type":"Question","name":"How do we pay?","acceptedAnswer":{"@type":"Answer","text":"The manager confirms the final price and how to pay. Nothing is charged when you send the request."}}]}]}</script>
+<link rel="preload" as="image" href="assets/catering/ikat.webp" type="image/webp">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","serviceType":"Catering","name":"Laghman Express Catering","areaServed":{"@type":"City","name":"Brooklyn, NY"},"provider":{"@type":"Restaurant","name":"Laghman Express","url":"https://laghmanexpress.com/","servesCuisine":["Central Asian","Uyghur","Halal"],"telephone":"+1-718-232-0525"},"url":"https://laghmanexpress.com/catering"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the smallest order?","acceptedAnswer":{"@type":"Answer","text":"10 guests. For fewer people, order online for pickup or delivery."}},{"@type":"Question","name":"Is the food halal?","acceptedAnswer":{"@type":"Answer","text":"Our menu is halal."}},{"@type":"Question","name":"How do we pay?","acceptedAnswer":{"@type":"Answer","text":"The manager confirms the final price and how to pay. Nothing is charged when you send the request."}}]}]}</script>
 <style>
 :root{
-  --ink:#0b120e; --ink2:#111b14; --ink3:#16231a; --pine:#16301f; --pined:#0f2417;
-  --paper:#f7f2e6; --cream:#f6f1e4;
-  --cream70:rgba(246,241,228,.72); --cream55:rgba(246,241,228,.58); --cream20:rgba(246,241,228,.16);
-  --gold:#e0b25c; --golds:#f0d49a; --gold-ink:#8a6420; --copper:#cb8f52;
-  --sky1:#8fc0b1; --sky2:#cfe0c8;
-  --ease:cubic-bezier(.19,1,.22,1);
-  --display:"Fraunces","Noto Serif SC","Playfair Display",Georgia,serif;
+  --ink:#0b120e; --ink2:#111b14; --pine:#16301f; --pined:#0f2417;
+  --paper:#f3ead8; --paper2:#eadfc6; --card:#fbf6ea;
+  --on-paper:#1b2a20; --on-paper2:#55645a; --rule:rgba(27,42,32,.18);
+  --cream:#f6f1e4; --cream70:rgba(246,241,228,.72); --cream55:rgba(246,241,228,.58); --cream20:rgba(246,241,228,.16);
+  --gold:#e0b25c; --golds:#f0d49a; --gold-ink:#8a6420; --copper:#a8653a;
+  --ease:cubic-bezier(.19,1,.22,1); --ease-soft:cubic-bezier(.32,.72,0,1);
+  --display:"Fraunces","Playfair Display","Noto Serif SC",Georgia,serif;
   --sans:"Instrument Sans",system-ui,sans-serif;
-  --r:16px;
+  --plate-shadow:drop-shadow(0 22px 26px rgba(3,8,5,.5)) drop-shadow(0 4px 6px rgba(3,8,5,.4));
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:rgba(224,178,92,.38) var(--ink)}
 body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);line-height:1.55;overflow-x:clip}
+/* one fixed sheet of grain over everything: the page reads as printed matter */
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 ::selection{background:var(--gold);color:#22160a}
-h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.025em;margin:0;line-height:1.08;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.025em;margin:0;line-height:1.06;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
-:lang(zh-CN) h1,:lang(zh-CN) h2,:lang(zh-CN) h3{letter-spacing:0;line-height:1.22}
+:lang(zh-CN) h1,:lang(zh-CN) h2,:lang(zh-CN) h3{letter-spacing:0;line-height:1.2}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 img{max-width:100%;display:block}
 .shell{width:min(1180px,92vw);margin-inline:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.smallcaps{font-size:.7rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase}
 
-/* header: identical rhythm to /menu so the site reads as one place */
+/* header: identical to /menu so the site reads as one place */
 .hdr{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:.8rem;
   padding:max(.7rem,env(safe-area-inset-top)) max(4vw,env(safe-area-inset-right)) .7rem max(4vw,env(safe-area-inset-left));
   background:rgba(11,18,14,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(224,178,92,.2)}
@@ -72,239 +77,246 @@ img{max-width:100%;display:block}
 .lang button{padding:.45rem .65rem;border-radius:100px;font-size:.72rem;font-weight:700;color:var(--cream55);min-width:40px;min-height:34px}
 .lang button.on{background:var(--gold);color:#22160a}
 
-/* buttons: gold on dark surfaces, pine on the sky. One pill shape everywhere. */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.9rem 1.55rem;border-radius:100px;
-  font-weight:600;font-size:.98rem;white-space:nowrap;background:var(--gold);color:#22160a;min-height:48px;
-  transition:transform .35s var(--ease),background .3s var(--ease),box-shadow .35s var(--ease)}
-.btn:hover{background:var(--golds);transform:translateY(-2px)}
-.btn:active{transform:scale(.97)}
-.btn.sm{padding:.5rem 1rem;font-size:.85rem;min-height:38px}
-.btn.pine{background:var(--pine);color:var(--cream);box-shadow:0 10px 26px -12px rgba(15,36,23,.7)}
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:.55rem .55rem .55rem 1.35rem;border-radius:100px;min-height:50px;
+  font-weight:600;font-size:.98rem;white-space:nowrap;background:var(--gold);color:#22160a;
+  transition:transform .5s var(--ease-soft),background .3s var(--ease)}
+.btn i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(34,22,10,.12);font-style:normal;
+  transition:transform .5s var(--ease-soft)}
+.btn:hover{background:var(--golds)}
+.btn:hover i{transform:translateX(3px)}
+.btn:active{transform:scale(.98)}
+.btn.pine{background:var(--pine);color:var(--cream)}
+.btn.pine i{background:rgba(246,241,228,.14)}
 .btn.pine:hover{background:#1f4029}
-.btn.ghost{background:transparent;color:var(--pine);box-shadow:inset 0 0 0 1.5px rgba(22,48,31,.55)}
-.btn.ghost:hover{background:rgba(22,48,31,.08)}
+.btn.sm{min-height:40px;font-size:.88rem;padding:.4rem .4rem .4rem 1rem}
+.btn.sm i{width:30px;height:30px}
 .btn[disabled]{opacity:.55;pointer-events:none}
-.btn .arr{transition:transform .35s var(--ease)}
-.btn:hover .arr{transform:translateX(3px)}
 
-/* ── HERO: the storybook scene ─────────────────────────────── */
-.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,var(--sky1),var(--sky2) 46%,#f6e3bb 70%,#eccf9d);
-  min-height:max(660px,min(calc(100svh - 56px),940px));color:var(--pine)}
-.scene{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1}
-.hero-in{position:relative;padding-top:clamp(2.2rem,7vh,5rem);padding-bottom:2rem;max-width:min(1180px,92vw)}
-.hero-copy{max-width:min(36rem,48vw)}
-.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--pine);padding:.42rem .85rem;border-radius:100px;background:rgba(255,250,238,.62);box-shadow:inset 0 0 0 1px rgba(22,48,31,.18)}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:#2f8a55;box-shadow:0 0 0 4px rgba(47,138,85,.18)}
-.hero h1{font-size:clamp(2.2rem,min(5vw,8.4vh),4.2rem);margin:.9rem 0 .9rem;letter-spacing:-.035em;color:#10261a}
-.hero .sub{font-size:clamp(1.02rem,1.4vw,1.16rem);color:#1d3a29;max-width:34ch;font-weight:500}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
-.motion .hero-copy>*,.motion #van,.motion #dishes,.motion #cloth,.motion #clouds,.motion #far,.motion #bridge,.motion #birds{opacity:0}
+/* ── THE TABLE ─────────────────────────────────────────────
+   Seen from above: dark table, an ikat runner across it, real plates
+   from the restaurant's own photographs, and the menu card in the middle. */
+.table{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;
+  min-height:max(640px,min(calc(100svh - 56px),920px));padding:4rem 0;
+  background:#0d1510 radial-gradient(120% 90% at 50% 40%,#16211a 0%,#0b120e 70%)}
+.cloth{position:absolute;left:-2%;right:-2%;top:13%;bottom:13%;z-index:-1;
+  background:#173322 url("assets/catering/ikat.webp") center/460px 690px repeat;
+  box-shadow:0 26px 50px -18px rgba(0,0,0,.75),0 -10px 30px -16px rgba(0,0,0,.6)}
+/* the fringe, top and bottom */
+.cloth::before,.cloth::after{content:"";position:absolute;left:0;right:0;height:14px;opacity:.75;
+  background:repeating-linear-gradient(90deg,#d9c79f 0 2px,transparent 2px 6px)}
+.cloth::before{top:-12px}
+.cloth::after{bottom:-12px}
+.cloth-hem{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(#b98f48,#b98f48) top/100% 8px no-repeat,linear-gradient(#b98f48,#b98f48) bottom/100% 8px no-repeat,
+    linear-gradient(180deg,rgba(0,0,0,.28),transparent 18%,transparent 82%,rgba(0,0,0,.32)),
+    radial-gradient(60% 75% at 50% 50%,rgba(8,14,10,.34),rgba(8,14,10,.12) 70%,rgba(8,14,10,.3))}
+/* light falls off toward the edges of the table, as in a photograph */
+.table::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:radial-gradient(85% 75% at 50% 48%,transparent 55%,rgba(5,9,7,.55) 100%)}
+.cloth-roll{position:absolute;top:-4%;bottom:-4%;left:0;width:34px;border-radius:17px;opacity:0;
+  background:linear-gradient(90deg,#0f2417,#2f5a41 35%,#c99a46 50%,#2f5a41 65%,#0f2417);
+  box-shadow:12px 0 22px rgba(0,0,0,.55)}
+.dish{position:absolute;z-index:1;height:auto;filter:var(--plate-shadow);user-select:none;-webkit-user-drag:none}
+.d-laghman{width:clamp(300px,31vw,480px);left:3vw;top:7%;rotate:-8deg}
+.d-noodles{width:clamp(290px,29vw,450px);right:2vw;top:2%;rotate:14deg}
+.d-dapanji{width:clamp(260px,27vw,420px);right:15vw;bottom:2%;rotate:-7deg}
+.d-tomatoes{width:clamp(110px,10vw,160px);left:27vw;bottom:3%;rotate:22deg}
+.d-spoon{width:clamp(78px,6.5vw,110px);left:3vw;bottom:5%;rotate:-28deg}
+
+.menu-card{position:relative;z-index:2;width:min(440px,90vw);rotate:-1.4deg;padding:2.4rem 2.2rem 2.1rem;text-align:center;color:var(--on-paper);
+  background:var(--card) radial-gradient(120% 80% at 50% 0%,#fffdf6 0%,var(--card) 60%,#f1e8d4 100%);
+  box-shadow:0 2px 0 rgba(0,0,0,.04),0 30px 60px -24px rgba(3,8,5,.85),0 10px 18px -10px rgba(3,8,5,.6)}
+.menu-card::before,.menu-card::after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(138,100,32,.5)}
+.menu-card::before{inset:10px}
+.menu-card::after{inset:14px;border-width:.5px;border-color:rgba(138,100,32,.32)}
+.mc-mark{width:46px;height:auto;margin:0 auto .7rem}
+.mc-brand{color:var(--gold-ink)}
+.menu-card h1{font-size:clamp(3.2rem,6.2vw,5.2rem);letter-spacing:-.045em;margin:.35rem 0 .2rem;color:#10261a}
+:lang(ru) .menu-card h1{font-size:clamp(2.8rem,5.4vw,4.4rem)}
+.mc-orn{display:flex;align-items:center;gap:.7rem;justify-content:center;margin:.6rem auto 1rem;width:62%;color:var(--gold-ink)}
+.mc-orn::before,.mc-orn::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
+.mc-orn span{width:7px;height:7px;transform:rotate(45deg);background:currentColor}
+.mc-sub{font-size:1rem;color:#3d4b40;max-width:32ch;margin:0 auto}
+.mc-actions{display:flex;flex-direction:column;align-items:center;gap:.7rem;margin-top:1.5rem}
+.mc-phone{font-size:.88rem;color:var(--on-paper2);border-bottom:1px solid var(--rule);padding-bottom:1px}
+.mc-phone:hover{color:var(--on-paper)}
 @media(max-width:760px){
-  /* the copy sits on its own strip of sky; its last colour is the scene's sky at y=324 */
-  .hero{min-height:0;display:flex;flex-direction:column;background:#ecd6a8}
-  .hero-sky{background:linear-gradient(180deg,var(--sky1),#c3dac4)}
-  .hero-in{padding-top:1.6rem;padding-bottom:.2rem}
-  .hero-copy{max-width:none}
-  .hero h1{font-size:clamp(2.2rem,10vw,3.1rem);margin:.75rem 0 .7rem}
-  .hero .sub{font-size:1rem}
-  .hero .ctas{margin-top:1.2rem;gap:.5rem;flex-wrap:nowrap}
-  .hero .ctas .btn{padding:.8rem 1.05rem;font-size:.93rem}
-  .scene{position:relative;inset:auto;height:auto;aspect-ratio:1/.92;z-index:0;margin-top:-1px}
+  .table{min-height:0;padding:7.5rem 0 8.5rem}
+  .cloth{top:7%;bottom:7%;background-size:420px 630px}
+  .d-laghman{width:64vw;left:-20vw;top:-4%}
+  .d-noodles{width:62vw;right:-22vw;bottom:-6%;top:auto}
+  .d-dapanji{width:46vw;right:-8vw;top:-2%;bottom:auto}
+  .d-tomatoes{width:26vw;left:4vw;bottom:-2%}
+  .d-spoon{display:none}
+  .menu-card{padding:2rem 1.5rem 1.8rem}
 }
 
-/* ── shared section rhythm ─────────────────────────────────── */
-.sec{padding:clamp(4.2rem,9vw,7.5rem) 0;position:relative}
-.sec h2{font-size:clamp(2rem,4.4vw,3.1rem)}
-.lede{color:var(--cream70);margin-top:1rem;max-width:52ch;font-size:1.05rem}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.rv.in{opacity:1;transform:none}
+/* ── PRESS (paper) ─────────────────────────────────────── */
+.paper{background:var(--paper);color:var(--on-paper)}
+.press{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.press-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.press-lead{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,3.3vw,2.75rem);line-height:1.18;letter-spacing:-.02em;color:#10261a}
+.press-lead b{font-weight:600;color:var(--gold-ink)}
+.press-lead a{border-bottom:2px solid rgba(138,100,32,.55);transition:border-color .3s var(--ease)}
+.press-lead a:hover{border-color:var(--gold-ink)}
+.press-notes{display:grid;border-top:1px solid var(--rule)}
+.press-notes div{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.press-notes b{font-family:var(--display);font-weight:600;font-size:1.15rem}
+.press-notes span{color:var(--on-paper2);font-size:.92rem}
+.press-quote{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;margin:clamp(1rem,3vw,2rem) 0 0;padding-top:1.4rem;border-top:1px solid var(--rule)}
+.press-quote q{font-family:var(--display);font-size:clamp(1.15rem,1.9vw,1.4rem);quotes:"\201C" "\201D"}
+.press-quote cite{font-style:normal;color:var(--on-paper2);font-size:.88rem}
+@media(max-width:860px){.press-grid{grid-template-columns:1fr}}
 
-/* ── PROOF ─────────────────────────────────────────────────── */
-.proof{background:var(--ink);border-bottom:1px solid rgba(224,178,92,.14);padding:clamp(3rem,6vw,4.6rem) 0}
-.facts{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem)}
-.fact{padding-top:1.1rem;border-top:1px solid rgba(224,178,92,.35)}
-.fact b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(2rem,3.6vw,2.9rem);line-height:1;color:var(--golds);letter-spacing:-.03em}
-.fact p{margin-top:.75rem;color:var(--cream70);font-size:.93rem;max-width:30ch}
-.fact .yrs{display:flex;gap:.4rem;margin-top:.8rem;flex-wrap:wrap}
-.fact .yrs a{font-size:.78rem;font-weight:600;padding:.32rem .7rem;border-radius:100px;box-shadow:inset 0 0 0 1px rgba(224,178,92,.45);color:var(--golds);transition:background .3s var(--ease)}
-.fact .yrs a:hover{background:rgba(224,178,92,.14)}
-.quote{margin-top:clamp(2.2rem,4vw,3rem);display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;color:var(--cream70)}
-.quote q{font-family:var(--display);font-size:clamp(1.15rem,2vw,1.45rem);color:var(--cream);quotes:"\201C" "\201D"}
-.quote span{font-size:.88rem}
-@media(max-width:900px){.facts{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.facts{grid-template-columns:1fr}}
+/* ── PRINTED SHEETS on the dark table ──────────────────── */
+.on-table{padding:clamp(4.5rem,9vw,7.5rem) 0;background:#0d1510 radial-gradient(90% 70% at 50% 20%,#141f18,#0b120e 70%)}
+.sheet{position:relative;background:var(--card) linear-gradient(180deg,#fffdf6,var(--card) 30%,#f2e9d6);color:var(--on-paper);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.9),0 12px 24px -12px rgba(0,0,0,.6);padding:clamp(1.6rem,3.6vw,3rem)}
+.sheet-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:1.1rem;border-bottom:2px solid var(--on-paper)}
+.sheet-head h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.035em;color:#10261a}
+.sheet-head .smallcaps{color:var(--gold-ink);display:block;margin-bottom:.45rem}
+.sheet-head p{color:var(--on-paper2);font-size:.9rem;max-width:34ch}
 
-/* ── PACKAGES: one large suggestion, two companions ────────── */
-.pk-grid{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto auto;gap:1.2rem;margin-top:clamp(2.2rem,4vw,3.2rem)}
-.pk{position:relative;display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:var(--ink2);
-  box-shadow:inset 0 0 0 1px var(--cream20),0 24px 48px -32px rgba(0,0,0,.8);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
-.pk.main{grid-row:1/span 2}
-@media(hover:hover){.pk:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px rgba(224,178,92,.5),0 30px 60px -30px rgba(0,0,0,.85)}}
-.pk figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#16211a}
-.pk.main figure{aspect-ratio:auto;flex:1;min-height:300px}
-.pk figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-@media(hover:hover){.pk:hover figure img{transform:scale(1.04)}}
-.pk .body{padding:1.25rem 1.3rem 1.35rem;display:flex;flex-direction:column;gap:.55rem}
-.pk .top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
-.pk h3{font-size:clamp(1.4rem,2.2vw,1.85rem)}
-.pk .from{color:var(--golds);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pk .for{color:var(--cream55);font-size:.92rem}
-.pk ul{list-style:none;margin:.3rem 0 .4rem;padding:0;display:grid;gap:.35rem}
-.pk li{position:relative;padding-left:1.15rem;color:var(--cream70);font-size:.93rem}
-.pk li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:2px;transform:rotate(45deg);background:var(--copper)}
-.pk .pick{align-self:flex-start;margin-top:.3rem}
-.pk .badge{position:absolute;top:1rem;left:1rem;z-index:2;font-size:.74rem;font-weight:700;padding:.38rem .8rem;border-radius:100px;background:var(--gold);color:#22160a}
-@media(max-width:860px){.pk-grid{grid-template-columns:1fr}.pk.main{grid-row:auto}.pk.main figure{min-height:0;aspect-ratio:16/10}}
-
-/* ── ROAD: how it works ───────────────────────────────────── */
-.road-sec{background:linear-gradient(180deg,var(--ink),#0d1811 50%,var(--ink));overflow:hidden}
-.road-wrap{position:relative;margin-top:clamp(2rem,4vw,3rem)}
-.road{width:100%;height:auto;display:block;overflow:visible}
-.road-v{display:none}
-.mini-van{position:absolute;left:0;top:0;width:88px;height:44px;pointer-events:none;z-index:2;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
-.mini-van svg{display:block;overflow:visible}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin:1.2rem 0 0;padding:0;list-style:none}
-.step{opacity:.42;transition:opacity .6s var(--ease),transform .6s var(--ease)}
-.step.on{opacity:1}
-.step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-size:.8rem;font-weight:700;
-  background:rgba(224,178,92,.14);color:var(--golds);box-shadow:inset 0 0 0 1px rgba(224,178,92,.4);margin-bottom:.7rem}
-.step.on .n{background:var(--gold);color:#22160a}
-.step h3{font-size:1.25rem}
-.step p{color:var(--cream70);font-size:.93rem;margin-top:.45rem;max-width:28ch}
-@media(max-width:760px){
-  .road{display:none}
-  .road-wrap{display:grid;grid-template-columns:64px 1fr;gap:0 .8rem}
-  .road-v{display:block;width:64px;height:100%;overflow:visible}
-  .mini-van{width:58px;height:29px}.mini-van svg{width:58px;height:29px}
-  .steps{grid-template-columns:1fr;gap:2.4rem;margin-top:0;padding:1rem 0}
-  .step{min-height:120px}
+/* the menus, set like the restaurant's own card */
+/* equal padding on every column, the outer two pulled flush by the negative margin */
+.ms-cols{display:grid;grid-template-columns:repeat(3,1fr);margin:0 -1.5rem}
+.ms-col{position:relative;padding:1.6rem 1.5rem 1.4rem;display:flex;flex-direction:column}
+.ms-col+.ms-col{border-left:1px solid var(--rule)}
+.ms-col figure{margin:0 0 1.1rem;aspect-ratio:4/3;overflow:hidden;background:#d9ceb5}
+.ms-col figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+@media(hover:hover){.ms-col:hover figure img{transform:scale(1.04)}}
+.ms-col h3{font-size:clamp(1.45rem,2.3vw,1.9rem);color:#10261a}
+.ms-for{color:var(--on-paper2);font-size:.9rem;margin:.3rem 0 .9rem}
+.ms-col ul{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.42rem}
+.ms-col li{font-size:.93rem;padding-left:1rem;position:relative}
+.ms-col li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;transform:rotate(45deg);background:var(--copper)}
+.ms-price{margin-top:auto;display:flex;align-items:baseline;gap:.4rem;padding-top:1rem;border-top:1px dashed var(--rule)}
+.ms-price b{font-family:var(--display);font-size:1.9rem;font-weight:600;color:#10261a;font-variant-numeric:tabular-nums}
+.ms-price span{color:var(--on-paper2);font-size:.85rem}
+.ms-pick{align-self:flex-start;margin-top:.9rem;font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.ms-pick:hover{color:var(--gold-ink)}
+.stamp{position:absolute;top:2.4rem;right:2.2rem;z-index:1;rotate:9deg;padding:.4rem .7rem;border:2px solid #9b3b2a;color:#9b3b2a;background:rgba(251,246,234,.86);
+  font:700 .68rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;border-radius:4px}
+@media(max-width:860px){
+  .ms-cols{grid-template-columns:1fr;margin:0}
+  .ms-col{padding:1.6rem 0}
+  .ms-col+.ms-col{border-left:0;border-top:1px solid var(--rule)}
+  .stamp{right:.8rem;top:2.4rem}
 }
 
-/* ── PLATES rail ──────────────────────────────────────────── */
-.rail{--edge:calc((100vw - min(1180px,92vw))/2);display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,26vw,320px);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;
-  scroll-padding-inline:var(--edge);padding:clamp(1.8rem,3vw,2.4rem) var(--edge) 1rem;margin-top:.4rem;scrollbar-width:none;overscroll-behavior-x:contain}
-.rail::-webkit-scrollbar{display:none}
-.plate{scroll-snap-align:start;margin:0}
-.plate .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#16211a}
-.plate:nth-child(even) .ph{aspect-ratio:4/4.4;margin-top:2.2rem}
-.plate img{width:100%;height:100%;object-fit:cover}
-.plate figcaption{margin-top:.7rem;font-family:var(--display);font-size:1.08rem}
-.plate figcaption small{display:block;font-family:var(--sans);color:var(--cream55);font-size:.82rem;margin-top:.15rem}
-.rail-nav{display:flex;gap:.5rem;justify-content:flex-end}
-.rail-nav button{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--cream20);color:var(--cream);transition:background .3s var(--ease)}
-.rail-nav button:hover{background:var(--cream20)}
-.plates-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap}
+/* ── WHERE IT COMES FROM (paper + map) ─────────────────── */
+.where{padding:clamp(4.5rem,9vw,7.5rem) 0;overflow:hidden}
+.where-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.where h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.035em;color:#10261a}
+.where-intro{color:var(--on-paper2);margin-top:.8rem;max-width:40ch}
+.steps{list-style:none;margin:1.8rem 0 0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:.85rem 0 .85rem 2.4rem;border-top:1px solid var(--rule);opacity:.45;transition:opacity .6s var(--ease)}
+.steps li.on{opacity:1}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.95rem;font:600 1.05rem/1 var(--display);color:var(--gold-ink)}
+.steps b{font-weight:600}
+.steps span{display:block;color:var(--on-paper2);font-size:.92rem}
+.kitchens{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.5rem;font-size:.88rem;color:var(--on-paper2)}
+.kitchens b{color:var(--on-paper);font-weight:600}
+.kitchens a{border-bottom:1px solid var(--rule)}
+.map{margin:0;position:relative}
+.map svg{width:100%;height:auto;display:block;overflow:visible}
+.map figcaption{font-size:.78rem;color:var(--on-paper2);margin-top:.5rem}
+@media(max-width:860px){.where-grid{grid-template-columns:1fr}.map{order:-1}}
 
-/* ── ESTIMATOR ────────────────────────────────────────────── */
-.est{background:radial-gradient(1200px 600px at 85% 0%,rgba(224,178,92,.08),transparent 60%),var(--ink)}
-.est-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3.4rem);margin-top:clamp(2rem,4vw,3rem);align-items:start}
+/* ── ORDER SHEET ───────────────────────────────────────── */
+.os-grid{display:grid;grid-template-columns:1.1fr .9fr}
+.os-event{padding:1.6rem 2rem 0 0;border:0;margin:0;min-width:0}
+.os-side{padding:1.6rem 0 0 2rem;border-left:1px solid var(--rule)}
+.os-label{display:block;font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.7rem}
 .field{margin-bottom:1.7rem}
-.field>label,.field>.lab{display:block;font-weight:600;font-size:.95rem;margin-bottom:.65rem}
-.field .help{color:var(--cream55);font-size:.85rem;margin-top:.45rem}
-.guests{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
-.stepper{display:inline-flex;align-items:center;border-radius:100px;box-shadow:inset 0 0 0 1px var(--cream20);background:var(--ink2)}
-.stepper button{width:48px;height:48px;font-size:1.3rem;color:var(--golds);border-radius:50%}
-.stepper button:hover{background:var(--cream20)}
-.stepper input{width:4.2ch;background:transparent;border:0;color:var(--cream);font:600 1.5rem/1 var(--display);text-align:center;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
+.guests{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.stepper{display:inline-flex;align-items:center;border-bottom:2px solid var(--on-paper)}
+.stepper button{width:44px;height:48px;font-size:1.4rem;color:var(--pine)}
+.stepper input{width:3.4ch;background:transparent;border:0;color:#10261a;font:600 2.1rem/1 var(--display);text-align:center;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
 .stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-input[type=range]{flex:1;min-width:180px;accent-color:var(--gold);height:30px}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chip{padding:.62rem 1rem;border-radius:100px;box-shadow:inset 0 0 0 1px var(--cream20);font-size:.9rem;color:var(--cream70);min-height:44px;
-  transition:background .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease)}
-.chip:hover{color:var(--cream);box-shadow:inset 0 0 0 1px rgba(224,178,92,.5)}
-.chip[aria-pressed=true]{background:var(--paper);color:var(--pined);box-shadow:none;font-weight:600}
-.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
-.seg button{text-align:left;padding:.8rem .9rem;border-radius:12px;box-shadow:inset 0 0 0 1px var(--cream20);background:var(--ink2);min-height:64px;
-  transition:box-shadow .3s var(--ease),background .3s var(--ease)}
-.seg button b{display:block;font-size:.93rem}
-.seg button span{display:block;font-size:.78rem;color:var(--cream55);margin-top:.15rem}
-.seg button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--gold);background:#17251b}
-.seg button[aria-pressed=true] span{color:var(--cream70)}
-@media(max-width:520px){.seg{grid-template-columns:1fr}}
-.inp,textarea.inp{width:100%;background:var(--ink2);color:var(--cream);border:0;border-radius:12px;padding:.85rem 1rem;font:inherit;font-size:1rem;
-  box-shadow:inset 0 0 0 1px rgba(246,241,228,.24);transition:box-shadow .3s var(--ease);min-height:50px}
-.inp::placeholder{color:rgba(246,241,228,.5)}
-.inp:focus{outline:none;box-shadow:inset 0 0 0 2px var(--gold)}
-textarea.inp{min-height:96px;resize:vertical}
-input[type=date].inp,input[type=time].inp{color-scheme:dark}
-.suggest{margin-top:.7rem}
-.btn.line{background:transparent;color:var(--golds);box-shadow:inset 0 0 0 1.5px rgba(224,178,92,.6)}
-.btn.line:hover{background:rgba(224,178,92,.12)}
-
-/* receipt: paper card, the one light object on the dark page */
-.receipt{position:sticky;top:84px;background:var(--paper);color:#1c2a20;border-radius:var(--r);padding:1.6rem 1.5rem 1.4rem;
-  box-shadow:0 30px 70px -36px rgba(0,0,0,.9);overflow:hidden}
-.receipt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;
-  background:radial-gradient(circle at 8px -2px,var(--ink) 7px,transparent 7.5px) 0 0/16px 10px repeat-x}
-.receipt h3{font-size:1.1rem;font-family:var(--sans);font-weight:700;letter-spacing:.02em;color:var(--gold-ink)}
-.total{font-family:var(--display);font-weight:600;font-size:clamp(2.1rem,4.2vw,3rem);letter-spacing:-.03em;margin:.4rem 0 .2rem;font-variant-numeric:tabular-nums;color:#10261a;line-height:1.05}
-.total .to{font:600 .46em/1 var(--sans);letter-spacing:0;color:#4a5a4e;margin-left:.3em;white-space:nowrap}
-.pp{color:#4a5a4e;font-size:.92rem}
-/* phones: the receipt sits below the form, so the running total rides along at the bottom */
-.estbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem max(4vw,env(safe-area-inset-right)) calc(.7rem + env(safe-area-inset-bottom)) max(4vw,env(safe-area-inset-left));background:rgba(11,18,14,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(224,178,92,.25);transform:translateY(110%);transition:transform .5s var(--ease)}
+input[type=range]{flex:1;min-width:160px;accent-color:var(--pine);height:30px}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{padding:.55rem .95rem;border-radius:100px;border:1px solid var(--rule);font-size:.9rem;color:var(--on-paper);min-height:42px;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.chip:hover{border-color:var(--on-paper)}
+.chip[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:var(--cream)}
+.rows{display:grid;border-top:1px solid var(--rule)}
+.rows button{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:.8rem;text-align:left;padding:.8rem 0;border-bottom:1px solid var(--rule);min-height:56px}
+.rows button::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid var(--on-paper);box-shadow:inset 0 0 0 3px var(--card);transition:background .3s var(--ease)}
+.rows button[aria-pressed=true]::before{background:var(--pine)}
+.rows b{display:block;font-weight:600}
+.rows span{display:block;color:var(--on-paper2);font-size:.84rem}
+.rows em{font-style:normal;color:var(--on-paper2);font-size:.86rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.inp,textarea.inp{width:100%;background:transparent;color:var(--on-paper);border:0;border-bottom:1.5px solid rgba(27,42,32,.4);border-radius:0;
+  padding:.65rem 0;font:inherit;font-size:1rem;min-height:46px;transition:border-color .3s var(--ease)}
+.inp::placeholder{color:rgba(27,42,32,.48)}
+.inp:focus{outline:none;border-color:var(--pine);box-shadow:0 1.5px 0 var(--pine)}
+textarea.inp{min-height:84px;resize:vertical;border:1.5px solid rgba(27,42,32,.3);padding:.7rem .8rem;border-radius:6px}
+textarea.inp:focus{box-shadow:none}
+input[type=date].inp,input[type=time].inp{color-scheme:light}
+.ask{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:.7rem}
+.ask button{font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;padding:2px 0}
+.ask button[disabled]{opacity:.5}
+.ask small{color:var(--on-paper2);font-size:.82rem}
+.idea{margin-top:1rem;padding:1rem 1.1rem;background:#efe5cf;border-left:3px solid var(--gold-ink)}
+.idea b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.35rem}
+.idea p{font-family:var(--display);font-size:1.02rem;line-height:1.45}
+.idea.load p{color:#7a7060}
+.bill .lines{display:grid;gap:.45rem;padding:0 0 1rem;border-bottom:1px dashed var(--rule)}
+.bill .lines div{display:flex;justify-content:space-between;gap:1rem;font-size:.93rem;font-variant-numeric:tabular-nums}
+.bill .lines span:first-child{color:var(--on-paper2)}
+.total{font-family:var(--display);font-weight:600;font-size:clamp(2.2rem,4vw,3rem);letter-spacing:-.03em;margin:1rem 0 .1rem;color:#10261a;font-variant-numeric:tabular-nums;line-height:1.05}
+.total .to{font:600 .45em/1 var(--sans);letter-spacing:0;color:var(--on-paper2);margin-left:.3em;white-space:nowrap}
+.pp{color:var(--on-paper2);font-size:.9rem}
+.rnote{font-size:.82rem;color:var(--on-paper2);margin-top:.6rem}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.1rem;margin-top:1.8rem;padding-top:1.4rem;border-top:2px solid var(--on-paper)}
+.contact .full{grid-column:1/-1}
+.contact label{display:block;font-size:.8rem;font-weight:600;color:var(--on-paper2)}
+.contact .opt{font-weight:400}
+.consent{grid-column:1/-1;color:var(--on-paper2);font-size:.82rem}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.err{color:#a8401c;font-size:.84rem;margin-top:.35rem}
+@media(max-width:900px){
+  .os-grid{grid-template-columns:1fr}
+  .os-event{padding:1.4rem 0 0}
+  .os-side{padding:1.4rem 0 0;border-left:0;border-top:1px solid var(--rule)}
+}
+@media(max-width:520px){.contact{grid-template-columns:1fr}}
+.done{grid-column:1/-1;position:relative;padding:.4rem 0 .4rem}
+.done .received{display:inline-block;rotate:-6deg;margin-bottom:1rem;padding:.5rem .9rem;border:3px double #9b3b2a;color:#9b3b2a;border-radius:6px;
+  font:700 1.2rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.done p{color:var(--on-paper2);margin-top:.4rem}
+.done .ref{font-weight:700;color:#10261a;font-variant-numeric:tabular-nums}
+.done .phones{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.done .phones a{padding:.5rem .9rem;border-radius:100px;border:1px solid var(--rule);font-size:.88rem;font-weight:600}
+.estbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+  padding:.7rem max(4vw,env(safe-area-inset-right)) calc(.7rem + env(safe-area-inset-bottom)) max(4vw,env(safe-area-inset-left));
+  background:rgba(11,18,14,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(224,178,92,.25);
+  transform:translateY(110%);transition:transform .5s var(--ease)}
 .estbar.on{transform:none}
 .estbar b{font-family:var(--display);font-size:1.15rem;font-variant-numeric:tabular-nums}
-.estbar small{display:block;color:var(--cream55);font-size:.78rem}
+.estbar small{display:block;color:var(--cream55);font-size:.76rem}
 @media(min-width:901px){.estbar{display:none}}
-.lines{margin:1.1rem 0;padding:1rem 0;border-top:1.5px dashed rgba(28,42,32,.25);border-bottom:1.5px dashed rgba(28,42,32,.25);display:grid;gap:.45rem}
-.lines div{display:flex;justify-content:space-between;gap:1rem;font-size:.93rem;font-variant-numeric:tabular-nums}
-.lines span:first-child{color:#4a5a4e}
-.rnote{font-size:.82rem;color:#5a6a5e}
-.idea{margin-top:1rem;padding:1rem;border-radius:12px;background:#efe6d0}
-.idea b{display:block;font-size:.82rem;letter-spacing:.04em;color:var(--gold-ink);margin-bottom:.35rem}
-.idea p{font-size:.95rem;color:#1c2a20}
-.idea.load p{color:#7a7060}
-.receipt .btn{width:100%;margin-top:1.2rem;background:var(--pine);color:var(--cream)}
-.receipt .btn:hover{background:#1f4029}
-.err{color:#ffb38f;font-size:.86rem;margin-top:.45rem}
-.receipt .err{color:#a8401c}
-@media(max-width:900px){.est-grid{grid-template-columns:1fr}.receipt{position:relative;top:0}}
 
-/* ── REQUEST FORM ─────────────────────────────────────────── */
-.req{background:var(--ink2);border-top:1px solid rgba(224,178,92,.14)}
-.req-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:start}
-.form{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem}
-.form .full{grid-column:1/-1}
-.form label{display:block;font-weight:600;font-size:.9rem;margin-bottom:.45rem}
-.form .opt{color:var(--cream55);font-weight:400}
-.summary{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.45rem}
-.summary span{font-size:.85rem;padding:.4rem .8rem;border-radius:100px;background:rgba(224,178,92,.12);color:var(--golds)}
-.consent{grid-column:1/-1;color:var(--cream55);font-size:.85rem}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-@media(max-width:860px){.req-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.form{grid-template-columns:1fr}}
-.done{grid-column:1/-1;border-radius:var(--r);background:var(--paper);color:#1c2a20;padding:1.6rem;position:relative;overflow:hidden}
-.done h3{font-size:1.7rem;color:#10261a}
-.done p{margin-top:.5rem;color:#3d4d41}
-.done .ref{font-weight:700;font-variant-numeric:tabular-nums;color:var(--gold-ink)}
-.done .phones{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
-.done .phones a{padding:.5rem .9rem;border-radius:100px;box-shadow:inset 0 0 0 1px rgba(28,42,32,.25);font-size:.88rem;font-weight:600}
-.done svg{display:block;width:100%;height:70px;margin-top:1rem}
+/* ── GOOD TO KNOW (paper) ──────────────────────────────── */
+.know{padding:clamp(4.5rem,9vw,7rem) 0}
+.know h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.035em;color:#10261a}
+.know dl{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(2rem,5vw,4rem);margin:2rem 0 0}
+.know dl div{padding:1.1rem 0;border-top:1px solid var(--rule)}
+.know dt{font-weight:600}
+.know dd{margin:.35rem 0 0;color:var(--on-paper2);max-width:52ch}
+.know a{color:var(--pine);border-bottom:1px solid currentColor}
+@media(max-width:760px){.know dl{grid-template-columns:1fr}}
 
-/* ── FAQ ──────────────────────────────────────────────────── */
-.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.6rem,4vw,3.4rem)}
-details{border-top:1px solid var(--cream20);padding:1.1rem 0}
-details:last-child{border-bottom:1px solid var(--cream20)}
-summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-weight:600;font-size:1.04rem;min-height:28px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-size:1.4rem;line-height:1;transition:transform .4s var(--ease)}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--cream70);margin-top:.6rem;max-width:60ch}
-details a{color:var(--golds);text-decoration:underline;text-underline-offset:3px}
-@media(max-width:860px){.faq-grid{grid-template-columns:1fr}}
-
-/* ── FINAL + FOOTER ───────────────────────────────────────── */
-.final{text-align:center;padding:clamp(4rem,9vw,6.5rem) 0;background:radial-gradient(900px 420px at 50% 100%,rgba(224,178,92,.12),transparent 70%),var(--ink)}
-.final h2{font-size:clamp(2rem,4.6vw,3.2rem)}
-.final .btn{margin-top:1.6rem}
-.ftr{border-top:1px solid rgba(224,178,92,.18);padding:2.2rem 4vw calc(2.2rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,auto);
-  gap:1.2rem 2rem;justify-content:space-between;color:var(--cream55);font-size:.88rem}
-.ftr b{display:block;color:var(--cream);font-weight:600;margin-bottom:.2rem}
+.ftr{padding:3rem 4vw calc(2.4rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(3,1fr) auto;gap:1.6rem 2rem;color:var(--cream55);font-size:.88rem;border-top:1px solid rgba(224,178,92,.18)}
+.ftr b{display:block;color:var(--cream);font-weight:600;font-family:var(--display);font-size:1.05rem;margin-bottom:.25rem}
 .ftr a{text-decoration:underline;text-underline-offset:3px}
 .ftr a:hover{color:var(--cream)}
 @media(max-width:760px){.ftr{grid-template-columns:1fr 1fr}}
 
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.motion .menu-card,.motion .dish,.motion .cloth{opacity:0}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .rv{opacity:1;transform:none;transition:none}
@@ -318,515 +330,255 @@ details a{color:var(--golds);text-decoration:underline;text-underline-offset:3px
   <b>Laghman Express</b>
   <a class="back" href="./" data-i="back">← Main site</a>
   <span class="lang" id="lang"></span>
-  <a class="btn sm hcta" href="#estimate" data-i="cta1">Get an estimate</a>
+  <a class="btn sm hcta" href="#order"><span data-i="cta">Price your event</span><i aria-hidden="true">→</i></a>
 </header>
 
 <main>
-<!-- HERO -->
-<section class="hero" aria-labelledby="h1">
-  <div class="hero-sky"><div class="hero-in shell">
-    <div class="hero-copy">
-      <span class="eyebrow"><i aria-hidden="true"></i><span data-i="eyebrow">Catering is open</span></span>
-      <h1 id="h1" data-i="h1">We bring the whole table.</h1>
-      <p class="sub" data-i="sub">Hand-pulled laghman, dapanji and plov for 10 to 400 guests. We drive it over and set it up.</p>
-      <div class="ctas">
-        <a class="btn pine" href="#estimate"><span data-i="cta1">Get an estimate</span><span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn ghost" href="#menus" data-i="cta2">See the menus</a>
-      </div>
+<!-- THE TABLE -->
+<section class="table" aria-labelledby="h1">
+  <div class="cloth" aria-hidden="true"><div class="cloth-hem"></div><div class="cloth-roll"></div></div>
+  <img class="dish d-laghman" src="assets/catering/plate-laghman-1000.webp" srcset="assets/catering/plate-laghman-600.webp 600w, assets/catering/plate-laghman-1000.webp 1000w" sizes="(max-width:760px) 64vw, 31vw" alt="Guyurou laghman: hand-pulled noodles under beef and peppers" width="1000" height="967" fetchpriority="high" decoding="async">
+  <img class="dish d-noodles" src="assets/catering/plate-noodles-1000.webp" srcset="assets/catering/plate-noodles-600.webp 600w, assets/catering/plate-noodles-1000.webp 1000w" sizes="(max-width:760px) 62vw, 29vw" alt="Dry-fried noodles with dried chili" width="984" height="959" decoding="async">
+  <img class="dish d-dapanji" src="assets/catering/plate-dapanji-1000.webp" srcset="assets/catering/plate-dapanji-600.webp 600w, assets/catering/plate-dapanji-1000.webp 1000w" sizes="(max-width:760px) 46vw, 27vw" alt="Big Plate Chicken (dapanji) over wide noodles" width="1000" height="569" decoding="async">
+  <img class="dish d-tomatoes" src="assets/catering/prop-tomatoes.webp" alt="" width="420" height="572" decoding="async">
+  <img class="dish d-spoon" src="assets/catering/prop-spoon.webp" alt="" width="389" height="781" decoding="async">
+  <article class="menu-card">
+    <img class="mc-mark" src="assets/logo-mark-original.svg" alt="" width="46" height="38">
+    <span class="smallcaps mc-brand">Laghman Express</span>
+    <h1 id="h1" data-i="h1">Catering</h1>
+    <div class="mc-orn" aria-hidden="true"><span></span></div>
+    <p class="mc-sub" data-i="sub">Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our kitchens on 20th Avenue, Coney Island Avenue and Emmons Avenue.</p>
+    <div class="mc-actions">
+      <a class="btn pine" href="#order"><span data-i="cta">Price your event</span><i aria-hidden="true">→</i></a>
+      <a class="mc-phone" href="tel:+17182320525"><span data-i="orCall">or call</span> (718) 232-0525</a>
     </div>
-  </div></div>
-
-  <svg class="scene" id="scene" viewBox="40 100 1560 800" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="sceneT">
-    <title id="sceneT">A Laghman Express van pulls up at golden hour in Brooklyn and sets a long table with laghman, dapanji, plov, samsa, bread and tea under string lights.</title>
-    <defs>
-      <linearGradient id="gSky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="900">
-        <stop offset="0" stop-color="#8fc0b1"/>
-        <stop offset=".44" stop-color="#cfe0c8"/>
-        <stop offset=".7" stop-color="#f6e3bb"/>
-        <stop offset="1" stop-color="#f1bf7f"/>
-      </linearGradient>
-      <radialGradient id="gSun" cx=".5" cy=".5" r=".5">
-        <stop offset="0" stop-color="#fff6dc" stop-opacity=".95"/>
-        <stop offset=".35" stop-color="#ffe2a8" stop-opacity=".55"/>
-        <stop offset="1" stop-color="#f6c47d" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="gBulb" cx=".5" cy=".5" r=".5">
-        <stop offset="0" stop-color="#fff1c2" stop-opacity=".95"/>
-        <stop offset="1" stop-color="#ffd26b" stop-opacity="0"/>
-      </radialGradient>
-      <radialGradient id="gWarm" cx=".5" cy=".5" r=".6">
-        <stop offset="0" stop-color="#ffd27a" stop-opacity=".95"/>
-        <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
-      </radialGradient>
-      <pattern id="ikat" width="44" height="34" patternUnits="userSpaceOnUse">
-        <rect width="44" height="34" fill="#f6efdc"/>
-        <path d="M22 1 L39 17 L22 33 L5 17 Z" fill="#2f5a41"/>
-        <path d="M22 7 L33 17 L22 27 L11 17 Z" fill="#e0b25c"/>
-        <path d="M22 12 L27 17 L22 22 L17 17 Z" fill="#cb6f3e"/>
-        <path d="M0 0 L5 5 M44 0 L39 5 M0 34 L5 29 M44 34 L39 29" stroke="#cb8f52" stroke-width="3"/>
-      </pattern>
-      <symbol id="cloud" viewBox="0 0 260 110">
-        <path d="M22 100 Q0 100 4 82 Q9 61 34 64 Q35 34 68 34 Q84 5 120 12 Q152 0 170 30 Q198 21 212 46 Q249 44 253 76 Q256 100 228 100 Z" fill="#fffaf0"/>
-        <path d="M22 100 Q9 100 8 91 Q62 98 122 90 Q192 98 251 87 Q252 100 228 100 Z" fill="#f0d9b0" opacity=".85"/>
-      </symbol>
-    </defs>
-
-    <rect x="-400" y="-600" width="2400" height="1500" fill="url(#gSky)"/>
-    <circle id="sunGlow" cx="1185" cy="610" r="380" fill="url(#gSun)"/>
-    <circle id="sun" cx="1185" cy="612" r="74" fill="#fff3d2"/>
-
-    <g id="clouds">
-      <use class="cl" data-d="-60" href="#cloud" x="120" y="96" width="340" height="144"/>
-      <use class="cl" data-d="70" href="#cloud" x="1080" y="70" width="270" height="114"/>
-      <use class="cl" data-d="-40" href="#cloud" x="1360" y="238" width="190" height="80"/>
-      <use class="cl" data-d="50" href="#cloud" x="690" y="262" width="150" height="64"/>
-      <use class="cl" data-d="-30" href="#cloud" x="520" y="52" width="140" height="60"/>
-    </g>
-    <g id="birds" fill="none" stroke="#35574a" stroke-width="2.4" stroke-linecap="round">
-      <path d="M880 190 q7 -7 14 0 q7 -7 14 0"/>
-      <path d="M918 172 q5 -5 10 0 q5 -5 10 0"/>
-      <path d="M948 204 q6 -6 12 0 q6 -6 12 0"/>
-    </g>
-
-    <!-- the bridge on the horizon, the way you see it from Bensonhurst -->
-    <g id="bridge" fill="none" stroke="#b7cfc0" stroke-width="5" opacity=".95">
-      <path d="M1300 640 V470 M1336 640 V470 M1530 640 V470 M1566 640 V470" stroke-width="9"/>
-      <path d="M1300 486 H1336 M1530 486 H1566 M1300 540 H1336 M1530 540 H1566" stroke-width="6"/>
-      <path d="M1180 600 Q1250 560 1318 474 Q1433 610 1548 474 Q1580 520 1640 560" stroke-width="3.5"/>
-      <path d="M1160 612 H1640" stroke-width="7"/>
-    </g>
-
-    <g id="far" fill="#a7c4b2">
-      <path d="M-400 712 V630 H-340 V600 H-280 V646 H-220 V590 H-160 V620 H-100 V580 H-60 V636 H0 V640 H60 V610 H110 V650 H150 V600 H175 V586 H200 V600 H232 V640 H292 V592 H342 V622 H382 V576 H422 V622 H472 V602 H522 V652 H582 V616 H640 V560 H660 V546 H680 V560 H702 V630 H762 V600 H822 V642 H882 V590 H932 V612 H992 V572 H1042 V622 H1102 V600 H1162 V642 H1222 V612 H1292 V652 H1342 V622 H1402 V640 H1462 V602 H1522 V632 H1600 V610 H1660 V646 H1720 V596 H1780 V628 H1850 V604 H1920 V640 H2000 V712 Z"/>
-      <g fill="#97b7a4">
-        <path d="M392 576 v-10 h4 v10 z M414 576 v-10 h4 v10 z M386 566 h38 v-20 h-38 z M383 546 l22 -12 l22 12 z"/>
-        <path d="M944 590 v-10 h4 v10 z M966 590 v-10 h4 v10 z M938 580 h38 v-20 h-38 z M935 560 l22 -12 l22 12 z"/>
-        <path d="M1474 602 v-9 h4 v9 z M1494 602 v-9 h4 v9 z M1469 593 h34 v-18 h-34 z M1466 575 l20 -11 l20 11 z"/>
-      </g>
-    </g>
-
-    <g id="rowL">
-      <rect x="-120" y="596" width="116" height="150" fill="#668d77"/><rect x="-126" y="588" width="128" height="12" fill="#557a65"/>
-      <rect x="0" y="584" width="110" height="162" fill="#6e957f"/>
-      <rect x="114" y="560" width="106" height="186" fill="#668d77"/>
-      <rect x="224" y="602" width="100" height="144" fill="#6e957f"/>
-      <rect x="-6" y="576" width="122" height="12" fill="#557a65"/>
-      <rect x="108" y="552" width="118" height="12" fill="#557a65"/>
-      <rect x="218" y="594" width="112" height="12" fill="#557a65"/>
-      <g class="wins" fill="#e9d6a9" opacity=".55">
-        <rect x="18" y="604" width="24" height="34" rx="3"/><rect x="66" y="604" width="24" height="34" rx="3"/>
-        <rect x="18" y="656" width="24" height="34" rx="3"/><rect x="66" y="656" width="24" height="34" rx="3"/>
-        <rect x="132" y="580" width="24" height="36" rx="3"/><rect x="178" y="580" width="24" height="36" rx="3"/>
-        <rect x="132" y="636" width="24" height="36" rx="3"/><rect x="178" y="636" width="24" height="36" rx="3"/>
-        <rect x="242" y="622" width="22" height="32" rx="3"/><rect x="284" y="622" width="22" height="32" rx="3"/>
-      </g>
-    </g>
-    <g id="rowR">
-      <rect x="1462" y="590" width="74" height="156" fill="#668d77"/>
-      <rect x="1540" y="566" width="80" height="180" fill="#6e957f"/><rect x="1624" y="598" width="110" height="148" fill="#668d77"/><rect x="1618" y="590" width="122" height="12" fill="#557a65"/>
-      <rect x="1456" y="582" width="86" height="12" fill="#557a65"/>
-      <rect x="1534" y="558" width="92" height="12" fill="#557a65"/>
-      <g class="wins" fill="#e9d6a9" opacity=".55">
-        <rect x="1476" y="610" width="20" height="30" rx="3"/><rect x="1508" y="610" width="20" height="30" rx="3"/>
-        <rect x="1556" y="588" width="22" height="34" rx="3"/><rect x="1590" y="588" width="22" height="34" rx="3"/>
-        <rect x="1556" y="644" width="22" height="34" rx="3"/>
-      </g>
-    </g>
-
-    <!-- ground -->
-    <rect x="-400" y="742" width="2400" height="260" fill="#ecd6a8"/>
-    <rect x="-400" y="742" width="2400" height="9" fill="#dcc08c"/>
-    <path d="M-400 800 H2000" stroke="#e2c995" stroke-width="2" stroke-dasharray="2 34"/>
-
-    <!-- string lights -->
-    <g id="poles" fill="#3a5244">
-      <rect x="786" y="462" width="7" height="290" rx="3"/>
-      <rect x="1450" y="462" width="7" height="290" rx="3"/>
-    </g>
-    <path id="wire" d="M790 472 Q955 572 1121 490 Q1287 572 1453 472" fill="none" stroke="#3a5244" stroke-width="2.4"/>
-    <g id="bulbs"></g>
-
-    <!-- table -->
-    <ellipse cx="1125" cy="756" rx="360" ry="12" fill="#a9874f" opacity=".28"/>
-    <g id="table">
-      <rect x="822" y="694" width="12" height="58" rx="3" fill="#6a4a2a"/>
-      <rect x="1416" y="694" width="12" height="58" rx="3" fill="#6a4a2a"/>
-      <rect x="800" y="688" width="650" height="12" rx="3" fill="#8a5f36"/>
-    </g>
-    <clipPath id="clothClip"><rect id="clothRev" x="790" y="676" width="672" height="80"/></clipPath>
-    <g id="cloth" clip-path="url(#clothClip)">
-      <rect x="794" y="682" width="662" height="54" rx="3" fill="url(#ikat)"/>
-      <rect x="794" y="682" width="662" height="7" fill="#f6efdc" opacity=".55"/>
-      <path d="M794 736 H1456" stroke="#cb8f52" stroke-width="4" stroke-dasharray="3 7"/>
-    </g>
-    <g id="roll" opacity="0">
-      <rect x="-11" y="676" width="22" height="64" rx="11" fill="url(#ikat)"/>
-      <rect x="-11" y="676" width="22" height="64" rx="11" fill="#000" opacity=".12"/>
-    </g>
-
-    <!-- dishes: origin of each group is the centre of its base -->
-    <g id="dishes">
-      <g class="dish" id="dNon" transform="translate(845 684)">
-        <ellipse cx="0" cy="2" rx="34" ry="5" fill="#000" opacity=".1"/>
-        <ellipse cx="0" cy="-6" rx="30" ry="9" fill="#c98a44"/>
-        <ellipse cx="0" cy="-14" rx="30" ry="9" fill="#dca05a"/>
-        <ellipse cx="0" cy="-15" rx="17" ry="5" fill="#ecc07a"/>
-        <g fill="#b0712f"><circle cx="-6" cy="-15" r="1.6"/><circle cx="0" cy="-17" r="1.6"/><circle cx="6" cy="-15" r="1.6"/><circle cx="0" cy="-13" r="1.6"/></g>
-      </g>
-      <g class="dish" id="dLaghman" transform="translate(935 684)">
-        <ellipse cx="0" cy="3" rx="42" ry="6" fill="#000" opacity=".1"/>
-        <path d="M-40 -28 Q-38 4 0 4 Q38 4 40 -28 Z" fill="#fbf6ea"/>
-        <path d="M-35 -15 Q0 -7 35 -15" stroke="#2f5a41" stroke-width="3.2" fill="none"/>
-        <ellipse cx="0" cy="-28" rx="40" ry="9" fill="#f0e4c8"/>
-        <ellipse cx="0" cy="-29" rx="34" ry="6.5" fill="#efcf86"/>
-        <path d="M-27 -30 q7 -5 14 0 t14 0 t14 0 t13 0" stroke="#dcb15a" stroke-width="2" fill="none"/>
-        <circle cx="-13" cy="-33" r="5" fill="#9b4f28"/><circle cx="-2" cy="-31" r="4" fill="#7a3f22"/>
-        <circle cx="7" cy="-34" r="4.4" fill="#d9542b"/><path d="M14 -32 l10 -3" stroke="#5e8f4e" stroke-width="4" stroke-linecap="round"/>
-        <path d="M16 -36 L54 -74" stroke="#8a5f36" stroke-width="4" stroke-linecap="round"/>
-        <path d="M22 -34 L62 -66" stroke="#a4723f" stroke-width="4" stroke-linecap="round"/>
-        <g class="steam" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" opacity=".7">
-          <path d="M-14 -42 c-8 -12 8 -20 0 -34 c-8 -14 6 -22 0 -34"/><path d="M4 -44 c-7 -10 7 -18 0 -30 c-7 -12 5 -20 0 -30"/>
-        </g>
-      </g>
-      <g class="dish" id="dDapanji" transform="translate(1062 684)">
-        <ellipse cx="0" cy="3" rx="76" ry="7" fill="#000" opacity=".1"/>
-        <ellipse cx="0" cy="-6" rx="72" ry="14" fill="#fbf6ea"/>
-        <ellipse cx="0" cy="-6" rx="67" ry="12" fill="none" stroke="#2f5a41" stroke-width="2.4"/>
-        <ellipse cx="0" cy="-8" rx="60" ry="10" fill="#f0e3c6"/>
-        <path d="M-56 -10 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0" stroke="#f0d08a" stroke-width="5" fill="none"/>
-        <path d="M-50 -10 Q-40 -42 0 -46 Q40 -42 50 -10 Z" fill="#c9692f"/>
-        <rect x="-30" y="-34" width="18" height="14" rx="6" fill="#ecb85c"/><rect x="10" y="-30" width="18" height="13" rx="6" fill="#ecb85c"/>
-        <ellipse cx="-6" cy="-36" rx="13" ry="8" fill="#a8501d"/><ellipse cx="24" cy="-22" rx="11" ry="7" fill="#a8501d"/><ellipse cx="-30" cy="-18" rx="10" ry="6" fill="#b45a22"/>
-        <path d="M-18 -26 l14 -6 M4 -40 l12 4 M30 -32 l8 8" stroke="#5d8a4a" stroke-width="4" stroke-linecap="round"/>
-        <path d="M-40 -16 l10 -4 M12 -14 l10 -2" stroke="#d9542b" stroke-width="4" stroke-linecap="round"/>
-        <g class="steam" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" opacity=".7">
-          <path d="M-22 -54 c-8 -12 8 -20 0 -34 c-8 -14 6 -22 0 -34"/><path d="M0 -58 c-7 -12 7 -20 0 -34 c-7 -14 5 -22 0 -34"/><path d="M22 -54 c-8 -12 8 -20 0 -34 c-8 -14 6 -22 0 -34"/>
-        </g>
-      </g>
-      <g class="dish" id="dPlov" transform="translate(1190 684)">
-        <ellipse cx="0" cy="3" rx="48" ry="6" fill="#000" opacity=".12"/>
-        <path d="M-56 -27 h12 M44 -27 h12" stroke="#2c302d" stroke-width="7" stroke-linecap="round"/>
-        <path d="M-44 -30 Q-46 2 0 4 Q46 2 44 -30 Z" fill="#2c302d"/>
-        <ellipse cx="0" cy="-30" rx="44" ry="8" fill="#3b403c"/>
-        <path d="M-38 -30 Q-30 -54 0 -57 Q30 -54 38 -30 Z" fill="#efc36a"/>
-        <path d="M-24 -38 l8 -3 M-6 -46 l9 -2 M12 -40 l8 3 M22 -34 l7 -4 M-30 -33 l6 -3" stroke="#e0782f" stroke-width="3.4" stroke-linecap="round"/>
-        <g fill="#f7dc97"><circle cx="-14" cy="-44" r="2"/><circle cx="6" cy="-50" r="2"/><circle cx="18" cy="-46" r="2"/><circle cx="-2" cy="-38" r="2"/></g>
-        <circle cx="0" cy="-58" r="8" fill="#f7efd9"/><path d="M0 -66 v16 M-4 -64 q-3 6 0 12 M4 -64 q3 6 0 12" stroke="#e1d3b0" stroke-width="1.4" fill="none"/>
-        <g class="steam" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linecap="round" opacity=".7">
-          <path d="M-14 -66 c-8 -12 8 -20 0 -34 c-8 -14 6 -22 0 -34"/><path d="M14 -64 c-7 -10 7 -18 0 -30 c-7 -12 5 -20 0 -30"/>
-        </g>
-      </g>
-      <g class="dish" id="dSamsa" transform="translate(1290 684)">
-        <ellipse cx="0" cy="3" rx="44" ry="6" fill="#000" opacity=".1"/>
-        <path d="M-42 -20 Q-40 4 0 4 Q40 4 42 -20 Z" fill="#c88f4c"/>
-        <path d="M-38 -11 H38 M-35 -3 H35" stroke="#a87236" stroke-width="2"/>
-        <ellipse cx="0" cy="-20" rx="42" ry="8" fill="#b37a3b"/>
-        <path d="M-30 -22 L-12 -48 L6 -22 Z" fill="#e8ad5c" stroke="#c47d33" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M-6 -22 L14 -52 L32 -22 Z" fill="#eab463" stroke="#c47d33" stroke-width="2" stroke-linejoin="round"/>
-        <g fill="#fff3d6"><circle cx="-12" cy="-34" r="1.5"/><circle cx="-8" cy="-28" r="1.5"/><circle cx="14" cy="-38" r="1.5"/><circle cx="18" cy="-30" r="1.5"/></g>
-      </g>
-      <g class="dish" id="dTea" transform="translate(1372 684)">
-        <ellipse cx="14" cy="3" rx="52" ry="6" fill="#000" opacity=".1"/>
-        <path d="M30 -27 Q48 -31 54 -47" stroke="#f3ecdb" stroke-width="7" stroke-linecap="round" fill="none"/>
-        <path d="M-30 -36 Q-50 -30 -32 -12" stroke="#e5d8bb" stroke-width="5" fill="none"/>
-        <path d="M-22 0 Q-34 -6 -32 -26 Q-30 -44 0 -46 Q30 -44 32 -26 Q34 -6 22 0 Z" fill="#f7f2e6"/>
-        <path d="M-31 -24 Q0 -18 31 -24" stroke="#2f5a41" stroke-width="5" fill="none"/>
-        <g fill="#e0b25c"><circle cx="-18" cy="-22" r="1.8"/><circle cx="0" cy="-20" r="1.8"/><circle cx="18" cy="-22" r="1.8"/></g>
-        <ellipse cx="0" cy="-46" rx="14" ry="4" fill="#ece2c8"/><circle cx="0" cy="-52" r="4" fill="#e0b25c"/>
-        <g transform="translate(50 0)"><path d="M-12 -14 Q-11 0 0 0 Q11 0 12 -14 Z" fill="#fbf6ea"/><path d="M-11 -8 Q0 -5 11 -8" stroke="#2f5a41" stroke-width="2.4" fill="none"/><ellipse cx="0" cy="-14" rx="12" ry="3" fill="#b5522a"/></g>
-      </g>
-    </g>
-    <g id="sparks" fill="#f6c453" opacity="0">
-      <path d="M1000 600 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/>
-      <path d="M1128 588 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z"/>
-      <path d="M1222 604 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z"/>
-    </g>
-
-    <!-- the van: local origin = rear bumper on the ground -->
-    <g id="van" transform="translate(330 760)" tabindex="0" role="button" aria-label="Laghman Express catering van">
-      <ellipse cx="214" cy="2" rx="228" ry="10" fill="#7a5a2e" opacity=".24"/>
-      <g id="vanBody">
-        <g id="sign" transform="translate(290 -196) scale(.86)">
-          <rect x="-4" y="-16" width="8" height="16" fill="#0f2417"/>
-          <path d="M-40 -48 Q-38 -16 0 -16 Q38 -16 40 -48 Z" fill="#f6f1e4"/>
-          <path d="M-33 -33 Q0 -24 33 -33" stroke="#2f5a41" stroke-width="3" fill="none"/>
-          <ellipse cx="0" cy="-48" rx="40" ry="8" fill="#e0b25c"/>
-          <path d="M-8 -50 C-10 -62 -2 -68 -4 -80 M0 -50 C-2 -62 6 -68 4 -80 M8 -50 C6 -62 14 -68 12 -80" stroke="#f3d48e" stroke-width="3.4" fill="none" stroke-linecap="round"/>
-          <path d="M-14 -84 L22 -70 M-10 -90 L26 -76" stroke="#8a5f36" stroke-width="3.6" stroke-linecap="round"/>
-        </g>
-        <path d="M0 -40 V-168 Q0 -186 18 -186 H312 V-40 Z" fill="#16301f"/>
-        <path d="M310 -186 H338 Q356 -186 364 -164 L392 -98 Q398 -86 410 -84 Q428 -80 428 -62 V-40 H310 Z" fill="#1c3b27"/>
-        <path d="M322 -176 H338 Q348 -176 354 -160 L376 -106 H322 Z" fill="#a9d3c4"/>
-        <path d="M336 -172 h9 l-20 62 h-9 z" fill="#ffffff" opacity=".35"/>
-        <path d="M392 -98 H428" stroke="#0f2417" stroke-width="2"/>
-        <rect x="8" y="-196" width="296" height="12" rx="6" fill="#0f2417"/>
-        <rect x="0" y="-74" width="428" height="7" fill="#f6f1e4"/>
-        <rect x="0" y="-65" width="428" height="3" fill="#cb8f52"/>
-        <circle cx="56" cy="-122" r="36" fill="#f6f1e4"/>
-        <image href="assets/logo-mark-original.svg" x="29" y="-145" width="54" height="44"/>
-        <text x="100" y="-128" font-family="Fraunces, Georgia, serif" font-size="25" font-weight="600" fill="#f6f1e4" textLength="98" lengthAdjust="spacingAndGlyphs">Laghman</text>
-        <text x="101" y="-103" font-family="Instrument Sans, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="3.4" fill="#e0b25c" textLength="92" lengthAdjust="spacingAndGlyphs">CATERING</text>
-        <rect id="doorway" x="206" y="-178" width="100" height="136" fill="#2a2414"/>
-        <path d="M212 -140 H300 M212 -100 H300" stroke="#20402c" stroke-width="3"/>
-        <rect x="222" y="-132" width="26" height="22" rx="3" fill="#cb8f52"/><rect x="256" y="-130" width="30" height="20" rx="3" fill="#b37a3b"/>
-        <rect id="glow" x="206" y="-178" width="100" height="136" fill="url(#gWarm)" opacity="0" style="mix-blend-mode:screen"/>
-        <g id="door">
-          <rect x="206" y="-178" width="100" height="136" rx="4" fill="#16301f" stroke="#0b1d12" stroke-width="2.5"/>
-          <rect x="218" y="-168" width="76" height="40" rx="6" fill="#a9d3c4"/>
-          <rect x="214" y="-108" width="16" height="5" rx="2.5" fill="#cfc6ae"/>
-        </g>
-        <path d="M36 -40 a40 40 0 0 1 80 0 Z" fill="#0b1d12"/>
-        <path d="M305 -40 a40 40 0 0 1 80 0 Z" fill="#0b1d12"/>
-        <rect x="-6" y="-54" width="12" height="16" rx="3" fill="#c9c2ae"/>
-        <rect x="420" y="-56" width="14" height="16" rx="3" fill="#c9c2ae"/>
-        <circle cx="423" cy="-74" r="6" fill="#ffe7a6"/>
-        <rect x="-2" y="-112" width="6" height="22" rx="2" fill="#e2612b"/>
-      </g>
-      <g class="wheel" transform="translate(76 -30)"><circle r="30" fill="#1c2420"/><circle r="15" fill="#e6dcc4"/><path d="M-15 0 H15 M0 -15 V15" stroke="#9c937d" stroke-width="3"/><circle r="4" fill="#9c937d"/></g>
-      <g class="wheel" transform="translate(345 -30)"><circle r="30" fill="#1c2420"/><circle r="15" fill="#e6dcc4"/><path d="M-15 0 H15 M0 -15 V15" stroke="#9c937d" stroke-width="3"/><circle r="4" fill="#9c937d"/></g>
-      <g id="puffs" fill="#fbf2dd" opacity="0"><circle cx="-16" cy="-30" r="8"/><circle cx="-34" cy="-36" r="11"/><circle cx="-56" cy="-30" r="7"/></g>
-    </g>
-
-    <!-- foreground leaves frame the stage -->
-    <g fill="#24503a">
-      <path d="M-20 900 Q10 820 70 846 Q96 790 150 830 Q190 812 200 900 Z"/>
-      <path d="M1440 900 Q1460 834 1520 850 Q1556 800 1610 846 L1620 900 Z"/>
-    </g>
-    <g fill="#2f6247">
-      <path d="M30 900 Q50 856 96 866 Q120 840 150 872 L156 900 Z"/>
-      <path d="M1500 900 Q1520 868 1560 874 L1600 900 Z"/>
-    </g>
-  </svg>
+  </article>
 </section>
 
-<!-- PROOF -->
-<section class="proof" aria-label="Why Laghman Express">
-  <div class="shell">
-    <div class="facts">
-      <div class="fact rv">
-        <b data-i="f1b">100 Best</b>
-        <p data-i="f1p">The New York Times named us to its list of New York City’s 100 best restaurants in 2024, 2025 and 2026.</p>
-        <div class="yrs">
-          <a href="https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2024 ↗</a>
-          <a href="https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2025 ↗</a>
-          <a href="https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2026 ↗</a>
-        </div>
-      </div>
-      <div class="fact rv">
-        <b data-i="f2b">Grade A</b>
-        <p data-i="f2p">From the NYC Health Department at our 20th Avenue and Coney Island Avenue kitchens, 2026 inspections.</p>
-      </div>
-      <div class="fact rv">
-        <b data-i="f3b">Halal</b>
-        <p data-i="f3p">Our menu is halal.</p>
-      </div>
-      <div class="fact rv">
-        <b data-i="f4b">By hand</b>
-        <p data-i="f4p">Every noodle is pulled by hand in our Brooklyn kitchens.</p>
-      </div>
+<!-- PRESS -->
+<section class="press paper" aria-label="Press and inspections">
+  <div class="shell press-grid">
+    <p class="press-lead rv" id="pressLead">The New York Times put Laghman Express on its list of the <b>100 best restaurants in New York City</b> in <a href="https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2024</a>, again in <a href="https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2025</a>, and again in <a href="https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2026</a>.</p>
+    <div class="press-notes rv">
+      <div><b data-i="n1b">Grade A</b><span data-i="n1">NYC Health Department, 2026 inspections: 20th Avenue in March, Coney Island Avenue in July.</span></div>
+      <div><b data-i="n2b">Halal</b><span data-i="n2">Our menu is halal.</span></div>
+      <div><b data-i="n3b">By hand</b><span data-i="n3">Every noodle is pulled to order, the same way in all three kitchens.</span></div>
     </div>
-    <p class="quote rv"><q data-i="quote">Hearty Central Asian fare worth crossing the borough for.</q> <span>Brooklyn Magazine, 2024</span></p>
+    <p class="press-quote rv"><q data-i="quote">Hearty Central Asian fare worth crossing the borough for.</q><cite>Brooklyn Magazine, 2024</cite></p>
   </div>
 </section>
 
-<!-- PACKAGES -->
-<section class="sec" id="menus" aria-labelledby="pkH">
+<!-- MENUS -->
+<section class="on-table" id="menus" aria-labelledby="msH">
   <div class="shell">
-    <h2 id="pkH" class="rv" data-i="pkH">Three ways to feed a crowd.</h2>
-    <p class="lede rv" data-i="pkP">A manager goes through the menu with you by phone. Every dish can be swapped.</p>
-    <div class="pk-grid">
-      <article class="pk main rv" data-pk="dastarkhan">
-        <span class="badge" data-i="pkBadge">We suggest</span>
-        <figure><img src="assets/catering/dapanji-1200.webp" srcset="assets/catering/dapanji-720.webp 720w, assets/catering/dapanji-1200.webp 1200w" sizes="(max-width:860px) 92vw, 640px" alt="Big Plate Chicken (dapanji) with potatoes and peppers over wide noodles" loading="lazy" decoding="async" width="1200" height="798"></figure>
-        <div class="body">
-          <div class="top"><h3 data-i="pk2n">Dastarkhan</h3><span class="from" data-from="dastarkhan"></span></div>
-          <p class="for" data-i="pk2f">Birthdays, holidays, the whole family at one table.</p>
-          <ul data-list="pk2"></ul>
-          <button class="btn sm pick" type="button" data-pick="dastarkhan" data-i="pkPick">Price this menu</button>
-        </div>
-      </article>
-      <article class="pk rv" data-pk="table">
-        <figure><img src="assets/catering/laghman-720.webp" alt="Guyurou laghman: hand-pulled noodles under beef and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
-        <div class="body">
-          <div class="top"><h3 data-i="pk1n">Family Table</h3><span class="from" data-from="table"></span></div>
-          <p class="for" data-i="pk1f">Office lunches, meetings, family dinners.</p>
+    <div class="sheet menu-sheet">
+      <header class="sheet-head">
+        <div><span class="smallcaps">Laghman Express</span><h2 id="msH" data-i="msH">Catering menus</h2></div>
+        <p data-i="msNote">Prices are per guest and approximate. Any dish can be swapped when the manager calls.</p>
+      </header>
+      <div class="ms-cols">
+        <section class="ms-col" data-pk="table">
+          <figure><img src="assets/catering/laghman-720.webp" alt="Guyurou laghman with beef and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
+          <h3 data-i="pk1n">Family Table</h3>
+          <p class="ms-for" data-i="pk1f">Office lunches, meetings, family dinners</p>
           <ul data-list="pk1"></ul>
-          <button class="btn sm pick" type="button" data-pick="table" data-i="pkPick">Price this menu</button>
-        </div>
-      </article>
-      <article class="pk rv" data-pk="feast">
-        <figure><img src="assets/catering/lamb-720.webp" alt="Cumin lamb with red onion and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
-        <div class="body">
-          <div class="top"><h3 data-i="pk3n">The Feast</h3><span class="from" data-from="feast"></span></div>
-          <p class="for" data-i="pk3f">Weddings, anniversaries, a hundred guests and more.</p>
+          <p class="ms-price"><span data-i="from">from</span> <b data-from="table"></b> <span data-i="perGuest">per guest</span></p>
+          <button class="ms-pick" type="button" data-pick="table" data-i="pick">Price this menu</button>
+        </section>
+        <section class="ms-col" data-pk="dastarkhan">
+          <span class="stamp" data-i="stamp">Our usual</span>
+          <figure><img src="assets/catering/dapanji-720.webp" alt="Big Plate Chicken with potatoes and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
+          <h3 data-i="pk2n">Dastarkhan</h3>
+          <p class="ms-for" data-i="pk2f">Birthdays, holidays, the whole family at one table</p>
+          <ul data-list="pk2"></ul>
+          <p class="ms-price"><span data-i="from">from</span> <b data-from="dastarkhan"></b> <span data-i="perGuest">per guest</span></p>
+          <button class="ms-pick" type="button" data-pick="dastarkhan" data-i="pick">Price this menu</button>
+        </section>
+        <section class="ms-col" data-pk="feast">
+          <figure><img src="assets/catering/lamb-720.webp" alt="Cumin lamb with red onion" loading="lazy" decoding="async" width="720" height="479"></figure>
+          <h3 data-i="pk3n">The Feast</h3>
+          <p class="ms-for" data-i="pk3f">Weddings, anniversaries, a hundred guests and more</p>
           <ul data-list="pk3"></ul>
-          <button class="btn sm pick" type="button" data-pick="feast" data-i="pkPick">Price this menu</button>
-        </div>
-      </article>
+          <p class="ms-price"><span data-i="from">from</span> <b data-from="feast"></b> <span data-i="perGuest">per guest</span></p>
+          <button class="ms-pick" type="button" data-pick="feast" data-i="pick">Price this menu</button>
+        </section>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS: the van drives the road as you scroll -->
-<section class="sec road-sec" id="how" aria-labelledby="howH">
-  <div class="shell">
-    <h2 id="howH" class="rv" data-i="howH">From our kitchen to your table.</h2>
-    <div class="road-wrap">
-      <svg class="road" id="road" viewBox="0 0 1200 250" aria-hidden="true">
-        <path id="roadPath" d="M0 160 C70 160 96 84 150 84 C236 84 300 196 450 196 C600 196 620 76 750 76 C884 76 920 186 1050 186 C1120 186 1160 150 1200 150" fill="none" stroke="#1f3527" stroke-width="34" stroke-linecap="round"/>
-        <path d="M0 160 C70 160 96 84 150 84 C236 84 300 196 450 196 C600 196 620 76 750 76 C884 76 920 186 1050 186 C1120 186 1160 150 1200 150" fill="none" stroke="#e0b25c" stroke-width="2.4" stroke-dasharray="14 16" opacity=".7"/>
-        <g class="pins">
-          <circle cx="150" cy="84" r="11" fill="#0b120e" stroke="#e0b25c" stroke-width="3"/>
-          <circle cx="450" cy="196" r="11" fill="#0b120e" stroke="#e0b25c" stroke-width="3"/>
-          <circle cx="750" cy="76" r="11" fill="#0b120e" stroke="#e0b25c" stroke-width="3"/>
-          <circle cx="1050" cy="186" r="11" fill="#0b120e" stroke="#e0b25c" stroke-width="3"/>
-        </g>
-      </svg>
-      <svg class="road-v" id="roadV" viewBox="0 0 64 1000" preserveAspectRatio="none" aria-hidden="true">
-        <path id="roadPathV" d="M32 0 C60 120 4 200 32 300 C60 400 4 480 32 580 C60 680 4 760 32 860 C46 920 32 960 32 1000" fill="none" stroke="#1f3527" stroke-width="22" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-      </svg>
-      <div class="mini-van" id="miniVan" aria-hidden="true"><svg viewBox="-44 -26 88 44" width="88" height="44"><use href="#mini" x="-44" y="-26" width="88" height="44"/></svg></div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <symbol id="mini" viewBox="-44 -26 88 44" overflow="visible">
-          <g transform="translate(-42 -24)">
-            <path d="M0 8 Q0 2 6 2 H56 V36 H0 Z" fill="#f6f1e4"/>
-            <path d="M56 2 H64 Q70 2 73 9 L80 22 Q84 24 84 28 V36 H56 Z" fill="#e0b25c"/>
-            <path d="M60 6 H65 Q68 6 70 10 L74 19 H60 Z" fill="#a9d3c4"/>
-            <rect x="0" y="27" width="84" height="3" fill="#cb8f52"/>
-            <circle cx="16" cy="38" r="7" fill="#1c2420"/><circle cx="16" cy="38" r="3" fill="#e6dcc4"/>
-            <circle cx="66" cy="38" r="7" fill="#1c2420"/><circle cx="66" cy="38" r="3" fill="#e6dcc4"/>
-            <circle cx="22" cy="16" r="7" fill="#16301f"/>
-          </g>
-        </symbol>
-      </svg>
-      <ol class="steps" role="list">
-        <li class="step"><span class="n">1</span><h3 data-i="s1h">Tell us about the day</h3><p data-i="s1p">Date, guests, the occasion. The form below takes a minute.</p></li>
-        <li class="step"><span class="n">2</span><h3 data-i="s2h">We call you back</h3><p data-i="s2p">A manager confirms the menu, the time and the final price.</p></li>
-        <li class="step"><span class="n">3</span><h3 data-i="s3h">We cook it fresh</h3><p data-i="s3p">Noodles pulled by hand, plov from the kazan, packed hot for the road.</p></li>
-        <li class="step"><span class="n">4</span><h3 data-i="s4h">We set the table</h3><p data-i="s4p">Drop-off, set-up, or our staff serving your guests.</p></li>
+<!-- WHERE IT COMES FROM -->
+<section class="where paper" id="where" aria-labelledby="whH">
+  <div class="shell where-grid">
+    <div>
+      <h2 id="whH" class="rv" data-i="whH">Cooked in Brooklyn, brought to you</h2>
+      <p class="where-intro rv" data-i="whP">Three of our kitchens cook for catering. The manager tells you which one is cooking yours and when it leaves.</p>
+      <ol class="steps" id="steps">
+        <li><b data-i="s1h">You send the details</b><span data-i="s1p">Date, guests, the occasion. The order sheet below takes two minutes.</span></li>
+        <li><b data-i="s2h">We call you back</b><span data-i="s2p">To go through the menu, the time and the final price.</span></li>
+        <li><b data-i="s3h">The kitchen cooks</b><span data-i="s3p">Noodles pulled by hand, plov from the kazan, packed hot for the road.</span></li>
+        <li><b data-i="s4h">It arrives at your table</b><span data-i="s4p">Dropped off, or set up on request.</span></li>
       </ol>
+      <ul class="kitchens">
+        <li><b>20th Avenue</b> · 6201 20th Ave, Bensonhurst · <a href="tel:+17182320525">(718) 232-0525</a></li>
+        <li><b>Coney Island Avenue</b> · 2376 Coney Island Ave, Gravesend · <a href="tel:+17182338333">(718) 233-8333</a></li>
+        <li><b>Emmons Avenue</b> · 1809 Emmons Ave, Sheepshead Bay · <a href="tel:+17182474343">(718) 247-4343</a></li>
+      </ul>
     </div>
+    <figure class="map" id="map">
+      <svg viewBox="0 0 1038 707" role="img" aria-labelledby="mapT">
+        <title id="mapT">Map of south Brooklyn with the three Laghman Express kitchens and a delivery route to a guest's table.</title>
+        <defs>
+          <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+            <rect width="9" height="9" fill="#c9d4c6"/><path d="M0 4.5H9" stroke="#adbdad" stroke-width="1.1"/>
+          </pattern>
+          <clipPath id="mapClip"><rect width="1038" height="707" rx="4"/></clipPath>
+          <mask id="m20" maskUnits="userSpaceOnUse"><path class="rmask" d="M355.8 212.2 Q495.0 146.1 644.4 183.9" fill="none" stroke="#fff" stroke-width="10"/></mask>
+          <mask id="mConey" maskUnits="userSpaceOnUse"><path class="rmask" d="M527.7 320.6 Q606.6 269.8 644.4 183.9" fill="none" stroke="#fff" stroke-width="10"/></mask>
+          <mask id="mEmmons" maskUnits="userSpaceOnUse"><path class="rmask" d="M698.1 530.0 Q629.7 363.4 644.4 183.9" fill="none" stroke="#fff" stroke-width="10"/></mask>
+        </defs>
+        <g clip-path="url(#mapClip)">
+          <rect width="1038" height="707" fill="url(#hatch)"/>
+          <path d="M21.5 0.0 Q39.4 188.6 44.7 242.8 Q50.1 297.0 82.3 318.3 Q114.6 339.5 168.3 363.1 Q222.0 386.6 250.6 414.9 Q279.2 443.2 297.1 471.5 Q315.0 499.8 293.6 513.9 Q272.1 528.1 247.0 546.9 Q222.0 565.8 209.4 579.9 Q196.9 594.1 213.0 608.2 Q229.1 622.4 272.1 630.9 Q315.0 639.4 365.2 636.5 Q415.3 633.7 465.4 629.0 Q515.5 624.3 558.5 617.7 Q601.4 611.1 644.4 606.3 Q687.4 601.6 723.2 594.1 Q759.0 586.5 769.7 576.2 Q780.4 565.8 759.0 555.4 Q737.5 545.1 698.1 538.5 Q658.7 531.9 687.4 527.1 Q716.0 522.4 751.8 520.5 Q787.6 518.6 823.4 523.4 Q859.2 528.1 895.0 539.9 Q930.8 551.7 966.6 558.7 L1038 565.8 L1038 0 Z" fill="#f6efdf"/>
+          <path d="M21.5 0.0 Q39.4 188.6 44.7 242.8 Q50.1 297.0 82.3 318.3 Q114.6 339.5 168.3 363.1 Q222.0 386.6 250.6 414.9 Q279.2 443.2 297.1 471.5 Q315.0 499.8 293.6 513.9 Q272.1 528.1 247.0 546.9 Q222.0 565.8 209.4 579.9 Q196.9 594.1 213.0 608.2 Q229.1 622.4 272.1 630.9 Q315.0 639.4 365.2 636.5 Q415.3 633.7 465.4 629.0 Q515.5 624.3 558.5 617.7 Q601.4 611.1 644.4 606.3 Q687.4 601.6 723.2 594.1 Q759.0 586.5 769.7 576.2 Q780.4 565.8 759.0 555.4 Q737.5 545.1 698.1 538.5 Q658.7 531.9 687.4 527.1 Q716.0 522.4 751.8 520.5 Q787.6 518.6 823.4 523.4 Q859.2 528.1 895.0 539.9 Q930.8 551.7 966.6 558.7 L1038 565.8" fill="none" stroke="#1b2a20" stroke-width="1.6"/>
+          <path d="M286.4 523.4 Q343.7 554.5 372.3 560.1 Q401.0 565.8 422.4 570.5 L443.9 575.2" fill="none" stroke="#c9d4c6" stroke-width="7" stroke-linecap="round"/>
+          <g fill="none" stroke="#1b2a20" stroke-linecap="round" opacity=".55">
+            <path d="M483.3 0.0 Q508.4 377.2 511.9 485.6 L515.5 594.1" stroke-width="3.2"/>
+            <path d="M300.7 103.7 Q429.6 235.7 479.7 268.8 Q529.8 301.8 587.1 306.5 Q644.4 311.2 716.0 297.0 Q787.6 282.9 852.0 259.3 L916.5 235.7" stroke-width="2.4"/>
+            <path d="M379.5 188.6 Q408.1 396.1 415.3 490.4 L422.4 584.7" stroke-width="1.4"/>
+            <path d="M358.0 94.3 L336.5 377.2" stroke-width="1.4"/>
+            <path d="M286.4 386.6 L787.6 391.3" stroke-width="1.2"/>
+          </g>
+          <path d="M64.4 188.6 Q121.7 320.6 177.2 360.7 Q232.7 400.8 268.5 436.1 Q304.3 471.5 345.5 486.6 Q386.6 501.7 443.9 509.2 Q501.2 516.8 551.3 512.0 Q601.4 507.3 640.8 502.6 Q680.2 497.9 733.9 499.8 Q787.6 501.7 841.3 510.2 Q895.0 518.6 948.7 523.4 L1002.4 528.1" fill="none" stroke="#1b2a20" stroke-width="2.2" stroke-dasharray="1 7" stroke-linecap="round" opacity=".5"/>
+          <g font-family="Instrument Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2" fill="#55645a" text-anchor="middle">
+            <text x="229" y="278">BENSONHURST</text><text x="458" y="420">GRAVESEND</text><text x="760" y="457">SHEEPSHEAD BAY</text>
+            <text x="358" y="611">CONEY ISLAND</text><text x="590" y="575">BRIGHTON BEACH</text><text x="558" y="94">MIDWOOD</text>
+          </g>
+          <g font-family="Fraunces, Georgia, serif" font-size="15" fill="#6d8070" text-anchor="middle" letter-spacing="2">
+            <text x="110" y="470">Gravesend Bay</text><text x="644" y="680">Atlantic Ocean</text>
+          </g>
+          <g font-family="Instrument Sans, Arial, sans-serif" font-size="11" fill="#55645a" letter-spacing="1">
+            <text x="492" y="60" transform="rotate(-87 492 60)">OCEAN PKWY</text>
+            <text x="760" y="286" transform="rotate(-12 760 286)">KINGS HWY</text>
+          </g>
+          <!-- routes: drawn on scroll -->
+          <g fill="none" stroke="#a8653a" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="2 9">
+            <path class="route" id="r20" mask="url(#m20)" d="M355.8 212.2 Q495.0 146.1 644.4 183.9"/>
+            <path class="route" id="rConey" mask="url(#mConey)" d="M527.7 320.6 Q606.6 269.8 644.4 183.9"/>
+            <path class="route" id="rEmmons" mask="url(#mEmmons)" d="M698.1 530.0 Q629.7 363.4 644.4 183.9"/>
+          </g>
+          <g id="tablePin" transform="translate(644.4 183.9)">
+            <circle r="17" fill="#fbf6ea" stroke="#a8653a" stroke-width="2.5"/>
+            <circle r="7" fill="#a8653a"/>
+            <text y="-28" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="19" fill="#1b2a20" data-i="yourTable">your table</text>
+          </g>
+          <g font-family="Fraunces, Georgia, serif" font-size="17" fill="#1b2a20">
+            <g transform="translate(355.8 212.2)"><circle r="13" fill="#16301f" stroke="#e0b25c" stroke-width="3"/><text x="20" y="-14">20th Ave</text></g>
+            <g transform="translate(527.7 320.6)"><circle r="13" fill="#16301f" stroke="#e0b25c" stroke-width="3"/><text x="20" y="6">Coney Island Ave</text></g>
+            <g transform="translate(698.1 530.0)"><circle r="13" fill="#16301f" stroke="#e0b25c" stroke-width="3"/><text x="-22" y="-18" text-anchor="end">Emmons Ave</text></g>
+          </g>
+          <g id="mapVan" opacity="0">
+            <rect x="-18" y="-9" width="36" height="18" rx="4" fill="#16301f"/>
+            <rect x="6" y="-7" width="9" height="7" rx="1.5" fill="#a9d3c4"/>
+            <rect x="-18" y="2" width="36" height="2.5" fill="#e0b25c"/>
+          </g>
+          <g transform="translate(980 640)" fill="#1b2a20" font-family="Fraunces, Georgia, serif" font-size="16" text-anchor="middle">
+            <path d="M0 -36 L8 -14 L0 -18 L-8 -14 Z"/><text y="4">N</text>
+          </g>
+        </g>
+        <rect x=".75" y=".75" width="1036.5" height="705.5" rx="4" fill="none" stroke="#1b2a20" stroke-width="1.5"/>
+      </svg>
+      <figcaption data-i="mapCap">South Brooklyn, not to scale.</figcaption>
+    </figure>
   </div>
 </section>
 
-<!-- PLATES -->
-<section class="sec" aria-labelledby="plH" style="padding-bottom:clamp(3rem,6vw,5rem)">
-  <div class="shell plates-head">
-    <h2 id="plH" class="rv" data-i="plH">What lands on the table.</h2>
-    <div class="rail-nav"><button type="button" id="railPrev" aria-label="Previous">←</button><button type="button" id="railNext" aria-label="Next">→</button></div>
-  </div>
-  <div class="rail" id="rail" tabindex="0" aria-label="Dishes">
-    <figure class="plate"><div class="ph"><img src="assets/catering/dapanji-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p1">Dapanji<small>Big Plate Chicken</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/laghman-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p2">Guyurou laghman<small>Hand-pulled noodles</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/manty-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p3">Manty<small>Steamed, pleated by hand</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/buns-720.webp" alt="" loading="lazy" decoding="async" width="720" height="1082"></div><figcaption data-i="p4">Mini buns<small>Fried to order</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/lamb-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p5">Cumin lamb<small>Off the wok</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/dryfried-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p6">Dry-fried noodles<small>Fired until the edges catch</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/non-720.webp" alt="" loading="lazy" decoding="async" width="720" height="479"></div><figcaption data-i="p7">Non<small>Bread from the oven</small></figcaption></figure>
-    <figure class="plate"><div class="ph"><img src="assets/catering/tea-720.webp" alt="" loading="lazy" decoding="async" width="720" height="480"></div><figcaption data-i="p8">Tea<small>Poured for the table</small></figcaption></figure>
-  </div>
-</section>
-
-<!-- ESTIMATOR -->
-<section class="sec est" id="estimate" aria-labelledby="estH">
+<!-- ORDER SHEET -->
+<section class="on-table" id="order" aria-labelledby="osH">
   <div class="shell">
-    <h2 id="estH" class="rv" data-i="estH">Price your event.</h2>
-    <p class="lede rv" data-i="estP">Change anything below. The estimate updates as you go.</p>
-    <div class="est-grid">
-      <form class="est-form" id="estForm" onsubmit="return false" novalidate>
-        <div class="field">
-          <span class="lab" id="gLab" data-i="lGuests">Guests</span>
-          <div class="guests">
-            <div class="stepper" role="group" aria-labelledby="gLab">
-              <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
-              <input id="guests" type="number" inputmode="numeric" min="10" max="400" value="40" aria-labelledby="gLab">
-              <button type="button" id="gPlus" aria-label="More guests">+</button>
+    <form class="sheet order-sheet" id="reqForm" novalidate>
+      <header class="sheet-head">
+        <div><span class="smallcaps">Laghman Express</span><h2 id="osH" data-i="osH">Catering order</h2></div>
+        <p data-i="osNote">Fill in the event and watch the estimate change. Nothing is charged; a manager calls to confirm.</p>
+      </header>
+      <div class="os-grid">
+        <fieldset class="os-event" id="estForm">
+          <legend class="sr" data-i="osEvent">The event</legend>
+          <div class="field">
+            <span class="os-label" id="gLab" data-i="lGuests">Guests</span>
+            <div class="guests">
+              <div class="stepper" role="group" aria-labelledby="gLab">
+                <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
+                <input id="guests" type="number" inputmode="numeric" min="10" max="400" value="40" aria-labelledby="gLab">
+                <button type="button" id="gPlus" aria-label="More guests">+</button>
+              </div>
+              <input id="gRange" type="range" min="10" max="400" step="5" value="40" aria-labelledby="gLab">
             </div>
-            <input id="gRange" type="range" min="10" max="400" step="5" value="40" aria-labelledby="gLab">
+          </div>
+          <div class="field">
+            <span class="os-label" id="oLab" data-i="lOcc">Occasion</span>
+            <div class="chips" id="occ" role="group" aria-labelledby="oLab"></div>
+          </div>
+          <div class="field">
+            <span class="os-label" id="mLab" data-i="lMenu">Menu</span>
+            <div class="rows" id="pkSeg" role="group" aria-labelledby="mLab"></div>
+          </div>
+          <div class="field">
+            <span class="os-label" id="sLab" data-i="lService">Service</span>
+            <div class="rows" id="svSeg" role="group" aria-labelledby="sLab"></div>
+          </div>
+          <div class="field">
+            <label class="os-label" for="notes" data-i="lNotes">Notes for the kitchen</label>
+            <textarea class="inp" id="notes" maxlength="600" data-ip="phNotes" placeholder="Kids, vegetarian guests, the time you want to eat."></textarea>
+            <div class="ask"><button type="button" id="suggestBtn" data-i="suggest">Ask the kitchen for a menu</button><small data-i="askHelp">A short suggestion based on your notes.</small></div>
+            <div class="idea" id="idea" hidden><b data-i="rIdea">From the kitchen</b><p id="ideaText"></p></div>
+          </div>
+        </fieldset>
+
+        <div class="os-side">
+          <div class="bill receipt" aria-live="polite">
+            <span class="os-label" data-i="rcH">Approximate estimate</span>
+            <div class="lines">
+              <div><span data-i="rFood">Food</span><span id="lFood">$0</span></div>
+              <div><span id="lServiceL">Service</span><span id="lService">$0</span></div>
+              <div><span id="lTaxL">Tax</span><span id="lTax">$0</span></div>
+            </div>
+            <div class="total" id="total"><span id="tLow">$0</span><span class="to" id="tHigh"></span></div>
+            <div class="pp" id="pp"></div>
+            <p class="rnote" data-i="rNote">Approximate. The manager confirms the final menu and price by phone.</p>
+          </div>
+          <div class="contact" id="contact">
+            <div><label for="fName" data-i="fName">Name</label><input class="inp" id="fName" name="name" autocomplete="name" required maxlength="80"><p class="err" data-err="name" hidden></p></div>
+            <div><label for="fPhone" data-i="fPhone">Phone</label><input class="inp" id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30"><p class="err" data-err="phone" hidden></p></div>
+            <div><label for="fDate" data-i="fDate">Event date</label><input class="inp" id="fDate" name="date" type="date" required><p class="err" data-err="date" hidden></p></div>
+            <div><label for="fTime"><span data-i="fTime">Start time</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fTime" name="time" type="time"></div>
+            <div class="full"><label for="fAddr" data-i="fAddr">Address or neighborhood</label><input class="inp" id="fAddr" name="address" autocomplete="street-address" required maxlength="200"><p class="err" data-err="address" hidden></p></div>
+            <div class="full"><label for="fEmail"><span>Email</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fEmail" name="email" type="email" autocomplete="email" maxlength="120"><p class="err" data-err="email" hidden></p></div>
+            <div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
+            <p class="consent" data-i="consent">We use your phone number only to talk about this event.</p>
+            <div class="full"><button class="btn pine" type="submit" id="submitBtn"><span data-i="send">Send to our managers</span><i aria-hidden="true">→</i></button><p class="err" id="sendErr" hidden></p></div>
           </div>
         </div>
-        <div class="field">
-          <span class="lab" id="oLab" data-i="lOcc">Occasion</span>
-          <div class="chips" id="occ" role="group" aria-labelledby="oLab"></div>
-        </div>
-        <div class="field">
-          <span class="lab" id="mLab" data-i="lMenu">Menu</span>
-          <div class="seg" id="pkSeg" role="group" aria-labelledby="mLab"></div>
-        </div>
-        <div class="field">
-          <span class="lab" id="sLab" data-i="lService">Service</span>
-          <div class="seg" id="svSeg" role="group" aria-labelledby="sLab"></div>
-        </div>
-        <div class="field">
-          <label for="notes" data-i="lNotes">Anything we should know?</label>
-          <textarea class="inp" id="notes" maxlength="600" data-ip="phNotes" placeholder="Kids, vegetarian guests, a theme, the time you want to eat."></textarea>
-          <p class="help" data-i="hNotes">We’ll suggest a menu for your event.</p>
-          <button type="button" class="btn line sm suggest" id="suggestBtn" data-i="suggest">Suggest a menu</button>
-        </div>
-      </form>
-
-      <aside class="receipt" aria-live="polite" aria-labelledby="rcH">
-        <h3 id="rcH" data-i="rcH">Approximate estimate</h3>
-        <div class="total" id="total"><span id="tLow">$0</span><span class="to" id="tHigh"></span></div>
-        <div class="pp" id="pp"></div>
-        <div class="lines">
-          <div><span data-i="rFood">Food</span><span id="lFood">$0</span></div>
-          <div><span id="lServiceL">Service</span><span id="lService">$0</span></div>
-          <div><span id="lTaxL">Tax</span><span id="lTax">$0</span></div>
-        </div>
-        <p class="rnote" data-i="rNote">Approximate. A manager confirms the final menu and price.</p>
-        <div class="idea" id="idea" hidden><b data-i="rIdea">From our kitchen</b><p id="ideaText"></p></div>
-        <p class="err" id="estErr" hidden></p>
-        <a class="btn" href="#request" id="toReq"><span data-i="send">Send request</span><span class="arr" aria-hidden="true">→</span></a>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- REQUEST -->
-<section class="sec req" id="request" aria-labelledby="rqH">
-  <div class="shell req-grid">
-    <div>
-      <h2 id="rqH" class="rv" data-i="rqH">Send it to our managers.</h2>
-      <p class="lede rv" data-i="rqP">We’ll call to confirm the menu and the price. No payment now.</p>
-    </div>
-    <form class="form" id="reqForm" novalidate>
-      <div class="summary" id="summary" aria-live="polite"></div>
-      <div><label for="fName" data-i="fName">Name</label><input class="inp" id="fName" name="name" autocomplete="name" required maxlength="80"><p class="err" data-err="name" hidden></p></div>
-      <div><label for="fPhone" data-i="fPhone">Phone</label><input class="inp" id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30"><p class="err" data-err="phone" hidden></p></div>
-      <div><label for="fDate" data-i="fDate">Event date</label><input class="inp" id="fDate" name="date" type="date" required><p class="err" data-err="date" hidden></p></div>
-      <div><label for="fTime"><span data-i="fTime">Start time</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fTime" name="time" type="time"></div>
-      <div class="full"><label for="fAddr" data-i="fAddr">Address or neighborhood</label><input class="inp" id="fAddr" name="address" autocomplete="street-address" required maxlength="200"><p class="err" data-err="address" hidden></p></div>
-      <div class="full"><label for="fEmail"><span>Email</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fEmail" name="email" type="email" autocomplete="email" maxlength="120"><p class="err" data-err="email" hidden></p></div>
-      <div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
-      <p class="consent" data-i="consent">We use your phone number only to talk about this event.</p>
-      <div class="full"><button class="btn" type="submit" id="submitBtn"><span data-i="send">Send request</span><span class="arr" aria-hidden="true">→</span></button><p class="err" id="sendErr" hidden></p></div>
+      </div>
     </form>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="sec" aria-labelledby="faqH">
-  <div class="shell faq-grid">
-    <h2 id="faqH" class="rv" data-i="faqH">Before you ask.</h2>
-    <div class="rv" id="faq"></div>
-  </div>
-</section>
-
-<section class="final">
+<!-- GOOD TO KNOW -->
+<section class="know paper" aria-labelledby="knowH">
   <div class="shell">
-    <h2 data-i="finH">The dough is ready. Pick a date.</h2>
-    <a class="btn" href="#estimate"><span data-i="cta1">Get an estimate</span><span class="arr" aria-hidden="true">→</span></a>
+    <h2 id="knowH" class="rv" data-i="knowH">Good to know</h2>
+    <dl id="faq" class="rv"></dl>
   </div>
 </section>
 </main>
 
-<div class="estbar" id="estbar" aria-hidden="true"><div><small data-i="rcH">Your estimate</small><b id="ebTotal"></b></div><a class="btn sm" href="#request" tabindex="-1" data-i="send">Send request</a></div>
+<div class="estbar" id="estbar" aria-hidden="true"><div><small data-i="rcH">Approximate estimate</small><b id="ebTotal"></b></div><a class="btn sm" href="#contact" tabindex="-1"><span data-i="send">Send to our managers</span><i aria-hidden="true">→</i></a></div>
 
 <footer class="ftr">
-  <div><b>20th Avenue</b><a href="tel:+17182320525">(718) 232-0525</a></div>
-  <div><b>Coney Island Avenue</b><a href="tel:+17182338333">(718) 233-8333</a></div>
-  <div><b>Emmons Avenue</b><a href="tel:+17182474343">(718) 247-4343</a></div>
+  <div><b>20th Avenue</b>6201 20th Ave, Brooklyn<br><a href="tel:+17182320525">(718) 232-0525</a></div>
+  <div><b>Coney Island Avenue</b>2376 Coney Island Ave, Brooklyn<br><a href="tel:+17182338333">(718) 233-8333</a></div>
+  <div><b>Emmons Avenue</b>1809 Emmons Ave, Brooklyn<br><a href="tel:+17182474343">(718) 247-4343</a></div>
   <div><b>Laghman Express</b><a href="./" data-i="fHome">Home</a> · <a href="menu" data-i="fMenu">Menu</a> · <a href="order" data-i="fOrder">Order</a></div>
 </footer>
 
@@ -851,145 +603,145 @@ var OCC_PK={wedding:"feast",corporate:"table"};
 var PKS=["table","dastarkhan","feast"], SVS=["dropoff","setup","staffed"];
 
 var STR={
-en:{back:"← Main site",eyebrow:"Catering is open",h1:"We bring the whole table.",sub:"Hand-pulled laghman, dapanji and plov for 10 to 400 guests. We drive it over and set it up.",
- cta1:"Get an estimate",cta2:"See the menus",
- f1b:"100 Best",f1p:"The New York Times named us to its list of New York City’s 100 best restaurants in 2024, 2025 and 2026.",
- f2b:"Grade A",f2p:"From the NYC Health Department at our 20th Avenue and Coney Island Avenue kitchens, 2026 inspections.",
- f3b:"Halal",f3p:"Our menu is halal.",f4b:"By hand",f4p:"Every noodle is pulled by hand in our Brooklyn kitchens.",
+en:{back:"← Main site",cta:"Price your event",h1:"Catering",orCall:"or call",
+ sub:"Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our kitchens on 20th Avenue, Coney Island Avenue and Emmons Avenue.",
+ press:'The New York Times put Laghman Express on its list of the <b>100 best restaurants in New York City</b> in {2024}, again in {2025}, and again in {2026}.',
+ n1b:"Grade A",n1:"NYC Health Department, 2026 inspections: 20th Avenue in March, Coney Island Avenue in July.",
+ n2b:"Halal",n2:"Our menu is halal.",n3b:"By hand",n3:"Every noodle is pulled to order, the same way in all three kitchens.",
  quote:"Hearty Central Asian fare worth crossing the borough for.",
- pkH:"Three ways to feed a crowd.",pkP:"A manager goes through the menu with you by phone. Every dish can be swapped.",pkBadge:"We suggest",pkPick:"Price this menu",
- pk1n:"Family Table",pk1f:"Office lunches, meetings, family dinners.",
- pk2n:"Dastarkhan",pk2f:"Birthdays, holidays, the whole family at one table.",
- pk3n:"The Feast",pk3f:"Weddings, anniversaries, a hundred guests and more.",
+ msH:"Catering menus",msNote:"Prices are per guest and approximate. Any dish can be swapped when the manager calls.",
+ from:"from",perGuest:"per guest",pick:"Price this menu",stamp:"Our usual",
+ pk1n:"Family Table",pk1f:"Office lunches, meetings, family dinners",
+ pk2n:"Dastarkhan",pk2f:"Birthdays, holidays, the whole family at one table",
+ pk3n:"The Feast",pk3f:"Weddings, anniversaries, a hundred guests and more",
  pk1:["Hand-pulled laghman or Tashkent plov","Two salads","Samsa and non bread","Tea for the table"],
- pk2:["Laghman and plov","Big Plate Chicken (dapanji) for the middle of the table","Steamed manty and samsa","Salads, non bread, tea service"],
+ pk2:["Laghman and plov","Big Plate Chicken (dapanji) for the middle of the table","Steamed manty and samsa","Salads, non bread, tea"],
  pk3:["Beshbarmak or plov from the kazan","Dapanji and cumin lamb","Manty, samsa, mini buns","Salads, desserts, tea and drinks"],
- from:function(p){return "from "+p+" per guest"},
- howH:"From our kitchen to your table.",
- s1h:"Tell us about the day",s1p:"Date, guests, the occasion. The form below takes a minute.",
- s2h:"We call you back",s2p:"A manager confirms the menu, the time and the final price.",
- s3h:"We cook it fresh",s3p:"Noodles pulled by hand, plov from the kazan, packed hot for the road.",
- s4h:"We set the table",s4p:"Drop-off, set-up, or our staff serving your guests.",
- plH:"What lands on the table.",
- p1:["Dapanji","Big Plate Chicken"],p2:["Guyurou laghman","Hand-pulled noodles"],p3:["Manty","Steamed, pleated by hand"],p4:["Mini buns","Fried to order"],
- p5:["Cumin lamb","Off the wok"],p6:["Dry-fried noodles","Fired until the edges catch"],p7:["Non","Bread from the oven"],p8:["Tea","Poured for the table"],
- estH:"Price your event.",estP:"Change anything below. The estimate updates as you go.",
- lGuests:"Guests",lOcc:"Occasion",lMenu:"Menu",lService:"Service",lNotes:"Anything we should know?",
- phNotes:"Kids, vegetarian guests, a theme, the time you want to eat.",hNotes:"We’ll suggest a menu for your event.",suggest:"Suggest a menu",
+ whH:"Cooked in Brooklyn, brought to you",whP:"Three of our kitchens cook for catering. The manager tells you which one is cooking yours and when it leaves.",
+ s1h:"You send the details",s1p:"Date, guests, the occasion. The order sheet below takes two minutes.",
+ s2h:"We call you back",s2p:"To go through the menu, the time and the final price.",
+ s3h:"The kitchen cooks",s3p:"Noodles pulled by hand, plov from the kazan, packed hot for the road.",
+ s4h:"It arrives at your table",s4p:"Dropped off, or set up on request.",
+ yourTable:"your table",mapCap:"South Brooklyn, not to scale.",
+ osH:"Catering order",osNote:"Fill in the event and watch the estimate change. Nothing is charged; a manager calls to confirm.",osEvent:"The event",
+ lGuests:"Guests",lOcc:"Occasion",lMenu:"Menu",lService:"Service",lNotes:"Notes for the kitchen",
+ phNotes:"Kids, vegetarian guests, the time you want to eat.",suggest:"Ask the kitchen for a menu",askHelp:"A short suggestion based on your notes.",
  occ:{wedding:"Wedding",birthday:"Birthday",corporate:"Corporate",family:"Family gathering",holiday:"Holiday",other:"Other"},
  pkN:{table:"Family Table",dastarkhan:"Dastarkhan",feast:"The Feast"},
  sv:{dropoff:["Drop-off","We deliver, you serve."],setup:["Set-up","We arrange the table and leave."],staffed:["With staff","On request, confirmed by phone."]},
- rcH:"Approximate estimate",to:"to",byPhone:"by phone",rDelivery:"Delivery",rFood:"Food",rService:"Service",tax:"Tax",rNote:"Approximate. A manager confirms the final menu and price.",rIdea:"From our kitchen",
- pp:function(p){return "about "+p+" per guest"},thinking:"Thinking about your menu…",
+ rcH:"Approximate estimate",to:"to",byPhone:"by phone",rDelivery:"Delivery",rFood:"Food",rService:"Service",tax:"Tax",
+ rNote:"Approximate. The manager confirms the final menu and price by phone.",rIdea:"From the kitchen",
+ pp:function(p){return "about "+p+" per guest"},perGuestRow:function(p){return p+" per guest"},thinking:"Thinking about your menu…",
  ideaErr:"We couldn’t suggest a menu right now. Your manager will help by phone.",
- send:"Send request",rqH:"Send it to our managers.",rqP:"We’ll call to confirm the menu and the price. No payment now.",
+ send:"Send to our managers",
  fName:"Name",fPhone:"Phone",fDate:"Event date",fTime:"Start time",fAddr:"Address or neighborhood",opt:"(optional)",
  consent:"We use your phone number only to talk about this event.",
  eName:"Please add your name.",ePhone:"Please add a phone number we can call.",eDate:"Pick a date from tomorrow on.",eAddr:"Tell us where the event is.",eEmail:"This email doesn’t look right.",
  sending:"Sending…",sendErr:"We couldn’t send it. Please call any kitchen and we’ll take it by phone.",rate:"Too many requests from this device. Please call any kitchen.",
- doneH:"Request received.",doneP:function(r){return "Reference "+r+". A manager will call you to confirm the menu."},doneCall:"Need us sooner? Call any kitchen:",doneCallNow:"To be sure we see it today, please also call any kitchen:",
- guestsN:function(n){return n+" guests"},
- faqH:"Before you ask.",
- faq:[["What is the minimum order?","10 guests. For smaller groups, <a href=\"order\">order online</a> for pickup or delivery."],
+ received:"Received",doneP:function(r){return "Order sheet "+r+". A manager will call you to go through the menu."},
+ doneCall:"Need us sooner? Call any kitchen:",doneCallNow:"To be sure we see it today, please also call any kitchen:",
+ knowH:"Good to know",
+ faq:[["What is the smallest order?","10 guests. For fewer people, <a href=\"order\">order online</a> for pickup or delivery."],
   ["How far ahead should we book?","Send the date as soon as you know it. We’ll tell you right away if the kitchen is free. For weddings, earlier is better."],
   ["Is the food halal?","Our menu is halal."],
-  ["Where do you cater?","We cook in Brooklyn: Bensonhurst, Gravesend and Sheepshead Bay. Send the address and we’ll confirm delivery."],
-  ["Can you handle allergies or vegetarian guests?","Write it in the request. The manager will go through every dish with you."],
+  ["Where do you bring it?","We cook in Bensonhurst, Gravesend and Sheepshead Bay. Send the address and the manager confirms delivery."],
+  ["Allergies or vegetarian guests?","Write it in the notes. The manager will go through every dish with you."],
   ["How do we pay?","The manager confirms the final price and how to pay. Nothing is charged when you send the request."]],
- finH:"The dough is ready. Pick a date.",fHome:"Home",fMenu:"Menu",fOrder:"Order"},
-ru:{back:"← Главная",eyebrow:"Кейтеринг уже работает",h1:"Привезём весь стол.",sub:"Лагман ручной тяги, дапанджи и плов на компанию от 10 до 400 гостей. Привезём и накроем сами.",
- cta1:"Рассчитать стоимость",cta2:"Что входит",
- f1b:"100 лучших",f1p:"The New York Times включала нас в список 100 лучших ресторанов Нью-Йорка в 2024, 2025 и 2026 годах.",
- f2b:"Оценка A",f2p:"Санитарная инспекция Нью-Йорка, кухни на 20th Avenue и Coney Island Avenue, проверки 2026 года.",
- f3b:"Халяль",f3p:"Наше меню халяль.",f4b:"Руками",f4p:"Каждую лапшу тянут руками на наших кухнях в Бруклине.",
+ fHome:"Home",fMenu:"Menu",fOrder:"Order"},
+ru:{back:"← Главная",cta:"Рассчитать стоимость",h1:"Кейтеринг",orCall:"или позвоните",
+ sub:"Лагман ручной тяги, дапанджи и плов на компанию от 10 до 400 гостей. Готовим на наших кухнях на 20th Avenue, Coney Island Avenue и Emmons Avenue.",
+ press:'The New York Times включала Laghman Express в список <b>100 лучших ресторанов Нью-Йорка</b> в {2024}, снова в {2025} и снова в {2026} году.',
+ n1b:"Оценка A",n1:"Санитарная инспекция Нью-Йорка, проверки 2026 года: 20th Avenue в марте, Coney Island Avenue в июле.",
+ n2b:"Халяль",n2:"Наше меню халяль.",n3b:"Руками",n3:"Лапшу тянут под заказ, одинаково на всех трёх кухнях.",
  quote:"Сытная центральноазиатская кухня, ради которой стоит пересечь боро.",
- pkH:"Три способа накормить всех гостей.",pkP:"Менеджер обсудит меню с вами по телефону. Любое блюдо можно заменить.",pkBadge:"Советуем",pkPick:"Рассчитать этот вариант",
- pk1n:"Семейный стол",pk1f:"Обеды в офисе, встречи, семейные ужины.",
- pk2n:"Дастархан",pk2f:"Дни рождения, праздники, вся семья за одним столом.",
- pk3n:"Той",pk3f:"Свадьбы, юбилеи, сто гостей и больше.",
+ msH:"Меню кейтеринга",msNote:"Цены указаны с гостя и примерные. Любое блюдо можно заменить, когда позвонит менеджер.",
+ from:"от",perGuest:"с гостя",pick:"Рассчитать этот вариант",stamp:"Берут чаще",
+ pk1n:"Семейный стол",pk1f:"Обеды в офисе, встречи, семейные ужины",
+ pk2n:"Дастархан",pk2f:"Дни рождения, праздники, вся семья за одним столом",
+ pk3n:"Той",pk3f:"Свадьбы, юбилеи, сто гостей и больше",
  pk1:["Лагман ручной тяги или ташкентский плов","Два салата","Самса и лепёшки","Чай на стол"],
  pk2:["Лагман и плов","Дапанджи в центр стола","Манты на пару и самса","Салаты, лепёшки, чай"],
  pk3:["Бешбармак или плов из казана","Дапанджи и баранина с зирой","Манты, самса, мини-булочки","Салаты, десерты, чай и напитки"],
- from:function(p){return "от "+p+" с гостя"},
- howH:"С нашей кухни на ваш стол.",
- s1h:"Расскажите о празднике",s1p:"Дата, гости, повод. Форма ниже займёт минуту.",
- s2h:"Мы перезвоним",s2p:"Менеджер подтвердит меню, время и итоговую цену.",
- s3h:"Готовим свежее",s3p:"Лапша ручной тяги, плов из казана, упакуем горячим в дорогу.",
- s4h:"Накрываем стол",s4p:"Просто привезём, накроем или пришлём официантов.",
- plH:"Что будет на столе.",
- p1:["Дапанджи","Курица с картофелем на широкой лапше"],p2:["Гуйру-лагман","Лапша ручной тяги"],p3:["Манты","На пару, защипаны руками"],p4:["Мини-булочки","Жарим под заказ"],
- p5:["Баранина с зирой","Прямо из вока"],p6:["Жареная лапша","Обжаренная до хруста по краям"],p7:["Нон","Лепёшка из печи"],p8:["Чай","Наливаем на весь стол"],
- estH:"Рассчитайте стоимость.",estP:"Меняйте параметры, цена пересчитается сразу.",
- lGuests:"Гостей",lOcc:"Повод",lMenu:"Меню",lService:"Подача",lNotes:"Что нам важно знать?",
- phNotes:"Дети, вегетарианцы, тема праздника, во сколько ужин.",hNotes:"Подскажем меню под ваш праздник.",suggest:"Подобрать меню",
+ whH:"Готовим в Бруклине, привозим вам",whP:"Кейтеринг готовят три наши кухни. Менеджер скажет, какая готовит ваш заказ и когда он выезжает.",
+ s1h:"Вы присылаете детали",s1p:"Дата, гости, повод. Бланк заказа ниже займёт две минуты.",
+ s2h:"Мы перезваниваем",s2p:"Чтобы обсудить меню, время и итоговую цену.",
+ s3h:"Кухня готовит",s3p:"Лапша ручной тяги, плов из казана, упакуем горячим в дорогу.",
+ s4h:"Привозим к вашему столу",s4p:"Просто привезём или накроем, если попросите.",
+ yourTable:"ваш стол",mapCap:"Южный Бруклин, без масштаба.",
+ osH:"Бланк заказа",osNote:"Заполните детали праздника, оценка пересчитается сразу. Платить сейчас не нужно, менеджер перезвонит.",osEvent:"Праздник",
+ lGuests:"Гостей",lOcc:"Повод",lMenu:"Меню",lService:"Подача",lNotes:"Пожелания для кухни",
+ phNotes:"Дети, вегетарианцы, во сколько ужин.",suggest:"Попросить кухню подобрать меню",askHelp:"Короткий совет по вашим пожеланиям.",
  occ:{wedding:"Свадьба",birthday:"День рождения",corporate:"Корпоратив",family:"Семейный праздник",holiday:"Праздник",other:"Другое"},
  pkN:{table:"Семейный стол",dastarkhan:"Дастархан",feast:"Той"},
  sv:{dropoff:["Привезём","Подаёте сами."],setup:["Привезём и накроем","Расставим всё и уедем."],staffed:["С официантами","По запросу, подтвердим по телефону."]},
- rcH:"Примерная оценка",to:"до",byPhone:"по телефону",rDelivery:"Доставка",rFood:"Еда",rService:"Подача",tax:"Налог",rNote:"Это примерная оценка. Итоговое меню и цену подтвердит менеджер.",rIdea:"Совет кухни",
- pp:function(p){return "около "+p+" с гостя"},thinking:"Подбираем меню…",
+ rcH:"Примерная оценка",to:"до",byPhone:"по телефону",rDelivery:"Доставка",rFood:"Еда",rService:"Подача",tax:"Налог",
+ rNote:"Это примерная оценка. Итоговое меню и цену менеджер подтвердит по телефону.",rIdea:"Совет кухни",
+ pp:function(p){return "около "+p+" с гостя"},perGuestRow:function(p){return p+" с гостя"},thinking:"Подбираем меню…",
  ideaErr:"Сейчас не получилось подобрать меню. Менеджер поможет по телефону.",
- send:"Отправить заявку",rqH:"Отправьте заявку менеджерам.",rqP:"Мы перезвоним, чтобы подтвердить меню и цену. Платить сейчас ничего не нужно.",
+ send:"Отправить менеджерам",
  fName:"Имя",fPhone:"Телефон",fDate:"Дата праздника",fTime:"Время начала",fAddr:"Адрес или район",opt:"(необязательно)",
  consent:"Телефон нужен только чтобы обсудить этот праздник.",
  eName:"Укажите имя.",ePhone:"Укажите телефон для связи.",eDate:"Выберите дату, начиная с завтрашней.",eAddr:"Напишите, где будет праздник.",eEmail:"Проверьте email.",
  sending:"Отправляем…",sendErr:"Не удалось отправить. Позвоните на любую кухню, примем заявку по телефону.",rate:"Слишком много заявок с этого устройства. Позвоните на кухню.",
- doneH:"Заявка принята.",doneP:function(r){return "Номер "+r+". Менеджер позвонит, чтобы подтвердить меню."},doneCall:"Нужно быстрее? Позвоните на любую кухню:",doneCallNow:"Чтобы мы точно увидели заявку сегодня, позвоните, пожалуйста, на любую кухню:",
- guestsN:function(n){var m10=n%10,m100=n%100;return n+" "+(m10===1&&m100!==11?"гость":(m10>=2&&m10<=4&&(m100<12||m100>14)?"гостя":"гостей"))},
- faqH:"Частые вопросы.",
- faq:[["Какой минимальный заказ?","10 гостей. Для компании поменьше <a href=\"order\">закажите онлайн</a> самовывоз или доставку."],
+ received:"Принято",doneP:function(r){return "Бланк "+r+". Менеджер позвонит, чтобы обсудить меню."},
+ doneCall:"Нужно быстрее? Позвоните на любую кухню:",doneCallNow:"Чтобы мы точно увидели заявку сегодня, позвоните, пожалуйста, на любую кухню:",
+ knowH:"Полезно знать",
+ faq:[["Какой самый маленький заказ?","10 гостей. Для компании поменьше <a href=\"order\">закажите онлайн</a> самовывоз или доставку."],
   ["За сколько бронировать?","Пришлите дату, как только она известна. Мы сразу скажем, свободна ли кухня. Свадьбы лучше бронировать заранее."],
   ["Еда халяль?","Наше меню халяль."],
-  ["Куда вы привозите?","Мы готовим в Бруклине: Бенсонхерст, Грейвсенд и Шипсхед-Бей. Пришлите адрес, и мы подтвердим доставку."],
-  ["Учтёте аллергии и вегетарианцев?","Напишите об этом в заявке. Менеджер пройдётся с вами по каждому блюду."],
+  ["Куда вы привозите?","Мы готовим в Бенсонхерсте, Грейвсенде и Шипсхед-Бей. Пришлите адрес, и менеджер подтвердит доставку."],
+  ["Аллергии или вегетарианцы?","Напишите в пожеланиях. Менеджер пройдётся с вами по каждому блюду."],
   ["Как оплатить?","Менеджер подтвердит итоговую цену и способ оплаты. При отправке заявки ничего не списывается."]],
- finH:"Тесто готово. Выберите дату.",fHome:"Главная",fMenu:"Меню",fOrder:"Заказ"},
-zh:{back:"← 返回主页",eyebrow:"宴席外送 现已开放",h1:"整桌宴席，我们送到。",sub:"手工拉面、大盘鸡和抓饭，10 至 400 位宾客都能承办。我们送到现场，摆好餐桌。",
- cta1:"估算费用",cta2:"看看菜单",
- f1b:"百佳",f1p:"《纽约时报》于 2024、2025、2026 年连续三年将我们列入纽约百佳餐厅。",
- f2b:"A 级",f2p:"纽约市卫生局 2026 年检查评级：20 大道与康尼岛大道两家厨房。",
- f3b:"清真",f3p:"我们的菜单为清真。",f4b:"手工",f4p:"每一根面条都在我们布鲁克林的厨房里手工拉制。",
+ fHome:"Главная",fMenu:"Меню",fOrder:"Заказ"},
+zh:{back:"← 返回主页",cta:"估算费用",h1:"宴席外送",orCall:"或致电",
+ sub:"手工拉面、大盘鸡和抓饭，10 至 400 位宾客均可承办。由我们位于 20 大道、康尼岛大道和埃蒙斯大道的厨房烹制。",
+ press:'《纽约时报》于 {2024} 年将 Laghman Express 列入<b>纽约百佳餐厅</b>，{2025} 年再次入选，{2026} 年又一次入选。',
+ n1b:"A 级",n1:"纽约市卫生局 2026 年检查：20 大道（3 月），康尼岛大道（7 月）。",
+ n2b:"清真",n2:"我们的菜单为清真。",n3b:"手工",n3:"每一根面条都现点现拉，三家厨房做法一致。",
  quote:"值得穿过大半个布鲁克林去吃的扎实中亚菜。",
- pkH:"三种宴席，喂饱每一位客人。",pkP:"经理会通过电话与您确认菜单，每道菜都可以更换。",pkBadge:"推荐",pkPick:"估算此套餐",
- pk1n:"家宴",pk1f:"工作午餐、会议、家庭聚餐。",
- pk2n:"长桌宴",pk2f:"生日、节日，全家围坐一桌。",
- pk3n:"盛宴",pk3f:"婚礼、周年庆，百位宾客以上。",
+ msH:"宴席菜单",msNote:"价格按每位计算，仅供参考。经理致电时可更换任何菜品。",
+ from:"每位",perGuest:"起",pick:"估算此套餐",stamp:"最常点",
+ pk1n:"家宴",pk1f:"工作午餐、会议、家庭聚餐",
+ pk2n:"长桌宴",pk2f:"生日、节日，全家围坐一桌",
+ pk3n:"盛宴",pk3f:"婚礼、周年庆，百位宾客以上",
  pk1:["手工拉面或塔什干抓饭","两道沙拉","烤包子和馕","全桌茶水"],
  pk2:["拉面和抓饭","大盘鸡摆在餐桌中央","薄皮包子和烤包子","沙拉、馕、茶水"],
  pk3:["别什巴尔马克或大锅抓饭","大盘鸡和孜然羊肉","薄皮包子、烤包子、迷你包子","沙拉、甜点、茶水和饮品"],
- from:function(p){return "每位 "+p+" 起"},
- howH:"从我们的厨房，到您的餐桌。",
- s1h:"告诉我们您的活动",s1p:"日期、人数、场合。下方表格一分钟即可填好。",
- s2h:"我们回电",s2p:"经理会确认菜单、时间和最终价格。",
- s3h:"新鲜现做",s3p:"手工拉面、大锅抓饭，热腾腾打包上路。",
- s4h:"摆好餐桌",s4p:"送达、布置，或由我们的服务员现场服务。",
- plH:"端上桌的菜。",
- p1:["大盘鸡","土豆鸡块配宽面"],p2:["过油肉拌面","手工拉面"],p3:["薄皮包子","手工捏褶，现蒸"],p4:["迷你包子","现点现炸"],
- p5:["孜然羊肉","刚出锅"],p6:["干煸炒面","边缘焦香"],p7:["馕","炉中现烤"],p8:["茶","为全桌斟满"],
- estH:"估算您的宴席费用。",estP:"调整下方选项，估价即时更新。",
- lGuests:"人数",lOcc:"场合",lMenu:"菜单",lService:"服务方式",lNotes:"还有什么需要我们知道的？",
- phNotes:"儿童、素食者、主题、用餐时间……",hNotes:"我们会为您的活动推荐菜单。",suggest:"推荐菜单",
+ whH:"布鲁克林现做，送到您身边",whP:"我们有三家厨房承接宴席。经理会告诉您由哪家厨房制作、何时出发。",
+ s1h:"您发送活动信息",s1p:"日期、人数、场合。下方订单两分钟即可填好。",
+ s2h:"我们回电",s2p:"确认菜单、时间和最终价格。",
+ s3h:"厨房烹制",s3p:"手工拉面、大锅抓饭，热腾腾打包上路。",
+ s4h:"送到您的餐桌",s4p:"送达即可，或按需布置。",
+ yourTable:"您的餐桌",mapCap:"布鲁克林南部，非比例图。",
+ osH:"宴席订单",osNote:"填写活动信息，估价即时更新。现在无需付款，经理会致电确认。",osEvent:"活动",
+ lGuests:"人数",lOcc:"场合",lMenu:"菜单",lService:"服务方式",lNotes:"给厨房的备注",
+ phNotes:"儿童、素食者、用餐时间……",suggest:"请厨房推荐菜单",askHelp:"根据您的备注给出简短建议。",
  occ:{wedding:"婚礼",birthday:"生日",corporate:"公司活动",family:"家庭聚会",holiday:"节日",other:"其他"},
  pkN:{table:"家宴",dastarkhan:"长桌宴",feast:"盛宴"},
  sv:{dropoff:["送达","我们送到，您自行上菜。"],setup:["送达并布置","摆好餐桌后离开。"],staffed:["含服务员","按需安排，电话确认。"]},
- rcH:"参考估价",to:"至",byPhone:"电话确认",rDelivery:"配送",rFood:"餐食",rService:"服务",tax:"税",rNote:"此为估价，最终菜单和价格由经理确认。",rIdea:"厨房建议",
- pp:function(p){return "每位约 "+p},thinking:"正在为您搭配菜单…",
+ rcH:"参考估价",to:"至",byPhone:"电话确认",rDelivery:"配送",rFood:"餐食",rService:"服务",tax:"税",
+ rNote:"此为估价，最终菜单和价格由经理电话确认。",rIdea:"厨房建议",
+ pp:function(p){return "每位约 "+p},perGuestRow:function(p){return "每位 "+p},thinking:"正在为您搭配菜单…",
  ideaErr:"暂时无法推荐菜单，经理会在电话中为您安排。",
- send:"提交需求",rqH:"提交给我们的经理。",rqP:"我们会致电确认菜单和价格，现在无需付款。",
+ send:"提交给经理",
  fName:"姓名",fPhone:"电话",fDate:"活动日期",fTime:"开始时间",fAddr:"地址或街区",opt:"（选填）",
  consent:"您的电话仅用于沟通本次活动。",
  eName:"请填写姓名。",ePhone:"请填写可联系的电话。",eDate:"请选择明天或之后的日期。",eAddr:"请告诉我们活动地点。",eEmail:"邮箱格式不正确。",
  sending:"提交中…",sendErr:"提交失败，请致电任一厨房，我们电话受理。",rate:"此设备提交次数过多，请致电厨房。",
- doneH:"已收到您的需求。",doneP:function(r){return "编号 "+r+"。经理会致电确认菜单。"},doneCall:"着急的话，请致电任一厨房：",doneCallNow:"为确保我们今天看到您的需求，请同时致电任一厨房：",
- guestsN:function(n){return n+" 位"},
- faqH:"常见问题。",
+ received:"已收到",doneP:function(r){return "订单 "+r+"。经理会致电确认菜单。"},
+ doneCall:"着急的话，请致电任一厨房：",doneCallNow:"为确保我们今天看到您的需求，请同时致电任一厨房：",
+ knowH:"须知",
  faq:[["最少需要多少人？","10 位起。人数较少时，可<a href=\"order\">在线下单</a>自取或外送。"],
   ["需要提前多久预订？","确定日期后请尽快告诉我们，我们会马上确认厨房是否有空。婚礼建议尽早预订。"],
   ["食物是清真的吗？","我们的菜单为清真。"],
-  ["可以送到哪里？","我们的厨房位于布鲁克林的本森赫斯特、格雷夫森德和羊头湾。告诉我们地址，我们会确认能否送达。"],
-  ["可以照顾过敏或素食的客人吗？","请在需求中注明，经理会和您逐道确认菜品。"],
+  ["可以送到哪里？","我们的厨房位于本森赫斯特、格雷夫森德和羊头湾。告诉我们地址，经理会确认能否送达。"],
+  ["过敏或素食的客人？","请写在备注中，经理会和您逐道确认菜品。"],
   ["如何付款？","经理会确认最终价格和付款方式。提交需求时不会扣款。"]],
- finH:"面已和好，请定个日子。",fHome:"主页",fMenu:"菜单",fOrder:"点餐"}
+ fHome:"主页",fMenu:"菜单",fOrder:"点餐"}
 };
+var NYT={2024:"https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html",
+  2025:"https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html",
+  2026:"https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html"};
 
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 var lang=(function(){var s=store("lx_lang");if(s==="ru"||s==="zh"||s==="en")return s;
@@ -1009,51 +761,54 @@ function save(){store("lx_catering",JSON.stringify(state))}
 function money(c){return "$"+Math.round(c/100).toLocaleString("en-US")}
 
 /* ── estimate: same arithmetic as the server; the server re-prices every request ── */
-function ceil10(c){var st=CFG.roundToCents||1000;return Math.ceil(c/st)*st}
+function ceilStep(c){var st=CFG.roundToCents||1000;return Math.ceil(c/st)*st}
 function estimate(s){
   var g=Math.max(CFG.minGuests,Math.min(CFG.maxGuests,s.guests|0));
   var food=(CFG.packages[s.packageId]||0)*g, sv=CFG.services[s.service]||{}, service=0;
   if(s.service==="staffed"){var staff=Math.ceil(g/(sv.guestsPerStaff||25));service=staff*(sv.staffHourlyCents||0)*(sv.minHours||4)}
   else service=(sv.perGuestCents||0)*g;
   var tax=Math.round((food+service)*CFG.taxRate), exact=food+service+tax;
-  return {guests:g,foodCents:food,serviceCents:service,taxCents:tax,totalLowCents:ceil10(exact),totalHighCents:ceil10(exact*CFG.highMultiplier),perPersonCents:Math.round(exact/g)};
+  return {guests:g,foodCents:food,serviceCents:service,taxCents:tax,totalLowCents:ceilStep(exact),totalHighCents:ceilStep(exact*CFG.highMultiplier),perPersonCents:Math.round(exact/g)};
 }
 
 /* ── i18n ── */
 function paint(){
   document.documentElement.lang=lang==="zh"?"zh-CN":lang;
-  $$("[data-i]").forEach(function(el){var v=T[el.getAttribute("data-i")];
-    if(Array.isArray(v)){el.innerHTML="";el.appendChild(document.createTextNode(v[0]));var sm=document.createElement("small");sm.textContent=v[1];el.appendChild(sm)}
-    else if(typeof v==="string")el.textContent=v});
+  $$("[data-i]").forEach(function(el){var v=T[el.getAttribute("data-i")];if(typeof v==="string")el.textContent=v});
   $$("[data-ip]").forEach(function(el){el.placeholder=T[el.getAttribute("data-ip")]});
   $$("[data-list]").forEach(function(ul){ul.innerHTML="";T[ul.getAttribute("data-list")].forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)})});
-  $$("[data-from]").forEach(function(el){el.textContent=T.from(money(CFG.packages[el.getAttribute("data-from")]))});
+  $$("[data-from]").forEach(function(el){el.textContent=money(CFG.packages[el.getAttribute("data-from")])});
+  /* the press line carries three links: a static template, links from a fixed table */
+  $("#pressLead").innerHTML=T.press.replace(/\{(\d{4})\}/g,function(_,y){return '<a href="'+NYT[y]+'" target="_blank" rel="noopener">'+y+"</a>"});
   $("#lTaxL").textContent=T.tax+" "+(CFG.taxRate*100).toFixed(3).replace(/0+$/,"")+"%";
-  var faq=$("#faq");faq.innerHTML="";T.faq.forEach(function(q){var d=document.createElement("details");var s=document.createElement("summary");s.textContent=q[0];
-    var p=document.createElement("p");p.innerHTML=q[1];d.appendChild(s);d.appendChild(p);faq.appendChild(d)});
-  buildControls();renderEstimate(true);renderSummary();
+  var faq=$("#faq");faq.innerHTML="";T.faq.forEach(function(q){var w=document.createElement("div");var dt=document.createElement("dt");dt.textContent=q[0];
+    var dd=document.createElement("dd");dd.innerHTML=q[1];w.appendChild(dt);w.appendChild(dd);faq.appendChild(w)});
+  buildControls();renderEstimate(true);
   var lg=$("#lang");lg.innerHTML="";[["en","EN"],["ru","RU"],["zh","中文"]].forEach(function(p){var b=document.createElement("button");b.type="button";b.textContent=p[1];
     b.className=p[0]===lang?"on":"";b.setAttribute("aria-pressed",p[0]===lang);b.onclick=function(){if(lang===p[0])return;lang=p[0];T=STR[lang];store("lx_lang",lang);paint()};lg.appendChild(b)});
 }
 
 /* ── controls ── */
 function pressed(group,attr,val){$$("button",group).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute(attr)===val)})}
+function row(parent,attr,val,title,sub,right,onpick){
+  var b=document.createElement("button");b.type="button";b.setAttribute(attr,val);
+  var mid=document.createElement("div");var n=document.createElement("b");n.textContent=title;var s=document.createElement("span");s.textContent=sub;
+  mid.appendChild(n);mid.appendChild(s);b.appendChild(mid);var r=document.createElement("em");r.textContent=right||"";b.appendChild(r);
+  b.onclick=onpick;parent.appendChild(b);
+}
 function buildControls(){
   var occ=$("#occ");occ.innerHTML="";OCC.forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=T.occ[o];b.setAttribute("data-o",o);
-    b.onclick=function(){state.occasion=o;if(!state.pkTouched&&OCC_PK[o]!==undefined)state.packageId=OCC_PK[o];else if(!state.pkTouched)state.packageId="dastarkhan";sync()};occ.appendChild(b)});
-  var pk=$("#pkSeg");pk.innerHTML="";PKS.forEach(function(p){var b=document.createElement("button");b.type="button";b.setAttribute("data-p",p);
-    var n=document.createElement("b");n.textContent=T.pkN[p];var s=document.createElement("span");s.textContent=T.from(money(CFG.packages[p]));b.appendChild(n);b.appendChild(s);
-    b.onclick=function(){state.packageId=p;state.pkTouched=true;sync()};pk.appendChild(b)});
-  var sv=$("#svSeg");sv.innerHTML="";SVS.forEach(function(v){var b=document.createElement("button");b.type="button";b.setAttribute("data-s",v);
-    var n=document.createElement("b");n.textContent=T.sv[v][0];var s=document.createElement("span");s.textContent=T.sv[v][1];b.appendChild(n);b.appendChild(s);
-    b.onclick=function(){state.service=v;sync()};sv.appendChild(b)});
+    b.onclick=function(){state.occasion=o;if(!state.pkTouched)state.packageId=OCC_PK[o]||"dastarkhan";sync()};occ.appendChild(b)});
+  var pk=$("#pkSeg");pk.innerHTML="";PKS.forEach(function(p,i){
+    row(pk,"data-p",p,T.pkN[p],T["pk"+(i+1)+"f"],T.perGuestRow(money(CFG.packages[p])),function(){state.packageId=p;state.pkTouched=true;sync()})});
+  var sv=$("#svSeg");sv.innerHTML="";SVS.forEach(function(v){row(sv,"data-s",v,T.sv[v][0],T.sv[v][1],"",function(){state.service=v;sync()})});
   syncControls();
 }
 function syncControls(){
   pressed($("#occ"),"data-o",state.occasion);pressed($("#pkSeg"),"data-p",state.packageId);pressed($("#svSeg"),"data-s",state.service);
   $("#guests").value=state.guests;$("#gRange").value=state.guests;
 }
-function sync(){syncControls();renderEstimate();renderSummary();save();clearIdea()}
+function sync(){syncControls();renderEstimate();save();clearIdea()}
 
 var shown={low:0,high:0};
 function renderEstimate(instant){
@@ -1069,11 +824,6 @@ function renderEstimate(instant){
   if(instant||reduce||!window.gsap){shown.low=to.low;shown.high=to.high;draw();return}
   gsap.to(shown,{low:to.low,high:to.high,duration:.55,ease:"power3.out",overwrite:true,onUpdate:draw});
 }
-function renderSummary(){
-  var e=estimate(state), box=$("#summary");box.innerHTML="";
-  [T.guestsN(state.guests),T.occ[state.occasion],T.pkN[state.packageId],T.sv[state.service][0],money(e.totalLowCents)+" "+T.to+" "+money(e.totalHighCents)].forEach(function(t){
-    var s=document.createElement("span");s.textContent=t;box.appendChild(s)});
-}
 
 function setGuests(n){n=parseInt(n,10);if(isNaN(n))return;state.guests=Math.max(CFG.minGuests,Math.min(CFG.maxGuests,n));sync()}
 $("#gMinus").onclick=function(){setGuests(state.guests-(state.guests>100?10:5))};
@@ -1083,11 +833,11 @@ $("#guests").onchange=function(){setGuests(this.value)};
 $("#guests").onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();setGuests(this.value)}};
 
 $$("[data-pick]").forEach(function(b){b.onclick=function(){state.packageId=b.getAttribute("data-pick");state.pkTouched=true;sync();
-  var t=$("#estimate");t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}});
+  $("#order").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}});
 
 /* ── menu suggestion (the only call that wakes the model) ── */
 var ideaSeq=0;
-function clearIdea(){ideaSeq++;$("#idea").hidden=true;$("#estErr").hidden=true}
+function clearIdea(){ideaSeq++;$("#idea").hidden=true}
 $("#suggestBtn").onclick=function(){
   var seq=++ideaSeq, idea=$("#idea"), txt=$("#ideaText"), btn=this;
   idea.hidden=false;idea.classList.add("load");txt.textContent=T.thinking;btn.disabled=true;
@@ -1096,7 +846,7 @@ $("#suggestBtn").onclick=function(){
     notes:$("#notes").value.trim()||undefined,lang:lang,wantSuggestion:true})},20000)
   .then(function(r){if(seq!==ideaSeq)return;idea.classList.remove("load");
     if(r&&r.ok&&r.suggestion&&r.suggestion.text){txt.textContent=r.suggestion.text;
-      if(r.suggestion.packageId&&PKS.indexOf(r.suggestion.packageId)>=0&&r.suggestion.packageId!==state.packageId){state.packageId=r.suggestion.packageId;syncControls();renderEstimate();renderSummary();save()}}
+      if(r.suggestion.packageId&&PKS.indexOf(r.suggestion.packageId)>=0&&r.suggestion.packageId!==state.packageId){state.packageId=r.suggestion.packageId;syncControls();renderEstimate();save()}}
     else txt.textContent=T.ideaErr})
   .catch(function(){if(seq!==ideaSeq)return;idea.classList.remove("load");txt.textContent=T.ideaErr})
   .then(function(){btn.disabled=false});
@@ -1110,7 +860,7 @@ function fetchJSON(url,opt,ms){
     .finally(function(){t&&clearTimeout(t)});
 }
 
-/* ── request form ── */
+/* ── request ── */
 function tomorrow(){var d=new Date();d.setDate(d.getDate()+1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 $("#fDate").min=tomorrow();
 function uuid(){if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
@@ -1142,23 +892,21 @@ $("#reqForm").addEventListener("submit",function(ev){
     /* the server explains what it refused; say it rather than a generic error */
     err.textContent=r&&r._status===429?T.rate:(r&&(r.code==="VALIDATION"||r.code==="CATERING_UNAVAILABLE")&&r.error?r.error:T.sendErr);err.hidden=false})
   .catch(function(){err.textContent=T.sendErr;err.hidden=false})
-  .then(function(){btn.disabled=false;btn.firstChild.textContent=T.send});
+  .then(function(){if(document.body.contains(btn)){btn.disabled=false;btn.firstChild.textContent=T.send}});
 });
 function done(r){
-  var form=$("#reqForm");form.innerHTML="";
+  var c=$("#contact");c.innerHTML="";
   var box=document.createElement("div");box.className="done";box.setAttribute("role","status");box.tabIndex=-1;
-  var h=document.createElement("h3");h.textContent=T.doneH;
-  var p=document.createElement("p");var ref=r.reference||"";var line=T.doneP("\u0001");var parts=line.split("\u0001");
-  p.appendChild(document.createTextNode(parts[0]));var b=document.createElement("span");b.className="ref";b.textContent=ref;p.appendChild(b);p.appendChild(document.createTextNode(parts[1]||""));
-  var c=document.createElement("p");c.textContent=r.notified===false?T.doneCallNow:T.doneCall;
+  var st=document.createElement("span");st.className="received";st.textContent=T.received;
+  var p=document.createElement("p");var parts=T.doneP("\u0001").split("\u0001");
+  p.appendChild(document.createTextNode(parts[0]));var b=document.createElement("span");b.className="ref";b.textContent=r.reference||"";p.appendChild(b);p.appendChild(document.createTextNode(parts[1]||""));
+  var call=document.createElement("p");call.textContent=r.notified===false?T.doneCallNow:T.doneCall;
   var ph=document.createElement("div");ph.className="phones";
   [["20th Ave","+17182320525","(718) 232-0525"],["Coney Island Ave","+17182338333","(718) 233-8333"],["Emmons Ave","+17182474343","(718) 247-4343"]].forEach(function(k){
     var a=document.createElement("a");a.href="tel:"+k[1];a.textContent=k[0]+" "+k[2];ph.appendChild(a)});
-  box.innerHTML='<svg viewBox="0 0 600 70" aria-hidden="true"><path d="M0 62 H600" stroke="#d9c79f" stroke-width="3" stroke-dasharray="10 12"/><g id="byeVan" transform="translate(40 18)"><use href="#mini" width="88" height="44"/></g></svg>';
-  box.insertBefore(h,box.firstChild);box.insertBefore(p,h.nextSibling);box.insertBefore(c,p.nextSibling);box.insertBefore(ph,c.nextSibling);
-  form.appendChild(box);box.focus({preventScroll:true});
+  [st,p,call,ph].forEach(function(n){box.appendChild(n)});c.appendChild(box);box.focus({preventScroll:true});
   store("lx_catering_done",r.reference||"1");
-  if(window.gsap&&!reduce)gsap.to("#byeVan",{x:560,duration:2.4,ease:"power2.in",delay:.4});
+  if(window.gsap&&!reduce)gsap.from(st,{scale:1.8,autoAlpha:0,rotation:-14,duration:.45,ease:"back.out(2)"});
 }
 
 /* ── live config: prices follow the server ── */
@@ -1171,18 +919,13 @@ fetchJSON(API+"/api/catering/config",{method:"GET",headers:{}},8000).then(functi
   paint();
 }).catch(function(){});
 
-/* ── phone total bar: shown while the form is on screen and the receipt is not ── */
+/* ── phone total bar: shown while the event fields are on screen and the bill is not ── */
 if("IntersectionObserver" in window){
   var vis={form:false,rc:false}, bar=$("#estbar");
   var bo=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id==="estForm"?"form":"rc"]=e.isIntersecting});
     bar.classList.toggle("on",vis.form&&!vis.rc)},{threshold:0});
   bo.observe($("#estForm"));bo.observe($(".receipt"));
 }
-
-/* ── rail arrows ── */
-var rail=$("#rail");
-function railBy(dir){var card=rail.querySelector(".plate");rail.scrollBy({left:dir*(card?card.getBoundingClientRect().width+16:300),behavior:reduce?"auto":"smooth"})}
-$("#railPrev").onclick=function(){railBy(-1)};$("#railNext").onclick=function(){railBy(1)};
 
 /* ── reveals ── */
 if("IntersectionObserver" in window&&!reduce){
@@ -1192,114 +935,68 @@ if("IntersectionObserver" in window&&!reduce){
 
 paint();
 
-/* ── motion (needs GSAP; without it the scene simply stays drawn) ── */
+/* ── motion (needs GSAP; without it the table simply stays set) ── */
 function motion(){
   document.documentElement.classList.remove("motion");
-  if(!window.gsap){$$(".step").forEach(function(s){s.classList.add("on")});return}
+  if(!window.gsap){$$(".steps li").forEach(function(s){s.classList.add("on")});return}
   gsap.registerPlugin(ScrollTrigger,MotionPathPlugin);
-  buildBulbs();
   var mm=gsap.matchMedia();
   mm.add({mobile:"(max-width: 760px)",desktop:"(min-width: 761px)",reduce:"(prefers-reduced-motion: reduce)"},function(ctx){
-    var c=ctx.conditions;
-    var scene=$("#scene");
-    if(c.mobile)scene.setAttribute("viewBox",CAM.table);else{fitScene();window.addEventListener("resize",fitSoon);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitScene)}
-    var tl=heroTimeline(c.mobile);
+    var tl=setTable();
     if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))window.__lxHero=tl;
-    if(c.reduce){tl.progress(1).kill();$$(".step").forEach(function(s){s.classList.add("on")});return}
-    /* depth: clouds and skyline drift at different speeds as the hero leaves */
-    gsap.to(".cl",{x:function(i,el){return +el.getAttribute("data-d")||0},ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
-    gsap.to("#far,#bridge",{y:36,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
-    roadMotion(c.mobile);
+    if(ctx.conditions.reduce){tl.progress(1).kill();$$(".steps li").forEach(function(s){s.classList.add("on")});return}
+    /* as the table scrolls away the plates drift apart a little: the camera rising */
+    $$(".table .dish").forEach(function(el){
+      var r=el.getBoundingClientRect(), right=r.left+r.width/2>innerWidth/2;
+      gsap.to(el,{x:right?36:-36,y:-40,ease:"none",immediateRender:false,scrollTrigger:{trigger:".table",start:"top top",end:"bottom top",scrub:true}});
+    });
+    gsap.to(".menu-card",{y:-30,ease:"none",immediateRender:false,scrollTrigger:{trigger:".table",start:"top top",end:"bottom top",scrub:true}});
+    sheets();
+    route(ctx.conditions.mobile);
   });
-  /* images below the hero change the layout height; re-measure the road */
+  /* images below change the layout height; re-measure the triggers */
   window.addEventListener("load",function(){ScrollTrigger.refresh()});
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",motion);else motion();
 
-/* Desktop framing: as much detail as the width allows, but the roof sign
-   (its top sits ~413 scene units above the ground line) must clear the buttons. */
-/* phone camera: follow the van in, then pan to the table */
-var CAM={start:"40 324 640 600",van:"170 324 640 600",table:"772 324 700 640"};
-var fitT;function fitSoon(){clearTimeout(fitT);fitT=setTimeout(fitScene,120)}
-function fitScene(){
-  if(matchMedia("(max-width: 760px)").matches)return;
-  var hero=$(".hero"), hb=hero.getBoundingClientRect(), W=hb.width, H=hb.height;
-  var ctaB=$(".hero .ctas").getBoundingClientRect().bottom-hb.top;
-  var s=Math.min(W/1300,(H-ctaB-22)/413);
-  s=Math.max(s,W/1900,H/1150);
-  var w=W/s,h=H/s;
-  $("#scene").setAttribute("viewBox",[(830-w/2).toFixed(1),(900-h).toFixed(1),w.toFixed(1),h.toFixed(1)].join(" "));
-}
-
-function buildBulbs(){
-  var wire=$("#wire"), g=$("#bulbs"), L=wire.getTotalLength(), n=17, ns="http://www.w3.org/2000/svg";
-  for(var i=0;i<n;i++){var p=wire.getPointAtLength(L*(i+.5)/n);
-    var glow=document.createElementNS(ns,"circle");glow.setAttribute("cx",p.x);glow.setAttribute("cy",p.y+8);glow.setAttribute("r",20);glow.setAttribute("fill","url(#gBulb)");glow.setAttribute("class","bglow");glow.setAttribute("opacity","0.8");
-    var b=document.createElementNS(ns,"circle");b.setAttribute("cx",p.x);b.setAttribute("cy",p.y+8);b.setAttribute("r",6.5);b.setAttribute("fill","#ffd56b");b.setAttribute("class","bulb");
-    var cap=document.createElementNS(ns,"rect");cap.setAttribute("x",p.x-3);cap.setAttribute("y",p.y-1);cap.setAttribute("width",6);cap.setAttribute("height",4);cap.setAttribute("fill","#3a5244");
-    g.appendChild(glow);g.appendChild(cap);g.appendChild(b)}
-}
-
-/* The arrival, start to finish in about 4.5 seconds. The markup is the last
-   frame, so every tween here is a "from": stop it anywhere and the table is set. */
-function heroTimeline(mobile){
+/* The table is set in front of you: the runner unrolls, the menu card is put
+   down, then each plate. The markup is the last frame, so every tween is a
+   "from"; stop it anywhere and the table is set. */
+function setTable(){
   var tl=gsap.timeline({defaults:{ease:"power3.out"}});
-  var dishes=$$(".dish"), door={x:585,y:672};
-  tl.from(".hero-copy > *",{y:26,autoAlpha:0,duration:.9,stagger:.09,ease:"expo.out"},0)
-    .from("#sun,#sunGlow",{y:70,duration:2.2,ease:"sine.out"},0)
-    .from(".cl",{x:function(i){return i%2?140:-140},autoAlpha:0,duration:1.8,stagger:.08},0)
-    .from("#birds path",{x:-60,autoAlpha:0,duration:2.4,stagger:.15,ease:"sine.out"},.2)
-    .from("#far,#bridge",{y:60,autoAlpha:0,duration:1.2},.15)
-    .from("#rowL,#rowR",{y:80,duration:1.1},.3);
-  if(mobile)tl.fromTo("#scene",{attr:{viewBox:CAM.start}},{attr:{viewBox:CAM.van},duration:1.8,ease:"power2.inOut"},.4);
-  /* van rolls in, wheels turning with the distance travelled */
-  tl.from("#van",{x:-560,duration:1.7,ease:"power2.out"},.55)
-    .from("#van .wheel",{rotation:-1060,transformOrigin:"50% 50%",duration:1.7,ease:"power2.out"},.55)
-    .fromTo("#puffs",{autoAlpha:.9,x:0},{autoAlpha:0,x:-40,duration:1.2,ease:"sine.out"},.6)
-    .to("#vanBody",{rotation:1.6,svgOrigin:"345 -30",duration:.18,ease:"power2.out"},2.12)
-    .to("#vanBody",{rotation:0,svgOrigin:"345 -30",duration:.7,ease:"elastic.out(1.1,.45)"},2.3)
-    .from("#sign",{scale:0,transformOrigin:"50% 100%",duration:.6,ease:"back.out(2.4)"},2.35)
-    .to("#door",{scaleX:.12,skewY:-6,svgOrigin:"306 -110",duration:.55,ease:"power2.inOut"},2.4)
-    .fromTo("#glow",{autoAlpha:0},{autoAlpha:.85,duration:.5},2.5);
-  /* cloth rolls out along the table */
-  tl.fromTo("#clothRev",{attr:{width:0}},{attr:{width:672},duration:.95,ease:"power2.inOut"},2.55)
-    .set("#roll",{x:796,autoAlpha:1},2.55).to("#roll",{x:1458,duration:.95,ease:"power2.inOut"},2.55)
-    .to("#roll",{autoAlpha:0,duration:.2},3.45);
-  if(mobile)tl.to("#scene",{attr:{viewBox:CAM.table},duration:1.9,ease:"power2.inOut"},2.6);
-  /* dishes hop out of the door and land on the cloth */
-  dishes.forEach(function(el,i){
-    var m=/translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(el.getAttribute("transform")), fx=+m[1], fy=+m[2];
-    gsap.set(el,{x:fx,y:fy});el.removeAttribute("transform");
-    var at=3.15+i*.17, peak=Math.min(door.y,fy)-150-(i%2)*30;
-    tl.fromTo(el,{x:door.x,y:door.y,scale:.55,autoAlpha:0},{motionPath:{path:[{x:door.x,y:door.y},{x:(door.x+fx)/2,y:peak},{x:fx,y:fy}],curviness:1.25},
-      scale:1,autoAlpha:1,duration:.62,ease:"power1.inOut"},at)
-      .fromTo(el,{scaleY:.82,scaleX:1.12},{scaleY:1,scaleX:1,transformOrigin:"50% 100%",duration:.5,ease:"elastic.out(1,.4)",immediateRender:false},at+.6);
+  var w=$(".table").offsetWidth;
+  tl.fromTo(".cloth",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:1.25,ease:"power3.inOut"},0)
+    .fromTo(".cloth-roll",{x:0,autoAlpha:1},{x:w*1.04,duration:1.25,ease:"power3.inOut"},0)
+    .to(".cloth-roll",{autoAlpha:0,duration:.25},1.1)
+    .from(".menu-card",{y:-46,rotation:5,scale:1.06,autoAlpha:0,duration:1.1,ease:"expo.out"},.55);
+  [".d-laghman",".d-noodles",".d-dapanji",".d-tomatoes",".d-spoon"].forEach(function(sel,i){
+    var el=$(sel);if(!el||getComputedStyle(el).display==="none")return;
+    tl.from(el,{y:-34,scale:1.12,rotation:i%2?7:-7,autoAlpha:0,duration:.9,ease:"back.out(1.35)"},1.0+i*.16);
   });
-  /* steam finds its way up, twice, then stays as a soft wisp */
-  $$(".steam path").forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l+" "+l});
-    tl.fromTo(p,{strokeDashoffset:l,autoAlpha:.8},{strokeDashoffset:-l*.15,autoAlpha:.45,duration:1.6,ease:"sine.inOut",repeat:1},4.0+Math.random()*.4)});
-  /* the lights come on, one by one along the wire */
-  tl.fromTo(".bulb",{attr:{fill:"#e9dcb6"}},{attr:{fill:"#ffd56b"},duration:.12,stagger:.06,ease:"none"},4.05)
-    .fromTo(".bglow",{autoAlpha:0},{autoAlpha:.85,duration:.35,stagger:.06},4.05)
-    .fromTo("#sparks",{autoAlpha:0,scale:.4,transformOrigin:"50% 50%"},{autoAlpha:1,scale:1,duration:.4,ease:"back.out(3)"},4.25)
-    .to("#sparks",{autoAlpha:0,duration:.6},4.9)
-    .fromTo(".wins",{attr:{fill:"#e9d6a9"},opacity:.55},{attr:{fill:"#ffd27a"},opacity:1,duration:.6,stagger:.2},4.2);
-  /* a tap on the van: it honks back */
-  var van=$("#van");function honk(){if(gsap.isTweening("#vanBody"))return;
-    gsap.timeline().to("#vanBody",{y:-10,duration:.14,ease:"power2.out"}).to("#vanBody",{y:0,duration:.5,ease:"bounce.out"})
-      .fromTo("#sign",{rotation:-10},{rotation:0,transformOrigin:"50% 100%",duration:.8,ease:"elastic.out(1.2,.3)"},0)}
-  van.onclick=honk;van.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();honk()}};
   return tl;
 }
 
-/* How it works: the little van drives the road while the section scrolls by,
-   and each step lights up once the van has reached its pin. */
-function roadMotion(mobile){
-  var path=mobile?"#roadPathV":"#roadPath", vanEl="#miniVan", steps=$$(".step");
-  var marks=mobile?[.135,.385,.625,.865]:[.12,.37,.62,.87];
-  gsap.to(vanEl,{motionPath:{path:path,align:path,alignOrigin:[.5,.5],autoRotate:true},ease:"none",
-    scrollTrigger:{trigger:".road-wrap",start:mobile?"top 70%":"top 78%",end:mobile?"bottom 55%":"bottom 45%",scrub:.6,
-      onUpdate:function(st){steps.forEach(function(s,i){s.classList.toggle("on",st.progress>=marks[i]-.04)})}}});
+/* printed sheets are slid onto the table as they come into view */
+function sheets(){
+  $$(".sheet").forEach(function(el,i){
+    gsap.from(el,{y:70,rotation:i%2?-1.2:1.2,autoAlpha:0,duration:1.1,ease:"expo.out",scrollTrigger:{trigger:el,start:"top 85%",once:true}});
+  });
+}
+
+/* the map: routes draw from the kitchens to the table while the steps light up */
+function route(mobile){
+  var steps=$$("#steps li");
+  var tl=gsap.timeline({scrollTrigger:{trigger:"#where",start:mobile?"top 75%":"top 65%",end:mobile?"bottom 70%":"center 40%",scrub:.6,
+    onUpdate:function(st){steps.forEach(function(s,i){s.classList.toggle("on",st.progress>=i/4-.02)})}}});
+  /* a dashed line cannot be drawn with its own dash offset, so each route is
+     revealed by a solid mask stroke that grows along the same path */
+  $$(".rmask").forEach(function(p,i){
+    var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l});
+    tl.fromTo(p,{strokeDashoffset:l},{strokeDashoffset:0,duration:1,ease:"none"},i*.25);
+  });
+  tl.fromTo("#tablePin",{scale:0,transformOrigin:"50% 50%"},{scale:1,duration:.4,ease:"back.out(2)"},.7)
+    .set("#mapVan",{opacity:1},.9)
+    .to("#mapVan",{motionPath:{path:"#r20",align:"#r20",alignOrigin:[.5,.5],autoRotate:true},duration:1.4,ease:"none"},.9);
 }
 })();
 </script>
