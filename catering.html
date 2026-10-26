@@ -1295,8 +1295,10 @@ function setHome(){view=narrow.matches?{home:"20 318 660 660",aspect:1,minW:380}
 setHome();narrow.addEventListener&&narrow.addEventListener("change",setHome);
 /* the small streets (about 76 KB) are fetched once the map is near */
 (function(){
-  var p=$("#mMinor"),f=$("#mapFrame");if(!p||!f)return;
-  function load(){fetch("assets/catering/map-streets.txt").then(function(r){return r.ok?r.text():""}).then(function(d){if(d)p.setAttribute("d",d)}).catch(function(){})}
+  var p=$("#mMinor"),f=$("#mapFrame"),asked=false;if(!p||!f)return;
+  /* also a few seconds after the page has loaded, in case the observer never fires */
+  window.addEventListener("load",function(){setTimeout(load,4000)});
+  function load(){if(asked)return;asked=true;fetch("assets/catering/map-streets.txt").then(function(r){return r.ok?r.text():""}).then(function(d){if(d)p.setAttribute("d",d)}).catch(function(){})}
   if(!("IntersectionObserver" in window))return load();
   var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();load()}},{rootMargin:"1200px 0px"});
   io.observe(f);
