@@ -258,7 +258,7 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 .ask button{font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;padding:2px 0}
 .ask button[disabled]{opacity:.5}
 .ask small{color:var(--on-paper2);font-size:.82rem}
-.idea{margin-top:1rem;padding:1rem 1.1rem;background:#efe5cf;border-left:3px solid var(--gold-ink)}
+.idea{margin-top:1rem;padding:1rem 1.1rem;background:#efe5cf;border-top:1px solid var(--rule)}
 .idea b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.35rem}
 .idea p{font-family:var(--display);font-size:1.02rem;line-height:1.45}
 .idea.load p{color:#7a7060}
@@ -906,7 +906,7 @@ function done(r){
     var a=document.createElement("a");a.href="tel:"+k[1];a.textContent=k[0]+" "+k[2];ph.appendChild(a)});
   [st,p,call,ph].forEach(function(n){box.appendChild(n)});c.appendChild(box);box.focus({preventScroll:true});
   store("lx_catering_done",r.reference||"1");
-  if(window.gsap&&!reduce)gsap.from(st,{scale:1.8,autoAlpha:0,rotation:-14,duration:.45,ease:"back.out(2)"});
+  if(window.gsap&&!reduce)gsap.from(st,{scale:1.6,autoAlpha:0,rotation:-14,duration:.5,ease:"expo.out"});
 }
 
 /* ── live config: prices follow the server ── */
@@ -971,7 +971,7 @@ function setTable(){
     .from(".menu-card",{y:-46,rotation:5,scale:1.06,autoAlpha:0,duration:1.1,ease:"expo.out"},.55);
   [".d-laghman",".d-noodles",".d-dapanji",".d-tomatoes",".d-spoon"].forEach(function(sel,i){
     var el=$(sel);if(!el||getComputedStyle(el).display==="none")return;
-    tl.from(el,{y:-34,scale:1.12,rotation:i%2?7:-7,autoAlpha:0,duration:.9,ease:"back.out(1.35)"},1.0+i*.16);
+    tl.from(el,{y:-34,scale:1.12,rotation:i%2?7:-7,autoAlpha:0,duration:1,ease:"expo.out"},1.0+i*.16);
   });
   return tl;
 }
@@ -994,7 +994,7 @@ function route(mobile){
     var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l});
     tl.fromTo(p,{strokeDashoffset:l},{strokeDashoffset:0,duration:1,ease:"none"},i*.25);
   });
-  tl.fromTo("#tablePin",{scale:0,transformOrigin:"50% 50%"},{scale:1,duration:.4,ease:"back.out(2)"},.7)
+  tl.fromTo("#tablePin",{scale:0,transformOrigin:"50% 50%"},{scale:1,duration:.4,ease:"expo.out"},.7)
     .set("#mapVan",{opacity:1},.9)
     .to("#mapVan",{motionPath:{path:"#r20",align:"#r20",alignOrigin:[.5,.5],autoRotate:true},duration:1.4,ease:"none"},.9);
 }

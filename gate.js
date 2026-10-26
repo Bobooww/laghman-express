@@ -456,7 +456,7 @@
         ".lx-catband__btn:focus-visible{outline:2px solid #e0b25c;outline-offset:3px}" +
         ".lx-catband__plate{position:absolute;z-index:1;height:auto;opacity:0;transform:translateY(-26px) scale(1.1);" +
         "filter:drop-shadow(0 22px 26px rgba(3,8,5,.5)) drop-shadow(0 4px 6px rgba(3,8,5,.4));" +
-        "transition:transform 1s cubic-bezier(.34,1.4,.64,1),opacity .6s}" +
+        "transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .6s}" +
         ".lx-catband__plate.a{width:clamp(260px,27vw,400px);right:16%;top:6%;rotate:-9deg}" +
         ".lx-catband__plate.b{width:clamp(240px,24vw,360px);right:-3%;bottom:2%;rotate:12deg;transition-delay:.16s}" +
         ".lx-catband.in .lx-catband__plate{opacity:1;transform:none}" +
