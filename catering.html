@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="index, follow">
 <title>Catering | Laghman Express, Brooklyn</title>
-<meta name="description" content="Laghman Express catering for 10 to 400 guests: hand-pulled laghman, dapanji, plov, manty and samsa from our Brooklyn kitchens. See the menus and price your event in a minute.">
+<meta name="description" content="Laghman Express catering: lunch boxes, salads, canapés, hand-pulled laghman and plov for your event, delivered across New York City. See the full menu and request catering.">
 <link rel="canonical" href="https://laghmanexpress.com/catering">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Laghman Express">
 <meta property="og:title" content="Catering | Laghman Express">
-<meta property="og:description" content="Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our Brooklyn kitchens.">
+<meta property="og:description" content="From hand-pulled laghman and Uzbek plov to canapés, salads and party platters, delivered across New York City.">
 <meta property="og:url" content="https://laghmanexpress.com/catering">
 <meta property="og:image" content="https://laghmanexpress.com/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://laghman-orders.onrender.com" crossorigin>
 <link rel="preload" as="image" href="assets/catering/ikat.webp" type="image/webp">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Instrument+Sans:wght@400;600;700&family=Piazzolla:opsz,wght@8..30,400;8..30,600;8..30,700&family=Onest:wght@400;600;700&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","serviceType":"Catering","name":"Laghman Express Catering","areaServed":{"@type":"City","name":"Brooklyn, NY"},"provider":{"@type":"Restaurant","name":"Laghman Express","url":"https://laghmanexpress.com/","servesCuisine":["Central Asian","Uyghur","Halal"],"telephone":"+1-718-232-0525"},"url":"https://laghmanexpress.com/catering"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the smallest order?","acceptedAnswer":{"@type":"Answer","text":"10 guests. For fewer people, order online for pickup or delivery."}},{"@type":"Question","name":"Is the food halal?","acceptedAnswer":{"@type":"Answer","text":"Our menu is halal."}},{"@type":"Question","name":"How do we pay?","acceptedAnswer":{"@type":"Answer","text":"The manager confirms the final price and how to pay. Nothing is charged when you send the request."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","serviceType":"Catering","name":"Laghman Express Catering","areaServed":{"@type":"City","name":"New York, NY"},"provider":{"@type":"Restaurant","name":"Laghman Express","url":"https://laghmanexpress.com/","servesCuisine":["Central Asian","Uyghur","Halal"],"telephone":"+1-718-247-4343","email":"catering@laghmanexpress.com"},"url":"https://laghmanexpress.com/catering"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How far ahead should I order?","acceptedAnswer":{"@type":"Answer","text":"At least 4 days before your event."}},{"@type":"Question","name":"Pickup or delivery?","acceptedAnswer":{"@type":"Answer","text":"Both. Delivery is free within 2 miles. Farther out we deliver anywhere in New York City at a price agreed with you."}},{"@type":"Question","name":"Is the food halal?","acceptedAnswer":{"@type":"Answer","text":"Our menu is halal."}}]}]}</script>
 <style>
 :root{
   --ink:#0b120e; --ink2:#111b14; --pine:#16301f; --pined:#0f2417;
@@ -125,11 +125,13 @@ img{max-width:100%;display:block}
 .dish.spin::before{content:"";position:absolute;inset:3%;border-radius:50%;z-index:-1;transform:translateY(5%);
   background:radial-gradient(closest-side,rgba(3,8,5,.62) 72%,rgba(3,8,5,.3) 88%,transparent);filter:blur(12px)}
 .dish.spin img{display:block;width:100%;height:auto;-webkit-user-drag:none}
-.d-laghman{width:clamp(300px,31vw,480px);left:3vw;top:7%;rotate:-8deg}
-.d-noodles{width:clamp(290px,29vw,450px);right:2vw;top:2%;rotate:14deg}
-.d-dapanji{width:clamp(260px,27vw,420px);right:15vw;bottom:2%;rotate:-7deg}
-.d-tomatoes{width:clamp(110px,10vw,160px);left:27vw;bottom:3%;rotate:22deg}
-.d-spoon{width:clamp(78px,6.5vw,110px);left:3vw;bottom:5%;rotate:-28deg}
+.d-plov{width:clamp(300px,30vw,470px);left:3vw;top:7%;rotate:-8deg}
+.d-canape{width:clamp(280px,27vw,430px);right:2.5vw;top:3%;rotate:14deg}
+.d-veg{width:clamp(240px,24vw,380px);right:16vw;bottom:2%;rotate:-6deg}
+.d-beef{width:clamp(150px,13vw,210px);left:22vw;bottom:1%;rotate:-16deg}
+.d-sliders{width:clamp(190px,18vw,290px);left:2vw;bottom:6%;rotate:9deg}
+.d-salmon{width:clamp(150px,13vw,210px);right:1.5vw;bottom:7%;rotate:18deg}
+.d-mozz{width:clamp(130px,11vw,180px);left:31vw;top:1%;rotate:-10deg}
 
 /* the opening game: a canvas over the laid table and one small bar; pointer input is read on the table */
 .slice{position:absolute;inset:0;z-index:4;pointer-events:none}
@@ -155,37 +157,53 @@ img{max-width:100%;display:block}
 .mc-orn{display:flex;align-items:center;gap:.7rem;justify-content:center;margin:.6rem auto 1rem;width:62%;color:var(--gold-ink)}
 .mc-orn::before,.mc-orn::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
 .mc-orn span{width:7px;height:7px;transform:rotate(45deg);background:currentColor}
-.mc-sub{font-size:1rem;color:#3d4b40;max-width:32ch;margin:0 auto}
-.mc-actions{display:flex;flex-direction:column;align-items:center;gap:.7rem;margin-top:1.5rem}
-.mc-phone{font-size:.88rem;color:var(--on-paper2);border-bottom:1px solid var(--rule);padding-bottom:1px}
-.mc-phone:hover{color:var(--on-paper)}
+.mc-sub{font-size:.98rem;color:#3d4b40;max-width:36ch;margin:0 auto}
+.mc-actions{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-top:1.5rem}
+.mc-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem .9rem;font-size:.86rem}
+.mc-contact a{color:var(--on-paper2);border-bottom:1px solid var(--rule);padding-bottom:1px;white-space:nowrap}
+.mc-contact a:hover{color:var(--on-paper)}
 @media(max-width:760px){
   .table{min-height:0;padding:7.5rem 0 8.5rem}
   .cloth{top:7%;bottom:7%;background-size:420px 630px}
-  .d-laghman{width:64vw;left:-20vw;top:-4%}
-  .d-noodles{width:62vw;right:-22vw;bottom:-6%;top:auto}
-  .d-dapanji{width:46vw;right:-8vw;top:-2%;bottom:auto}
-  .d-tomatoes{width:26vw;left:4vw;bottom:-2%}
-  .d-spoon{display:none}
+  .d-plov{width:64vw;left:-20vw;top:-4%}
+  .d-canape{width:62vw;right:-22vw;bottom:-6%;top:auto}
+  .d-veg{width:46vw;right:-8vw;top:-2%;bottom:auto}
+  .d-beef{width:30vw;left:3vw;bottom:-2%}
+  .d-sliders,.d-salmon,.d-mozz{display:none}
   .menu-card{padding:2rem 1.5rem 1.8rem}
 }
 
 /* ── PRESS (paper) ─────────────────────────────────────── */
 .paper{background:var(--paper);color:var(--on-paper)}
 .press{padding:clamp(4.5rem,9vw,7.5rem) 0}
-.press-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
-.press-lead{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,3.3vw,2.75rem);line-height:1.18;letter-spacing:-.02em;color:#10261a}
-.press-lead b{font-weight:600;color:var(--gold-ink)}
-.press-lead a{border-bottom:2px solid rgba(138,100,32,.55);transition:border-color .3s var(--ease)}
-.press-lead a:hover{border-color:var(--gold-ink)}
-.press-notes{display:grid;border-top:1px solid var(--rule)}
-.press-notes div{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
-.press-notes b{font-family:var(--display);font-weight:600;font-size:1.15rem}
-.press-notes span{color:var(--on-paper2);font-size:.92rem}
-.press-quote{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;margin:clamp(1rem,3vw,2rem) 0 0;padding-top:1.4rem;border-top:1px solid var(--rule)}
-.press-quote q{font-family:var(--display);font-size:clamp(1.15rem,1.9vw,1.4rem);quotes:"\201C" "\201D"}
-.press-quote cite{font-style:normal;color:var(--on-paper2);font-size:.88rem}
-@media(max-width:860px){.press-grid{grid-template-columns:1fr}}
+/* set like the owner's sketch: the honour on the left, what catering means on the right, a gold hairline between */
+.pr-grid{display:grid;grid-template-columns:1.35fr 1fr;align-items:center}
+.pr-left{padding-right:clamp(2rem,5vw,4.5rem)}
+.pr-eye{color:var(--gold-ink);letter-spacing:.42em}
+.pr-nyt{font-family:var(--display);font-weight:600;font-size:clamp(2rem,4.2vw,3.3rem);letter-spacing:-.035em;line-height:1.02;color:var(--gold-ink);margin-top:.7rem}
+.pr-title{font-size:clamp(2.6rem,5.4vw,4.5rem);letter-spacing:-.045em;line-height:.98;color:#10261a;margin-top:.25rem}
+:lang(ru) .pr-title{font-size:clamp(2.3rem,4.6vw,3.8rem)}
+.pr-100{color:var(--gold-ink)}
+.pr-years{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;margin:1.1rem 0 0;padding:0;font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,2.9vw,2.3rem);color:var(--gold-ink);font-variant-numeric:lining-nums}
+.pr-years li+li::before{content:"·";margin:0 .4em;opacity:.7}
+.pr-years a{border-bottom:2px solid rgba(138,100,32,.35);transition:border-color .3s var(--ease)}
+.pr-years a:hover{border-color:var(--gold-ink)}
+.pr-years i{font-style:normal;font-size:.42em;vertical-align:.95em;margin-left:.12em;font-family:var(--sans)}
+.pr-tag{margin-top:1.2rem;font-size:clamp(1.02rem,1.5vw,1.2rem);color:#2c3a30}
+.pr-right{padding-left:clamp(2rem,5vw,4.5rem);border-left:1px solid rgba(138,100,32,.45)}
+.pr-h{font-size:clamp(2rem,3.6vw,3rem);letter-spacing:-.035em;color:#10261a}
+.pr-rows{margin:1.2rem 0 0;display:grid}
+.pr-rows div{display:grid;grid-template-columns:minmax(8.5rem,.85fr) 1fr;padding:1.15rem 0;border-top:1px solid rgba(138,100,32,.35)}
+.pr-rows div:first-child{border-top:0}
+.pr-rows dt{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,1.8vw,1.45rem);line-height:1.12;color:#10261a;padding-right:1.2rem}
+.pr-rows dd{margin:0;color:var(--on-paper2);font-size:.95rem;border-left:1px solid rgba(138,100,32,.35);padding-left:1.2rem}
+.pr-foot{margin-top:clamp(2.4rem,4.5vw,3.6rem);padding-top:1.6rem;border-top:1px solid rgba(138,100,32,.45);text-align:center;font-family:var(--display);font-size:clamp(1.35rem,2.4vw,1.9rem);color:#10261a;text-wrap:balance}
+@media(max-width:860px){
+  .pr-grid{grid-template-columns:1fr}
+  .pr-left{padding-right:0}
+  .pr-right{padding:2rem 0 0;margin-top:2.2rem;border-left:0;border-top:1px solid rgba(138,100,32,.45)}
+}
+@media(max-width:480px){.pr-rows div{grid-template-columns:1fr;gap:.35rem}.pr-rows dd{border-left:0;padding-left:0}}
 
 /* ── PRINTED SHEETS on the dark table ──────────────────── */
 .on-table{padding:clamp(4.5rem,9vw,7.5rem) 0;background:#0d1510 radial-gradient(90% 70% at 50% 20%,#141f18,#0b120e 70%)}
@@ -195,32 +213,77 @@ img{max-width:100%;display:block}
 .sheet-head h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.035em;color:#10261a}
 .sheet-head p{color:var(--on-paper2);font-size:.9rem;max-width:34ch}
 
-/* the menus, set like the restaurant's own card */
-/* equal padding on every column, the outer two pulled flush by the negative margin */
-.ms-cols{display:grid;grid-template-columns:repeat(3,1fr);margin:0 -1.5rem}
-.ms-col{position:relative;padding:1.6rem 1.5rem 1.4rem;display:flex;flex-direction:column}
-.ms-col+.ms-col{border-left:1px solid var(--rule)}
-.ms-col figure{margin:0 0 1.1rem;aspect-ratio:4/3;overflow:hidden;background:#d9ceb5}
-@media(max-width:760px){.ms-col figure{aspect-ratio:16/10}}
-.ms-col figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
-@media(hover:hover){.ms-col:hover figure img{transform:scale(1.04)}}
-.ms-col h3{font-size:clamp(1.45rem,2.3vw,1.9rem);color:#10261a}
-.ms-for{color:var(--on-paper2);font-size:.9rem;margin:.3rem 0 .9rem}
-.ms-col ul{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.42rem}
-.ms-col li{font-size:.93rem;padding-left:1rem;position:relative}
-.ms-col li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;transform:rotate(45deg);background:var(--copper)}
-.ms-price{margin-top:auto;display:flex;align-items:baseline;gap:.4rem;padding-top:1rem;border-top:1px dashed var(--rule)}
-.ms-price b{font-family:var(--display);font-size:1.9rem;font-weight:600;color:#10261a;font-variant-numeric:tabular-nums}
-.ms-price span{color:var(--on-paper2);font-size:.85rem}
-.ms-pick{align-self:flex-start;margin-top:.9rem;font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;padding-bottom:1px}
-.ms-pick:hover{color:var(--gold-ink)}
-.stamp{position:absolute;top:2.4rem;right:2.2rem;z-index:1;rotate:9deg;padding:.4rem .7rem;border:2px solid #9b3b2a;color:#9b3b2a;background:rgba(251,246,234,.86);
-  font:700 .68rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;border-radius:4px}
-@media(max-width:860px){
-  .ms-cols{grid-template-columns:1fr;margin:0}
-  .ms-col{padding:1.6rem 0}
-  .ms-col+.ms-col{border-left:0;border-top:1px solid var(--rule)}
-  .stamp{right:.8rem;top:2.4rem}
+/* the menu carousel: eight cards on the printed sheet, swiped or stepped with the arrows */
+.menu-sheet .sheet-head p{margin-top:.5rem}
+.cr-nav{display:flex;gap:.5rem}
+.cr-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(27,42,32,.3);font-size:1.1rem;color:#10261a;transition:background .3s var(--ease),opacity .3s var(--ease)}
+.cr-nav button:hover{background:var(--pine);color:var(--cream);border-color:var(--pine)}
+.cr-nav button[disabled]{opacity:.3;pointer-events:none}
+.cr-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2.4rem)/3.2);column-gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;padding:1.6rem 0 .4rem;scrollbar-width:none}
+.cr-track::-webkit-scrollbar{display:none}
+.cr-card{scroll-snap-align:start;display:flex;flex-direction:column;padding:.9rem .9rem 1.1rem;border-radius:14px;background:#fffaf0;border:1px solid var(--rule);
+  transition:transform .6s var(--ease-soft),box-shadow .6s var(--ease-soft)}
+@media(hover:hover){.cr-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(27,42,32,.6)}.cr-card:hover .cr-pic img{transform:scale(1.05)}.cr-card:hover .cr-go i{transform:translateX(3px)}}
+.cr-pic{position:relative;aspect-ratio:4/3;border-radius:10px;background:radial-gradient(75% 65% at 50% 55%,#f1e7d0,#e3d4b5)}
+.cr-pic img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain;filter:drop-shadow(0 14px 12px rgba(27,42,32,.3));transition:transform 1.2s var(--ease)}
+.cr-i{margin-top:.9rem;font-size:.72rem;font-weight:700;letter-spacing:.16em;color:var(--gold-ink);font-variant-numeric:tabular-nums}
+.cr-card h3{font-size:clamp(1.3rem,1.9vw,1.6rem);color:#10261a;margin-top:.25rem}
+.cr-card>p{color:var(--on-paper2);font-size:.9rem;margin-top:.3rem}
+.cr-card .cr-price{margin-top:auto;padding-top:1rem;display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem;color:var(--on-paper2);font-size:.86rem}
+.cr-price b{font-family:var(--display);font-size:1.6rem;font-weight:600;color:#10261a;font-variant-numeric:tabular-nums}
+.cr-go{margin-top:.75rem;display:inline-flex;align-items:center;gap:.4rem;font-weight:600;font-size:.9rem;color:var(--pine)}
+.cr-go i{font-style:normal;transition:transform .5s var(--ease-soft)}
+@media(max-width:900px){.cr-track{grid-auto-columns:calc((100% - 1.2rem)/2.2)}}
+@media(max-width:560px){.cr-track{grid-auto-columns:80%;column-gap:.9rem}.cr-nav button{width:42px;height:42px}}
+
+/* ── THE FULL MENU (paper) ─────────────────────────────── */
+.fm{padding:clamp(4.5rem,9vw,7rem) 0;background:#f8f2e4}
+.fm-head h2{font-size:clamp(2.2rem,4.4vw,3.4rem);letter-spacing:-.035em;color:#10261a}
+.fm-head p{color:var(--on-paper2);margin-top:.7rem;max-width:56ch}
+/* section tabs stay under the header while the menu is read */
+.fm-nav{position:sticky;top:var(--hdr,57px);z-index:20;display:flex;gap:.4rem;overflow-x:auto;margin:1.8rem calc(-1*max(4vw,(100vw - 1180px)/2)) 0;
+  padding:.7rem max(4vw,(100vw - 1180px)/2);background:rgba(248,242,228,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--rule);scrollbar-width:none}
+.fm-nav::-webkit-scrollbar{display:none}
+.fm-nav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:.45rem .95rem;border-radius:100px;border:1px solid var(--rule);
+  font-size:.88rem;font-weight:600;white-space:nowrap;color:var(--on-paper);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.fm-nav a:hover{border-color:var(--on-paper)}
+.fm-nav a.on{background:var(--pine);border-color:var(--pine);color:var(--cream)}
+.fm-cat{padding-top:clamp(2.4rem,4.5vw,3.4rem);scroll-margin-top:calc(var(--hdr,57px) + 58px)}
+.fm-cat>header{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem 1.2rem;flex-wrap:wrap;padding-bottom:.8rem;border-bottom:2px solid var(--on-paper)}
+.fm-cat h3{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.03em;color:#10261a}
+.fm-cat>header p{color:var(--on-paper2);font-size:.88rem}
+.fm-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(1.4rem,3vw,2.6rem)}
+.fm-item{display:flex;flex-direction:column;padding:1.5rem 0 1.4rem;border-bottom:1px solid var(--rule)}
+/* the photo always sits in the same 4:3 box, whatever its own shape, so the names line up */
+.fm-pic{position:relative;aspect-ratio:4/3;margin-bottom:.8rem}
+.fm-pic img{position:absolute;inset:3%;width:94%;height:94%;object-fit:contain;filter:drop-shadow(0 16px 14px rgba(27,42,32,.26))}
+.fm-item h4{margin:0;font-family:var(--display);font-weight:600;font-size:1.22rem;line-height:1.15;letter-spacing:-.01em;color:#10261a;text-wrap:balance}
+.fm-item p{font-size:.9rem;color:var(--on-paper2);margin-top:.35rem}
+.fm-item .fm-cal{font-size:.78rem;color:#7d7a68}
+.fm-item .fm-price{margin-top:auto;padding-top:.8rem;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;font-size:.88rem;color:var(--on-paper)}
+.fm-price b{font-weight:700;color:#10261a;font-variant-numeric:tabular-nums}
+.fm-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center;padding:1.6rem 0}
+.fm-box .fm-pic{margin:0;width:100%;max-width:460px;justify-self:center}
+.fm-lead{font-family:var(--display);font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.35;color:#10261a}
+.fm-kinds{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 1.4rem;padding:0}
+.fm-kinds li{padding:.4rem .85rem;border-radius:100px;background:var(--card);border:1px solid var(--rule);font-size:.88rem}
+.fm-tiers{display:grid;border-top:2px solid var(--on-paper)}
+.fm-tiers div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--rule);font-size:.95rem}
+.fm-tiers b{font-family:var(--display);font-size:1.2rem;font-weight:600;color:#10261a;font-variant-numeric:tabular-nums}
+.fm-tiers span:last-child{color:var(--on-paper2)}
+@media(max-width:900px){.fm-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.fm-box{grid-template-columns:1fr}}
+/* a phone reads the menu as a list: photo on the left, words on the right */
+@media(max-width:560px){
+  .fm-grid{grid-template-columns:1fr}
+  .fm-item{display:grid;grid-template-columns:36% 1fr;column-gap:1rem;align-items:start;padding:1.1rem 0}
+  .fm-item .fm-pic{grid-row:1/span 4;margin:0}
+  .fm-item>*:not(.fm-pic){grid-column:2}
+  .fm-item h4{font-size:1.08rem}
+  .fm-item p{font-size:.86rem}
+  .fm-item .fm-price{margin-top:0;padding-top:.5rem;gap:.1rem .9rem}
 }
 
 /* ── WHERE IT COMES FROM (paper + map) ─────────────────── */
@@ -236,9 +299,14 @@ img{max-width:100%;display:block}
 .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.95rem;font:600 1.05rem/1 var(--display);color:var(--gold-ink)}
 .steps b{font-weight:600}
 .steps span{display:block;color:var(--on-paper2);font-size:.92rem}
-.kitchens{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:.5rem;font-size:.88rem;color:var(--on-paper2)}
-.kitchens b{color:var(--on-paper);font-weight:600}
-.kitchens a{border-bottom:1px solid var(--rule);white-space:nowrap}
+.deliv{margin-top:1.6rem;padding:1rem 1.15rem;border-radius:10px;background:#ece1c8}
+.deliv b{display:block;font-weight:600;color:#10261a}
+.boroughs{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0 0;padding:0}
+.boroughs li{padding:.32rem .75rem;border-radius:100px;background:var(--card);font-size:.85rem}
+.reach{margin-top:1.4rem;display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1.2rem;font-size:.95rem}
+.reach span{flex-basis:100%;font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+.reach a{font-weight:600;border-bottom:1px solid var(--rule);white-space:nowrap}
+.reach a:hover{border-color:currentColor}
 .map{grid-area:map;align-self:center;margin:0;position:relative;min-width:0}
 .map-search{margin-bottom:1rem}
 .map-form{display:flex;gap:.8rem;align-items:flex-end;flex-wrap:wrap}
@@ -261,58 +329,37 @@ img{max-width:100%;display:block}
 .map-result{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:baseline;justify-content:space-between;margin-top:.9rem;min-height:2.8rem}
 .map-result p{font-size:.95rem;color:var(--on-paper);max-width:48ch}
 .map-result b{font-weight:600}
+.map-result .vd{display:block;margin-top:.3rem;font-weight:600;color:var(--pine)}
+.map-result .vd.far{color:var(--gold-ink)}
 .map-result small{display:block;color:var(--on-paper2);font-size:.82rem;margin-top:.15rem}
 .map-use{font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;white-space:nowrap}
 .map-use[disabled]{color:var(--on-paper2);border-color:transparent}
 @media(max-width:860px){.where-grid{grid-template-columns:1fr;grid-template-areas:"head" "map" "body";grid-template-rows:auto}.map{margin-top:1.8rem}}
 
-/* ── ORDER SHEET ───────────────────────────────────────── */
-.os-grid{display:grid;grid-template-columns:1.1fr .9fr}
-.os-event{padding:1.6rem 2rem 0 0;border:0;margin:0;min-width:0}
-.os-side{padding:1.6rem 0 0 2rem;border-left:1px solid var(--rule)}
+/* ── REQUEST SHEET ─────────────────────────────────────── */
 .os-label{display:block;font-size:.95rem;font-weight:600;color:#10261a;margin-bottom:.65rem}
-.field{margin-bottom:1.7rem}
-.guests{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.stepper{display:inline-flex;align-items:center;border-bottom:2px solid var(--on-paper)}
-.stepper button{width:44px;height:48px;font-size:1.4rem;color:var(--pine)}
-.stepper input{width:3.4ch;background:transparent;border:0;color:#10261a;font:600 2.1rem/1 var(--display);text-align:center;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
-.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-input[type=range]{flex:1;min-width:160px;accent-color:var(--pine);height:30px}
-.chips{display:flex;flex-wrap:wrap;gap:.45rem}
 .chip{padding:.55rem .95rem;border-radius:100px;border:1px solid var(--rule);font-size:.9rem;color:var(--on-paper);min-height:42px;
   transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
 .chip:hover{border-color:var(--on-paper)}
 .chip[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:var(--cream)}
-.rows{display:grid;border-top:1px solid var(--rule)}
-.rows button{display:grid;grid-template-columns:22px 1fr auto;align-items:center;gap:.8rem;text-align:left;padding:.8rem 0;border-bottom:1px solid var(--rule);min-height:56px}
-.rows button::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid var(--on-paper);box-shadow:inset 0 0 0 3px var(--card);transition:background .3s var(--ease)}
-.rows button[aria-pressed=true]::before{background:var(--pine)}
-.rows b{display:block;font-weight:600}
-.rows span{display:block;color:var(--on-paper2);font-size:.84rem}
-.rows em{font-style:normal;color:var(--on-paper2);font-size:.86rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rq-grid{display:grid;grid-template-columns:.8fr 1.2fr}
+.rq-side{padding:1.8rem 2rem 0 0;border-right:1px solid var(--rule)}
+.rq-h{font-weight:600;color:#10261a}
+.rq-tel{display:block;margin-top:.35rem;font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,3vw,2.4rem);letter-spacing:-.025em;color:#10261a;font-variant-numeric:lining-nums}
+.rq-mail{display:inline-block;margin-top:.25rem;font-weight:600;color:var(--pine);border-bottom:1px solid currentColor;overflow-wrap:anywhere}
+.rq-terms{list-style:none;margin:1.8rem 0 0;padding:1.2rem 0 0;border-top:1px dashed var(--rule);display:grid;gap:.6rem;font-size:.9rem;color:var(--on-paper2)}
+.rq-terms li{position:relative;padding-left:1rem}
+.rq-terms li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;transform:rotate(45deg);background:var(--copper)}
 .inp,textarea.inp{width:100%;background:transparent;color:var(--on-paper);border:0;border-bottom:1.5px solid rgba(27,42,32,.4);border-radius:0;
   padding:.65rem 0;font:inherit;font-size:1rem;min-height:46px;transition:border-color .3s var(--ease)}
 .inp::placeholder{color:rgba(27,42,32,.48)}
 .inp:focus{outline:none;border-color:var(--pine);box-shadow:0 1.5px 0 var(--pine)}
 textarea.inp{min-height:84px;resize:vertical;border:1.5px solid rgba(27,42,32,.3);padding:.7rem .8rem;border-radius:6px}
 textarea.inp:focus{box-shadow:none}
-input[type=date].inp,input[type=time].inp{color-scheme:light}
-.ask{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:.7rem}
-.ask button{font-weight:600;font-size:.9rem;color:var(--pine);border-bottom:1.5px solid currentColor;padding:2px 0}
-.ask button[disabled]{opacity:.5}
-.ask small{color:var(--on-paper2);font-size:.82rem}
-.idea{margin-top:1rem;padding:1rem 1.1rem;background:#efe5cf;border-top:1px solid var(--rule)}
-.idea b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:.35rem}
-.idea p{font-family:var(--display);font-size:1.02rem;line-height:1.45}
-.idea.load p{color:#7a7060}
-.bill .lines{display:grid;gap:.45rem;padding:0 0 1rem;border-bottom:1px dashed var(--rule)}
-.bill .lines div{display:flex;justify-content:space-between;gap:1rem;font-size:.93rem;font-variant-numeric:tabular-nums}
-.bill .lines span:first-child{color:var(--on-paper2)}
-.total{font-family:var(--display);font-weight:600;font-size:clamp(2.2rem,4vw,3rem);letter-spacing:-.03em;margin:1rem 0 .1rem;color:#10261a;font-variant-numeric:tabular-nums;line-height:1.05}
-.total .to{font:600 .45em/1 var(--sans);letter-spacing:0;color:var(--on-paper2);margin-left:.3em;white-space:nowrap}
-.pp{color:var(--on-paper2);font-size:.9rem}
-.rnote{font-size:.82rem;color:var(--on-paper2);margin-top:.6rem}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.1rem;margin-top:1.8rem;padding-top:1.4rem;border-top:2px solid var(--on-paper)}
+input[type=date].inp{color-scheme:light}
+input[type=number].inp{-moz-appearance:textfield}
+input[type=number].inp::-webkit-outer-spin-button,input[type=number].inp::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.2rem;align-content:start;padding:1.8rem 0 0 2rem}
 .contact .full{grid-column:1/-1}
 .contact label{display:block;font-size:.8rem;font-weight:600;color:var(--on-paper2)}
 .contact .opt{font-weight:400}
@@ -320,26 +367,18 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .err{color:#a8401c;font-size:.84rem;margin-top:.35rem}
 @media(max-width:900px){
-  .os-grid{grid-template-columns:1fr}
-  .os-event{padding:1.4rem 0 0}
-  .os-side{padding:1.4rem 0 0;border-left:0;border-top:1px solid var(--rule)}
+  .rq-grid{grid-template-columns:1fr}
+  /* on a phone the form comes first; the phone number and terms follow it */
+  .rq-side{order:2;margin-top:1.8rem;padding:1.5rem 0 0;border-right:0;border-top:1px solid var(--rule)}
+  .contact{padding:1.4rem 0 0}
 }
 @media(max-width:520px){.contact{grid-template-columns:1fr}}
-.done{grid-column:1/-1;position:relative;padding:.4rem 0 .4rem}
+.done{grid-column:1/-1;position:relative;padding:.4rem 0}
 .done .received{display:inline-block;rotate:-6deg;margin-bottom:1rem;padding:.5rem .9rem;border:3px double #9b3b2a;color:#9b3b2a;border-radius:6px;
   font:700 1.2rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
 .done p{color:var(--on-paper2);margin-top:.4rem}
 .done .ref{font-weight:700;color:#10261a;font-variant-numeric:tabular-nums}
-.done .phones{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
-.done .phones a{padding:.5rem .9rem;border-radius:100px;border:1px solid var(--rule);font-size:.88rem;font-weight:600}
-.estbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:.8rem;
-  padding:.7rem max(4vw,env(safe-area-inset-right)) calc(.7rem + env(safe-area-inset-bottom)) max(4vw,env(safe-area-inset-left));
-  background:rgba(11,18,14,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(224,178,92,.25);
-  transform:translateY(110%);transition:transform .5s var(--ease)}
-.estbar.on{transform:none}
-.estbar b{font-family:var(--display);font-size:1.15rem;font-variant-numeric:tabular-nums;white-space:nowrap}
-.estbar small{display:block;color:var(--cream55);font-size:.76rem;white-space:nowrap}
-@media(min-width:901px){.estbar{display:none}}
+.done .tel{font-weight:600;color:var(--pine);border-bottom:1px solid currentColor;white-space:nowrap}
 
 /* ── GOOD TO KNOW (paper) ──────────────────────────────── */
 .know{padding:clamp(4.5rem,9vw,7rem) 0}
@@ -351,11 +390,11 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 .know a{color:var(--pine);border-bottom:1px solid currentColor}
 @media(max-width:760px){.know dl{grid-template-columns:1fr}}
 
-.ftr{padding:3rem 4vw calc(2.4rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(3,1fr) auto;gap:1.6rem 2rem;color:var(--cream55);font-size:.88rem;border-top:1px solid rgba(224,178,92,.18)}
+.ftr{padding:3rem 4vw calc(2.4rem + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:1.6rem 2rem;color:var(--cream55);font-size:.88rem;border-top:1px solid rgba(224,178,92,.18)}
 .ftr b{display:block;color:var(--cream);font-weight:600;font-family:var(--display);font-size:1.05rem;margin-bottom:.25rem}
 .ftr a{text-decoration:underline;text-underline-offset:3px}
 .ftr a:hover{color:var(--cream)}
-@media(max-width:760px){.ftr{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ftr{grid-template-columns:1fr}}
 
 .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -373,27 +412,29 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
   <b>Laghman Express</b>
   <a class="back" href="./" data-i="back">← Main site</a>
   <span class="lang" id="lang"></span>
-  <a class="btn sm hcta" href="#order"><span data-i="cta">Price your event</span><i aria-hidden="true">→</i></a>
+  <a class="btn sm hcta" href="#order"><span data-i="cta">Request catering</span><i aria-hidden="true">→</i></a>
 </header>
 
 <main>
 <!-- THE TABLE -->
 <section class="table" aria-labelledby="h1">
   <div class="cloth" aria-hidden="true"><div class="cloth-hem"></div><div class="cloth-roll"></div></div>
-  <div class="dish spin d-laghman"><img src="assets/catering/plate-laghman-round-1000.webp" srcset="assets/catering/plate-laghman-round-600.webp 600w, assets/catering/plate-laghman-round-1000.webp 1000w" sizes="(max-width:760px) 64vw, 31vw" alt="Guyurou laghman: hand-pulled noodles under beef and peppers" width="1000" height="1000" fetchpriority="high" decoding="async"></div>
-  <div class="dish spin d-noodles"><img src="assets/catering/plate-noodles-round-1000.webp" srcset="assets/catering/plate-noodles-round-600.webp 600w, assets/catering/plate-noodles-round-1000.webp 1000w" sizes="(max-width:760px) 62vw, 29vw" alt="Dry-fried noodles with dried chili" width="1000" height="1000" decoding="async"></div>
-  <img class="dish d-dapanji" src="assets/catering/plate-dapanji-1000.webp" srcset="assets/catering/plate-dapanji-600.webp 600w, assets/catering/plate-dapanji-1000.webp 1000w" sizes="(max-width:760px) 46vw, 27vw" alt="Big Plate Chicken (dapanji) over wide noodles" width="1000" height="569" decoding="async">
-  <img class="dish d-tomatoes" src="assets/catering/prop-tomatoes.webp" alt="" width="420" height="572" decoding="async">
-  <img class="dish d-spoon" src="assets/catering/prop-spoon.webp" alt="" width="389" height="781" decoding="async">
+  <div class="dish spin d-plov"><img src="assets/catering/plate-plov-round-640.webp" srcset="assets/catering/plate-plov-round-400.webp 400w, assets/catering/plate-plov-round-640.webp 640w" sizes="(max-width:760px) 64vw, 30vw" alt="Tashkent-style plov with beef, quail eggs and chickpeas" width="640" height="640" fetchpriority="high" decoding="async"></div>
+  <div class="dish spin d-canape"><img src="assets/catering/plate-canape-round-640.webp" srcset="assets/catering/plate-canape-round-400.webp 400w, assets/catering/plate-canape-round-640.webp 640w" sizes="(max-width:760px) 62vw, 28vw" alt="Canapés, bruschetta and sandwiches laid out for a party" width="640" height="640" decoding="async"></div>
+  <img class="dish d-veg" src="assets/catering/hero-veg.webp" alt="Grilled vegetable platter" width="596" height="350" decoding="async">
+  <img class="dish d-beef" src="assets/catering/hero-crostini-beef.webp" alt="Roast beef bruschetta" width="584" height="452" decoding="async">
+  <img class="dish d-sliders" src="assets/catering/hero-sliders.webp" alt="Mini cheeseburgers" width="580" height="239" decoding="async">
+  <img class="dish d-salmon" src="assets/catering/hero-crostini-salmon.webp" alt="Salmon bruschetta" width="619" height="368" decoding="async">
+  <img class="dish d-mozz" src="assets/catering/hero-crostini-mozz.webp" alt="Mozzarella and sun-dried tomato bruschetta" width="638" height="441" decoding="async">
   <article class="menu-card">
     <img class="mc-mark" src="assets/logo-mark-original.svg" alt="" width="46" height="38">
     <span class="smallcaps mc-brand">Laghman Express</span>
     <h1 id="h1" data-i="h1">Catering</h1>
     <div class="mc-orn" aria-hidden="true"><span></span></div>
-    <p class="mc-sub" data-i="sub">Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our kitchens on 20th Avenue, Coney Island Avenue and Emmons Avenue.</p>
+    <p class="mc-sub" data-i="sub">From our signature hand-pulled laghman and Uzbek plov to elegant canapés, fresh salads, and party platters — a menu made for sharing. Prepared with care, beautifully presented, and tailored to your gathering.</p>
     <div class="mc-actions">
-      <a class="btn pine" href="#order"><span data-i="cta">Price your event</span><i aria-hidden="true">→</i></a>
-      <a class="mc-phone" href="tel:+17182320525"><span data-i="orCall">or call</span> (718) 232-0525</a>
+      <a class="btn pine" href="#order"><span data-i="cta">Request catering</span><i aria-hidden="true">→</i></a>
+      <p class="mc-contact"><a href="tel:+17182474343">(718) 247-4343</a><a href="mailto:catering@laghmanexpress.com">catering@laghmanexpress.com</a></p>
     </div>
   </article>
   <div class="slice" id="slice" hidden>
@@ -403,54 +444,58 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 </section>
 
 <!-- PRESS -->
-<section class="press paper" aria-label="Press and inspections">
-  <div class="shell press-grid">
-    <p class="press-lead rv" id="pressLead">The New York Times put Laghman Express on its list of the <b>100 best restaurants in New York City</b> in <a href="https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2024</a>, again in <a href="https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2025</a>, and again in <a href="https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2026</a>.</p>
-    <div class="press-notes rv">
-      <div><b data-i="n1b">Grade A</b><span data-i="n1">NYC Health Department, 2026 inspections: 20th Avenue in March, Coney Island Avenue in July.</span></div>
-      <div><b data-i="n2b">Halal</b><span data-i="n2">Our menu is halal.</span></div>
-      <div><b data-i="n3b">By hand</b><span data-i="n3">Every noodle is pulled to order, the same way in all three kitchens.</span></div>
+<section class="press paper" aria-labelledby="prH">
+  <div class="shell">
+    <div class="pr-grid">
+      <div class="pr-left rv">
+        <span class="smallcaps pr-eye">Laghman Express</span>
+        <p class="pr-nyt" data-i="prNyt">The New York Times</p>
+        <h2 id="prH" class="pr-title"><span class="pr-100">100</span> <span data-i="prTitle">Best Restaurants in New York City</span></h2>
+        <ul class="pr-years" data-ia="prYears" aria-label="The New York Times list, by year">
+          <li><a href="https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2024<i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2025<i aria-hidden="true">↗</i></a></li>
+          <li><a href="https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html" target="_blank" rel="noopener">2026<i aria-hidden="true">↗</i></a></li>
+        </ul>
+        <p class="pr-tag" data-i="prTag">Exceptional flavors. Memorable gatherings.</p>
+      </div>
+      <div class="pr-right rv">
+        <h2 class="pr-h" data-i="cyH">Catering, your way.</h2>
+        <dl class="pr-rows">
+          <div><dt data-i="cy1b">Authentic &amp; Halal</dt><dd data-i="cy1">Central Asian favorites and elegant appetizers, prepared with care.</dd></div>
+          <div><dt data-i="cy2b">Made for Your Event</dt><dd data-i="cy2">A menu tailored to your tastes, occasion, and guest count.</dd></div>
+          <div><dt data-i="cy3b">From Delivery to Full Service</dt><dd data-i="cy3">Food delivery or on-site catering with chefs, servers, and equipment.</dd></div>
+        </dl>
+      </div>
     </div>
-    <p class="press-quote rv"><q data-i="quote">Hearty Central Asian fare worth crossing the borough for.</q><cite>Brooklyn Magazine, 2024</cite></p>
+    <p class="pr-foot rv" data-i="prFoot">From our kitchen to your celebration.</p>
   </div>
 </section>
 
-<!-- MENUS -->
+<!-- MENU: the eight sections, swiped through -->
 <section class="on-table" id="menus" aria-labelledby="msH">
   <div class="shell">
     <div class="sheet menu-sheet">
       <header class="sheet-head">
-        <div><h2 id="msH" data-i="msH">Catering menus</h2></div>
-        <p data-i="msNote">Prices are per guest and approximate. Any dish can be swapped when the manager calls.</p>
+        <div><h2 id="msH" data-i="msH">Catering menu</h2><p data-i="msNote">Swipe through the menu, then find every dish and price below.</p></div>
+        <div class="cr-nav">
+          <button type="button" id="crPrev" data-ia="prev" aria-label="Previous">←</button>
+          <button type="button" id="crNext" data-ia="next" aria-label="Next">→</button>
+        </div>
       </header>
-      <div class="ms-cols">
-        <section class="ms-col" data-pk="table">
-          <figure><img src="assets/catering/laghman-720.webp" alt="Guyurou laghman with beef and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
-          <h3 data-i="pk1n">Family Table</h3>
-          <p class="ms-for" data-i="pk1f">Office lunches, meetings, family dinners</p>
-          <ul data-list="pk1"></ul>
-          <p class="ms-price"><span data-i="from">from</span> <b data-from="table"></b> <span data-i="perGuest">per guest</span></p>
-          <button class="ms-pick" type="button" data-pick="table" data-i="pick">Price this menu</button>
-        </section>
-        <section class="ms-col" data-pk="dastarkhan">
-          <span class="stamp" data-i="stamp">Our usual</span>
-          <figure><img src="assets/catering/dapanji-720.webp" alt="Big Plate Chicken with potatoes and peppers" loading="lazy" decoding="async" width="720" height="479"></figure>
-          <h3 data-i="pk2n">Dastarkhan</h3>
-          <p class="ms-for" data-i="pk2f">Birthdays, holidays, the whole family at one table</p>
-          <ul data-list="pk2"></ul>
-          <p class="ms-price"><span data-i="from">from</span> <b data-from="dastarkhan"></b> <span data-i="perGuest">per guest</span></p>
-          <button class="ms-pick" type="button" data-pick="dastarkhan" data-i="pick">Price this menu</button>
-        </section>
-        <section class="ms-col" data-pk="feast">
-          <figure><img src="assets/catering/lamb-720.webp" alt="Cumin lamb with red onion" loading="lazy" decoding="async" width="720" height="479"></figure>
-          <h3 data-i="pk3n">The Feast</h3>
-          <p class="ms-for" data-i="pk3f">Weddings, anniversaries, a hundred guests and more</p>
-          <ul data-list="pk3"></ul>
-          <p class="ms-price"><span data-i="from">from</span> <b data-from="feast"></b> <span data-i="perGuest">per guest</span></p>
-          <button class="ms-pick" type="button" data-pick="feast" data-i="pick">Price this menu</button>
-        </section>
-      </div>
+      <div class="cr-track" id="crTrack" tabindex="0" role="group" aria-labelledby="msH"></div>
     </div>
+  </div>
+</section>
+
+<!-- THE FULL MENU -->
+<section class="fm paper" id="full-menu" aria-labelledby="fmH">
+  <div class="shell">
+    <header class="fm-head">
+      <h2 id="fmH" class="rv" data-i="fmH">The full menu</h2>
+      <p class="rv" data-i="fmNote">Prices before tax. Have something special in mind? We’ll create a custom menu for your event.</p>
+    </header>
+    <nav class="fm-nav" id="fmNav" data-ia="fmNav" aria-label="Menu sections"></nav>
+    <div id="fmCats"></div>
   </div>
 </section>
 
@@ -459,20 +504,17 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
   <div class="shell where-grid">
     <div class="where-head">
       <h2 id="whH" class="rv" data-i="whH">Cooked in Brooklyn, brought to you</h2>
-      <p class="where-intro rv" data-i="whP">Three of our kitchens cook for catering. The manager tells you which one is cooking yours and when it leaves.</p>
+      <p class="where-intro rv" data-i="whP">Order at least 4 days ahead. Delivery is free within 2 miles of our kitchen; farther out, we deliver anywhere in New York City at a price agreed with you.</p>
     </div>
     <div class="where-body">
       <ol class="steps" id="steps">
-        <li><b data-i="s1h">You send the details</b><span data-i="s1p">Date, guests, the occasion. The order sheet below takes two minutes.</span></li>
-        <li><b data-i="s2h">We call you back</b><span data-i="s2p">To go through the menu, the time and the final price.</span></li>
-        <li><b data-i="s3h">The kitchen cooks</b><span data-i="s3p">Noodles pulled by hand, plov from the kazan, packed hot for the road.</span></li>
-        <li><b data-i="s4h">It arrives at your table</b><span data-i="s4p">Dropped off, or set up on request.</span></li>
+        <li><b data-i="s1h">You send a request</b><span data-i="s1p">Your name, phone, the event date and the number of guests. It takes a minute.</span></li>
+        <li><b data-i="s2h">We call you back</b><span data-i="s2p">A manager goes through the menu, the delivery and every detail with you.</span></li>
+        <li><b data-i="s3h">The kitchen cooks</b><span data-i="s3p">Everything is prepared fresh and packed with care for the road.</span></li>
+        <li><b data-i="s4h">It arrives at your table</b><span data-i="s4p">Delivered, or set up by our chefs and servers on request.</span></li>
       </ol>
-      <ul class="kitchens">
-        <li><b>20th Avenue</b> · 6201 20th Ave, Bensonhurst · <a href="tel:+17182320525">(718) 232-0525</a></li>
-        <li><b>Coney Island Avenue</b> · 2376 Coney Island Ave, Gravesend · <a href="tel:+17182338333">(718) 233-8333</a></li>
-        <li><b>Emmons Avenue</b> · 1809 Emmons Ave, Sheepshead Bay · <a href="tel:+17182474343">(718) 247-4343</a></li>
-      </ul>
+      <div class="deliv"><b data-i="nycH">We deliver across New York City</b><ul class="boroughs" id="boroughs"></ul></div>
+      <p class="reach"><span data-i="reachH">Catering</span><a href="tel:+17182474343">(718) 247-4343</a><a href="mailto:catering@laghmanexpress.com">catering@laghmanexpress.com</a></p>
     </div>
     <figure class="map" id="map">
       <div class="map-search">
@@ -574,66 +616,25 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
   <div class="shell">
     <form class="sheet order-sheet" id="reqForm" novalidate>
       <header class="sheet-head">
-        <div><h2 id="osH" data-i="osH">Catering order</h2></div>
-        <p data-i="osNote">Fill in the event and watch the estimate change. Nothing is charged; a manager calls to confirm.</p>
+        <div><h2 id="osH" data-i="osH">Request catering</h2></div>
+        <p data-i="osNote">Leave your details and a manager will call you back to go through the menu and every detail.</p>
       </header>
-      <div class="os-grid">
-        <fieldset class="os-event" id="estForm">
-          <legend class="sr" data-i="osEvent">The event</legend>
-          <div class="field">
-            <span class="os-label" id="gLab" data-i="lGuests">Guests</span>
-            <div class="guests">
-              <div class="stepper" role="group" aria-labelledby="gLab">
-                <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
-                <input id="guests" type="number" inputmode="numeric" min="10" max="400" value="40" aria-labelledby="gLab">
-                <button type="button" id="gPlus" aria-label="More guests">+</button>
-              </div>
-              <input id="gRange" type="range" min="10" max="400" step="5" value="40" aria-labelledby="gLab">
-            </div>
-          </div>
-          <div class="field">
-            <span class="os-label" id="oLab" data-i="lOcc">Occasion</span>
-            <div class="chips" id="occ" role="group" aria-labelledby="oLab"></div>
-          </div>
-          <div class="field">
-            <span class="os-label" id="mLab" data-i="lMenu">Menu</span>
-            <div class="rows" id="pkSeg" role="group" aria-labelledby="mLab"></div>
-          </div>
-          <div class="field">
-            <span class="os-label" id="sLab" data-i="lService">Service</span>
-            <div class="rows" id="svSeg" role="group" aria-labelledby="sLab"></div>
-          </div>
-          <div class="field">
-            <label class="os-label" for="notes" data-i="lNotes">Notes for the kitchen</label>
-            <textarea class="inp" id="notes" maxlength="600" data-ip="phNotes" placeholder="Kids, vegetarian guests, the time you want to eat."></textarea>
-            <div class="ask"><button type="button" id="suggestBtn" data-i="suggest">Ask the kitchen for a menu</button><small data-i="askHelp">A short suggestion based on your notes.</small></div>
-            <div class="idea" id="idea" hidden><b data-i="rIdea">From the kitchen</b><p id="ideaText"></p></div>
-          </div>
-        </fieldset>
-
-        <div class="os-side">
-          <div class="bill receipt" aria-live="polite">
-            <span class="os-label" data-i="rcH">Approximate estimate</span>
-            <div class="lines">
-              <div><span data-i="rFood">Food</span><span id="lFood">$0</span></div>
-              <div><span id="lServiceL">Service</span><span id="lService">$0</span></div>
-              <div><span id="lTaxL">Tax</span><span id="lTax">$0</span></div>
-            </div>
-            <div class="total" id="total"><span id="tLow">$0</span><span class="to" id="tHigh"></span></div>
-            <div class="pp" id="pp"></div>
-            <p class="rnote" data-i="rNote">Approximate. The manager confirms the final menu and price by phone.</p>
-          </div>
-          <div class="contact" id="contact">
-            <div><label for="fName" data-i="fName">Name</label><input class="inp" id="fName" name="name" autocomplete="name" required maxlength="80"><p class="err" data-err="name" hidden></p></div>
-            <div><label for="fPhone" data-i="fPhone">Phone</label><input class="inp" id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30"><p class="err" data-err="phone" hidden></p></div>
-            <div><label for="fDate" data-i="fDate">Event date</label><input class="inp" id="fDate" name="date" type="date" required><p class="err" data-err="date" hidden></p></div>
-            <div><label for="fTime"><span data-i="fTime">Start time</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fTime" name="time" type="time"></div>
-            <div class="full"><label for="fAddr" data-i="fAddr">Address or neighborhood</label><input class="inp" id="fAddr" name="address" autocomplete="street-address" required maxlength="200"><p class="err" data-err="address" hidden></p></div>
-            <div class="full"><label for="fEmail"><span>Email</span> <span class="opt" data-i="opt">(optional)</span></label><input class="inp" id="fEmail" name="email" type="email" autocomplete="email" maxlength="120"><p class="err" data-err="email" hidden></p></div>
-            <div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
-            <p class="consent" data-i="consent">We use your phone number only to talk about this event.</p>
-            <div class="full"><button class="btn pine" type="submit" id="submitBtn"><span data-i="send">Send to our managers</span><i aria-hidden="true">→</i></button><p class="err" id="sendErr" hidden></p></div>
-          </div>
+      <div class="rq-grid">
+        <div class="rq-side">
+          <p class="rq-h" data-i="osSideH">Prefer to talk?</p>
+          <a class="rq-tel" href="tel:+17182474343">(718) 247-4343</a>
+          <a class="rq-mail" href="mailto:catering@laghmanexpress.com">catering@laghmanexpress.com</a>
+          <ul class="rq-terms" id="rqTerms"></ul>
+        </div>
+        <div class="contact" id="contact">
+          <div><label for="fName" data-i="fName">Name</label><input class="inp" id="fName" name="name" autocomplete="name" required maxlength="80"><p class="err" data-err="name" hidden></p></div>
+          <div><label for="fPhone" data-i="fPhone">Phone</label><input class="inp" id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30"><p class="err" data-err="phone" hidden></p></div>
+          <div><label for="fDate" data-i="fDate">Event date</label><input class="inp" id="fDate" name="eventDate" type="date" required><p class="err" data-err="eventDate" hidden></p></div>
+          <div><label for="fGuests" data-i="fGuests">Number of guests</label><input class="inp" id="fGuests" name="guests" type="number" inputmode="numeric" min="1" max="5000" step="1" required data-ip="phGuests" placeholder="e.g. 40"><p class="err" data-err="guests" hidden></p></div>
+          <div class="full"><label for="fNotes"><span data-i="fNotes">Anything else</span> <span class="opt" data-i="opt">(optional)</span></label><textarea class="inp" id="fNotes" name="notes" maxlength="600" rows="3" data-ip="phNotes" placeholder="The occasion, the address, dishes you liked."></textarea><p class="err" data-err="notes" hidden></p></div>
+          <div class="hp" aria-hidden="true"><label for="fWeb">Website</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
+          <p class="consent" data-i="consent">We use your phone number only to talk about this event.</p>
+          <div class="full"><button class="btn pine" type="submit" id="submitBtn"><span data-i="send">Send request</span><i aria-hidden="true">→</i></button><p class="err" id="sendErr" role="alert" hidden></p></div>
         </div>
       </div>
     </form>
@@ -649,12 +650,8 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 </section>
 </main>
 
-<div class="estbar" id="estbar" aria-hidden="true"><div><small data-i="rcH">Approximate estimate</small><b id="ebTotal"></b></div><a class="btn sm" href="#contact" tabindex="-1"><span data-i="sendShort">Send request</span><i aria-hidden="true">→</i></a></div>
-
 <footer class="ftr">
-  <div><b>20th Avenue</b>6201 20th Ave, Brooklyn<br><a href="tel:+17182320525">(718) 232-0525</a></div>
-  <div><b>Coney Island Avenue</b>2376 Coney Island Ave, Brooklyn<br><a href="tel:+17182338333">(718) 233-8333</a></div>
-  <div><b>Emmons Avenue</b>1809 Emmons Ave, Brooklyn<br><a href="tel:+17182474343">(718) 247-4343</a></div>
+  <div><b data-i="fCat">Catering</b><a href="tel:+17182474343">(718) 247-4343</a><br><a href="mailto:catering@laghmanexpress.com">catering@laghmanexpress.com</a></div>
   <div><b>Laghman Express</b><a href="./" data-i="fHome">Home</a> · <a href="menu" data-i="fMenu">Menu</a> · <a href="order" data-i="fOrder">Order</a></div>
 </footer>
 
@@ -667,181 +664,335 @@ input[type=date].inp,input[type=time].inp{color-scheme:light}
 var API="https://laghman-orders.onrender.com";
 /* local preview only: ?api=http://127.0.0.1:port points the page at a dev server */
 if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){var q=new URLSearchParams(location.search).get("api");if(q&&/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(q))API=q}
+var TEL="+17182474343", PHONE="(718) 247-4343";
 
-/* Placeholder prices until the owner confirms them. The live numbers come from
-   GET /api/catering/config, the same table the server prices requests with. */
-var CFG={minGuests:10,maxGuests:400,taxRate:0.08875,highMultiplier:1.15,roundToCents:1000,
-  packages:{table:2800,dastarkhan:3800,feast:5200},
-  services:{dropoff:{perGuestCents:0},setup:{perGuestCents:400},staffed:{staffHourlyCents:3500,guestsPerStaff:25,minHours:4}}};
-
-var OCC=["wedding","birthday","corporate","family","holiday","other"];
-var OCC_PK={wedding:"feast",corporate:"table"};
-var PKS=["table","dastarkhan","feast"], SVS=["dropoff","setup","staffed"];
+/* The catering menu as printed in the restaurant's own price list, prices in cents.
+   t: half and full tray · q: [pieces, price] · s: [guests served, price]; then calories and what they are per (grams, "pc", "srv"). */
+var MENU=[
+ {id:"boxes",pic:"lunch-box",box:[[20,50,1999],[51,100,1799],[101,0,1599]]},
+ {id:"salads",pic:"tropical-shrimp-salad",tray:true,items:[
+  ["farmers-salad",{t:[2999,4999]},"180–260",200],["caesar-salad",{t:[2999,4999]},"300–400",200],
+  ["black-fungus-salad",{t:[3299,5299]},"100–180",200],["smashed-cucumber-salad",{t:[3299,5299]},"80–150",200],
+  ["tropical-shrimp-salad",{t:[3599,5599]},"220–320",200],["citrus-salmon-salad",{t:[3599,5599]},"250–350",200]]},
+ {id:"hot",pic:"steamed-manti",tray:true,items:[
+  ["fried-mini-buns",{t:[2999,4999]},"280–350",100],["baursaks",{t:[1799,2599]},"300–380",100],
+  ["fried-wontons",{t:[2999,4999]},"280–360",100],["steamed-manti",{t:[2599,3599]},"200–270",100]]},
+ {id:"mains",pic:"tashkent-plov",tray:true,items:[
+  ["kuurdak",{t:[4999,9999]},"180–250",100],["dry-fried-laghman",{t:[4999,9999]},"180–260",100],
+  ["tashkent-plov",{t:[3999,7999]},"200–280",100],["signature-chicken",{t:[3999,7999]},"190–270",100],
+  ["guyurou-laghman",{t:[3999,7999]},"160–240",100],["dapanji",{t:[3999,7999]},"140–210",100]]},
+ {id:"sides",pic:"vegetable-rice",tray:true,items:[
+  ["french-fries",{t:[1999,2999]},"280–330",100],["mashed-potatoes",{t:[1999,2999]},"100–150",100],
+  ["steamed-rice",{t:[2199,3599]},"120–140",100],["vegetable-rice",{t:[2199,3599]},"130–180",100],
+  ["hand-pulled-noodles",{t:[1999,2999]},"130–180",100],["elbow-macaroni",{t:[1999,2999]},"130–170",100]]},
+ {id:"cold",pic:"salmon-bruschetta",items:[
+  ["red-caviar-canapes",{q:[[12,3599]]},"60–80","pc"],["brie-canapes",{q:[[12,2499]]},"90","pc"],
+  ["tiger-shrimp-canapes",{q:[[12,2599]]},"40","pc"],["tuna-bruschetta",{q:[[10,2899]]},"90","pc"],
+  ["roast-beef-canapes",{q:[[12,3799]]},"60","pc"],["salmon-bruschetta",{q:[[10,2899]]},"90","pc"],
+  ["mozzarella-bruschetta",{q:[[10,1999]]},"100","pc"],["roast-beef-bruschetta",{q:[[10,3799]]},"100","pc"]]},
+ {id:"ehot",pic:"mini-cheeseburgers",items:[
+  ["grilled-vegetable-platter",{s:[15,5999]},"120","srv"],["chicken-skewers",{q:[[10,3299]]},"150","pc"],
+  ["mushroom-julienne",{q:[[10,4599]]},"220","pc"],["mini-cheeseburgers",{q:[[10,4999]]},"250","pc"]]},
+ {id:"sand",pic:"salmon-sandwich",items:[
+  ["salmon-sandwich",{q:[[6,2899],[12,5399]]},"225","pc"],["fried-chicken-sandwich",{q:[[6,2799],[12,5299]]},"250","pc"],
+  ["pastrami-sandwich",{q:[[6,2999],[12,5499]]},"180","pc"],["spring-rolls",{q:[[10,1999],[20,3899]]},"70","pc"]]}];
 
 var STR={
 en:{back:"← Main site",
  mapAsk:"Where is the event?",mapZipPh:"ZIP code, e.g. 11230",mapGo:"Show the route",mapReset:"Whole map",
- mapHint:"Type a ZIP code or pick a neighborhood: we’ll show which kitchen is closest and draw the way.",
- mapUse:"Use this address in my order",mapUsed:"Added to the order sheet",mapExample:"Example",
+ mapHint:"Type a ZIP code or pick a neighborhood: we’ll show the closest kitchen and whether delivery is free.",
+ mapUse:"Request catering here",mapUsed:"Added to your request",mapExample:"Example",
  gameHint:"Slice the ingredients",gameSkip:"Skip",gameDone:"Served",
  mapResult:function(k,mi,min){return "Cooked at "+k+": about "+mi+" miles away, roughly "+min+" minutes by car."},
- mapSmall:"Approximate. The manager confirms the kitchen and delivery.",
- mapUnknown:"That ZIP is outside this map. Send it with your order and the manager will confirm.",mapInvalid:"Please type a 5-digit ZIP code.",
- tipCall:"Call",tipWay:"Directions ↗",tipCooks:"Cooks catering for south Brooklyn",cta:"Price your event",h1:"Catering",orCall:"or call",
- sub:"Hand-pulled laghman, dapanji and plov for 10 to 400 guests, cooked in our kitchens on 20th Avenue, Coney Island Avenue and Emmons Avenue.",
- press:'The New York Times put Laghman Express on its list of the <b>100 best restaurants in New York City</b> in {2024}, again in {2025}, and again in {2026}.',
- n1b:"Grade A",n1:"NYC Health Department, 2026 inspections: 20th Avenue in March, Coney Island Avenue in July.",
- n2b:"Halal",n2:"Our menu is halal.",n3b:"By hand",n3:"Every noodle is pulled to order, the same way in all three kitchens.",
- quote:"Hearty Central Asian fare worth crossing the borough for.",
- msH:"Catering menus",msNote:"Prices are per guest and approximate. Any dish can be swapped when the manager calls.",
- from:"from",perGuest:"per guest",pick:"Price this menu",stamp:"Our usual",
- pk1n:"Family Table",pk1f:"Office lunches, meetings, family dinners",
- pk2n:"Dastarkhan",pk2f:"Birthdays, holidays, the whole family at one table",
- pk3n:"The Feast",pk3f:"Weddings, anniversaries, a hundred guests and more",
- pk1:["Hand-pulled laghman or Tashkent plov","Two salads","Samsa and non bread","Tea for the table"],
- pk2:["Laghman and plov","Big Plate Chicken (dapanji) for the middle of the table","Steamed manty and samsa","Salads, non bread, tea"],
- pk3:["Beshbarmak or plov from the kazan","Dapanji and cumin lamb","Manty, samsa, mini buns","Salads, desserts, tea and drinks"],
- whH:"Cooked in Brooklyn, brought to you",whP:"Three of our kitchens cook for catering. The manager tells you which one is cooking yours and when it leaves.",
- s1h:"You send the details",s1p:"Date, guests, the occasion. The order sheet below takes two minutes.",
- s2h:"We call you back",s2p:"To go through the menu, the time and the final price.",
- s3h:"The kitchen cooks",s3p:"Noodles pulled by hand, plov from the kazan, packed hot for the road.",
- s4h:"It arrives at your table",s4p:"Dropped off, or set up on request.",
- yourTable:"your table",mapCap:"South Brooklyn, not to scale.",
- osH:"Catering order",osNote:"Fill in the event and watch the estimate change. Nothing is charged; a manager calls to confirm.",osEvent:"The event",
- lGuests:"Guests",lOcc:"Occasion",lMenu:"Menu",lService:"Service",lNotes:"Notes for the kitchen",
- phNotes:"Kids, vegetarian guests, the time you want to eat.",suggest:"Ask the kitchen for a menu",askHelp:"A short suggestion based on your notes.",
- occ:{wedding:"Wedding",birthday:"Birthday",corporate:"Corporate",family:"Family gathering",holiday:"Holiday",other:"Other"},
- pkN:{table:"Family Table",dastarkhan:"Dastarkhan",feast:"The Feast"},
- sv:{dropoff:["Drop-off","We deliver, you serve."],setup:["Set-up","We arrange the table and leave."],staffed:["With staff","On request, confirmed by phone."]},
- rcH:"Approximate estimate",to:"to",byPhone:"by phone",rDelivery:"Delivery",rFood:"Food",rService:"Service",tax:"Tax",
- rNote:"Approximate. The manager confirms the final menu and price by phone.",rIdea:"From the kitchen",
- pp:function(p){return "about "+p+" per guest"},perGuestRow:function(p){return p+" per guest"},thinking:"Thinking about your menu…",
- ideaErr:"We couldn’t suggest a menu right now. Your manager will help by phone.",
- send:"Send to our managers",sendShort:"Send request",
- fName:"Name",fPhone:"Phone",fDate:"Event date",fTime:"Start time",fAddr:"Address or neighborhood",opt:"(optional)",
- consent:"We use your phone number only to talk about this event.",
- eName:"Please add your name.",ePhone:"Please add a phone number we can call.",eDate:"Pick a date from tomorrow on.",eAddr:"Tell us where the event is.",eEmail:"This email doesn’t look right.",
- sending:"Sending…",sendErr:"We couldn’t send it. Please call any kitchen and we’ll take it by phone.",rate:"Too many requests from this device. Please call any kitchen.",
- received:"Received",doneP:function(r){return "Order sheet "+r+". A manager will call you to go through the menu."},
- doneCall:"Need us sooner? Call any kitchen:",doneCallNow:"To be sure we see it today, please also call any kitchen:",
+ mapFree:"Free delivery: it’s within 2 miles.",mapFar:"Over 2 miles: we agree the delivery with you by phone.",
+ mapSmall:"Approximate. The manager confirms the delivery.",
+ mapUnknown:"That ZIP is outside this map. We deliver across New York City: send a request and the manager will confirm the delivery.",
+ mapInvalid:"Please type a 5-digit ZIP code.",
+ tipWay:"Directions ↗",tipCooks:"Cooks catering for south Brooklyn",
+ eventAt:function(p){return "Event in "+p},
+ cta:"Request catering",h1:"Catering",
+ sub:"From our signature hand-pulled laghman and Uzbek plov to elegant canapés, fresh salads, and party platters — a menu made for sharing. Prepared with care, beautifully presented, and tailored to your gathering.",
+ prNyt:"The New York Times",prTitle:"Best Restaurants in New York City",prYears:"The New York Times list, by year",prTag:"Exceptional flavors. Memorable gatherings.",
+ cyH:"Catering, your way.",
+ cy1b:"Authentic & Halal",cy1:"Central Asian favorites and elegant appetizers, prepared with care.",
+ cy2b:"Made for Your Event",cy2:"A menu tailored to your tastes, occasion, and guest count.",
+ cy3b:"From Delivery to Full Service",cy3:"Food delivery or on-site catering with chefs, servers, and equipment.",
+ prFoot:"From our kitchen to your celebration.",
+ msH:"Catering menu",msNote:"Swipe through the menu, then find every dish and price below.",prev:"Previous",next:"Next",
+ from:"from",unitBox:"per box",unitHalf:"half tray",unitPlatter:"per platter",seeMenu:"See the dishes",
+ cat:{boxes:"Lunch boxes",salads:"Salads",hot:"Hot appetizers",mains:"Main dishes",sides:"Side dishes",cold:"European cold appetizers",ehot:"European hot appetizers",sand:"Sandwiches & spring rolls"},
+ catS:{boxes:"One box per guest, from 20 boxes",salads:"Six salads by the tray",hot:"Mini buns, baursaks, wontons, manti",mains:"Laghman, plov, dapanji and more",
+  sides:"Rice, noodles, potatoes",cold:"Canapés and bruschetta",ehot:"Skewers, mini burgers, puff pastries",sand:"Sandwich platters and fresh rolls"},
+ fmH:"The full menu",fmNote:"Prices before tax. Have something special in mind? We’ll create a custom menu for your event.",fmNav:"Menu sections",
+ trayNote:"A half tray serves about 6, a full tray about 12",
+ half:"Half tray",full:"Full tray",pcs:function(n){return n+" pc"},serves:function(n){return "Serves "+n},
+ calG:function(r,g){return "About "+r+" cal per "+g+" g"},calPc:function(r){return "About "+r+" cal each"},calSrv:function(r){return "About "+r+" cal per serving"},
+ boxP:"A main dish with salad and sides, packed one box per guest. Choose from:",
+ boxKinds:["Dry-fried laghman","Dapanji","Tashkent plov","Steamed manti","Kuurdak"],
+ boxTier:function(a,b){return b?a+"–"+b+" boxes":"Over "+(a-1)+" boxes"},each:"each",
+ whH:"Cooked in Brooklyn, brought to you",
+ whP:"Order at least 4 days ahead. Delivery is free within 2 miles of our kitchen; farther out, we deliver anywhere in New York City at a price agreed with you.",
+ s1h:"You send a request",s1p:"Your name, phone, the event date and the number of guests. It takes a minute.",
+ s2h:"We call you back",s2p:"A manager goes through the menu, the delivery and every detail with you.",
+ s3h:"The kitchen cooks",s3p:"Everything is prepared fresh and packed with care for the road.",
+ s4h:"It arrives at your table",s4p:"Delivered, or set up by our chefs and servers on request.",
+ nycH:"We deliver across New York City",boroughs:["Brooklyn","Queens","Manhattan","Staten Island","The Bronx"],
+ reachH:"Catering",yourTable:"your table",mapCap:"South Brooklyn, not to scale.",
+ osH:"Request catering",osNote:"Leave your details and a manager will call you back to go through the menu and every detail.",
+ osSideH:"Prefer to talk?",osT:["Order at least 4 days ahead","A 50% deposit confirms the order","Free delivery within 2 miles"],
+ fName:"Name",fPhone:"Phone",fDate:"Event date",fGuests:"Number of guests",fNotes:"Anything else",opt:"(optional)",
+ phGuests:"e.g. 40",phNotes:"The occasion, the address, dishes you liked.",
+ consent:"We use your phone number only to talk about this event.",send:"Send request",sending:"Sending…",
+ eName:"Please add your name.",ePhone:"Please add a phone number we can call.",eDate:"Pick a date from tomorrow on.",
+ eGuests:"How many guests? A number from 1 to 5000.",eNotes:"Please keep the note under 600 characters.",
+ sendErr:"We couldn’t send it. Please call (718) 247-4343 and we’ll take it by phone.",rate:"Too many requests from this device. Please call (718) 247-4343.",
+ received:"Received",doneP:function(r){return "Request "+r+". A manager will call you back to discuss the details."},doneCall:"Need us sooner? Call",
  knowH:"Good to know",
- faq:[["What is the smallest order?","10 guests. For fewer people, <a href=\"order\">order online</a> for pickup or delivery."],
-  ["How far ahead should we book?","Send the date as soon as you know it. We’ll tell you right away if the kitchen is free. For weddings, earlier is better."],
+ faq:[["How far ahead should I order?","At least 4 days before your event."],
+  ["Is there a deposit?","Yes: a 50% deposit confirms your order. The rest is due on the day your order is ready."],
+  ["Pickup or delivery?","Both. Delivery is free within 2 miles. Farther out we deliver anywhere in New York City (Brooklyn, Queens, Manhattan, Staten Island and the Bronx) at a price agreed with you."],
+  ["Do you bring plates and equipment?","We provide all the tableware and equipment you need."],
+  ["Can you send chefs and servers?","Yes, full-service off-site catering with chefs and servers is available. The details and price are agreed in advance."],
+  ["Can I change or cancel my order?","Changes must be requested at least 48 hours ahead. Deposits are not refundable for cancellations made less than 48 hours before the scheduled order time."],
   ["Is the food halal?","Our menu is halal."],
-  ["Where do you bring it?","We cook in Bensonhurst, Gravesend and Sheepshead Bay. Send the address and the manager confirms delivery."],
-  ["Allergies or vegetarian guests?","Write it in the notes. The manager will go through every dish with you."],
-  ["How do we pay?","The manager confirms the final price and how to pay. Nothing is charged when you send the request."]],
- fHome:"Home",fMenu:"Menu",fOrder:"Order"},
+  ["Allergies or special requests?","Tell us when you order and we’ll plan around them. Menus and portions are tailored to your budget and guest count."]],
+ fCat:"Catering",fHome:"Home",fMenu:"Menu",fOrder:"Order"},
 ru:{back:"← Главная",
  mapAsk:"Где будет праздник?",mapZipPh:"ZIP-код, например 11230",mapGo:"Показать маршрут",mapReset:"Вся карта",
- mapHint:"Введите ZIP-код или выберите район: покажем ближайшую кухню и нарисуем путь.",
- mapUse:"Указать этот адрес в заказе",mapUsed:"Добавили в бланк заказа",mapExample:"Пример",
+ mapHint:"Введите ZIP-код или выберите район: покажем ближайшую кухню и будет ли доставка бесплатной.",
+ mapUse:"Заказать сюда",mapUsed:"Добавили в заявку",mapExample:"Пример",
  gameHint:"Нарежьте продукты",gameSkip:"Пропустить",gameDone:"Подано",
  mapResult:function(k,mi,min){return "Готовит кухня на "+k+": около "+mi+" миль, примерно "+min+" минут на машине."},
- mapSmall:"Примерно. Кухню и доставку подтвердит менеджер.",
- mapUnknown:"Этот ZIP за пределами карты. Укажите его в заказе, менеджер подтвердит.",mapInvalid:"Введите ZIP-код из 5 цифр.",
- tipCall:"Позвонить",tipWay:"Как доехать ↗",tipCooks:"Готовит кейтеринг для юга Бруклина",cta:"Рассчитать стоимость",h1:"Кейтеринг",orCall:"или позвоните",
- sub:"Лагман ручной тяги, дапанджи и плов на компанию от 10 до 400 гостей. Готовим на наших кухнях на 20th Avenue, Coney Island Avenue и Emmons Avenue.",
- press:'The New York Times включала Laghman Express в список <b>100 лучших ресторанов Нью-Йорка</b> в {2024}, снова в {2025} и снова в {2026} году.',
- n1b:"Оценка A",n1:"Санитарная инспекция Нью-Йорка, проверки 2026 года: 20th Avenue в марте, Coney Island Avenue в июле.",
- n2b:"Халяль",n2:"Наше меню халяль.",n3b:"Руками",n3:"Лапшу тянут под заказ, одинаково на всех трёх кухнях.",
- quote:"Сытная центральноазиатская кухня, ради которой стоит пересечь боро.",
- msH:"Меню кейтеринга",msNote:"Цены указаны с гостя и примерные. Любое блюдо можно заменить, когда позвонит менеджер.",
- from:"от",perGuest:"с гостя",pick:"Рассчитать этот вариант",stamp:"Берут чаще",
- pk1n:"Семейный стол",pk1f:"Обеды в офисе, встречи, семейные ужины",
- pk2n:"Дастархан",pk2f:"Дни рождения, праздники, вся семья за одним столом",
- pk3n:"Той",pk3f:"Свадьбы, юбилеи, сто гостей и больше",
- pk1:["Лагман ручной тяги или ташкентский плов","Два салата","Самса и лепёшки","Чай на стол"],
- pk2:["Лагман и плов","Дапанджи в центр стола","Манты на пару и самса","Салаты, лепёшки, чай"],
- pk3:["Бешбармак или плов из казана","Дапанджи и баранина с зирой","Манты, самса, мини-булочки","Салаты, десерты, чай и напитки"],
- whH:"Готовим в Бруклине, привозим вам",whP:"Кейтеринг готовят три наши кухни. Менеджер скажет, какая готовит ваш заказ и когда он выезжает.",
- s1h:"Вы присылаете детали",s1p:"Дата, гости, повод. Бланк заказа ниже займёт две минуты.",
- s2h:"Мы перезваниваем",s2p:"Чтобы обсудить меню, время и итоговую цену.",
- s3h:"Кухня готовит",s3p:"Лапша ручной тяги, плов из казана, упакуем горячим в дорогу.",
- s4h:"Привозим к вашему столу",s4p:"Просто привезём или накроем, если попросите.",
- yourTable:"ваш стол",mapCap:"Южный Бруклин, без масштаба.",
- osH:"Бланк заказа",osNote:"Заполните детали праздника, оценка пересчитается сразу. Платить сейчас не нужно, менеджер перезвонит.",osEvent:"Праздник",
- lGuests:"Гостей",lOcc:"Повод",lMenu:"Меню",lService:"Подача",lNotes:"Пожелания для кухни",
- phNotes:"Дети, вегетарианцы, во сколько ужин.",suggest:"Попросить кухню подобрать меню",askHelp:"Короткий совет по вашим пожеланиям.",
- occ:{wedding:"Свадьба",birthday:"День рождения",corporate:"Корпоратив",family:"Семейный праздник",holiday:"Праздник",other:"Другое"},
- pkN:{table:"Семейный стол",dastarkhan:"Дастархан",feast:"Той"},
- sv:{dropoff:["Привезём","Подаёте сами."],setup:["Привезём и накроем","Расставим всё и уедем."],staffed:["С официантами","По запросу, подтвердим по телефону."]},
- rcH:"Примерная оценка",to:"до",byPhone:"по телефону",rDelivery:"Доставка",rFood:"Еда",rService:"Подача",tax:"Налог",
- rNote:"Это примерная оценка. Итоговое меню и цену менеджер подтвердит по телефону.",rIdea:"Совет кухни",
- pp:function(p){return "около "+p+" с гостя"},perGuestRow:function(p){return p+" с гостя"},thinking:"Подбираем меню…",
- ideaErr:"Сейчас не получилось подобрать меню. Менеджер поможет по телефону.",
- send:"Отправить менеджерам",sendShort:"Отправить",
- fName:"Имя",fPhone:"Телефон",fDate:"Дата праздника",fTime:"Время начала",fAddr:"Адрес или район",opt:"(необязательно)",
- consent:"Телефон нужен только чтобы обсудить этот праздник.",
- eName:"Укажите имя.",ePhone:"Укажите телефон для связи.",eDate:"Выберите дату, начиная с завтрашней.",eAddr:"Напишите, где будет праздник.",eEmail:"Проверьте email.",
- sending:"Отправляем…",sendErr:"Не удалось отправить. Позвоните на любую кухню, примем заявку по телефону.",rate:"Слишком много заявок с этого устройства. Позвоните на кухню.",
- received:"Принято",doneP:function(r){return "Бланк "+r+". Менеджер позвонит, чтобы обсудить меню."},
- doneCall:"Нужно быстрее? Позвоните на любую кухню:",doneCallNow:"Чтобы мы точно увидели заявку сегодня, позвоните, пожалуйста, на любую кухню:",
+ mapFree:"Доставка бесплатная: это ближе 2 миль.",mapFar:"Дальше 2 миль: стоимость доставки обсудим по телефону.",
+ mapSmall:"Примерно. Доставку подтвердит менеджер.",
+ mapUnknown:"Этот ZIP за пределами карты. Мы доставляем по всему Нью-Йорку: оставьте заявку, менеджер подтвердит доставку.",
+ mapInvalid:"Введите ZIP-код из 5 цифр.",
+ tipWay:"Как доехать ↗",tipCooks:"Готовит кейтеринг для юга Бруклина",
+ eventAt:function(p){return "Место: "+p},
+ cta:"Заказать кейтеринг",h1:"Кейтеринг",
+ sub:"От фирменного лагмана ручной работы и узбекского плова до изысканных канапе, свежих салатов и праздничных сетов — меню, которым хочется делиться. Готовим с заботой, красиво подаём и подбираем под ваш праздник.",
+ prNyt:"The New York Times",prTitle:"лучших ресторанов Нью-Йорка",prYears:"Список The New York Times по годам",prTag:"Исключительный вкус. Запоминающиеся праздники.",
+ cyH:"Кейтеринг под вас.",
+ cy1b:"Аутентично и халяль",cy1:"Любимые блюда Средней Азии и изысканные закуски, приготовленные с заботой.",
+ cy2b:"Под ваш праздник",cy2:"Меню под ваши вкусы, повод и число гостей.",
+ cy3b:"От доставки до полного обслуживания",cy3:"Доставка еды или выездное обслуживание с поварами, официантами и оборудованием.",
+ prFoot:"С нашей кухни — на ваш праздник.",
+ msH:"Меню кейтеринга",msNote:"Листайте разделы меню, а все блюда и цены — ниже.",prev:"Назад",next:"Дальше",
+ from:"от",unitBox:"за бокс",unitHalf:"за половину лотка",unitPlatter:"за сет",seeMenu:"Смотреть блюда",
+ cat:{boxes:"Ланч-боксы",salads:"Салаты",hot:"Горячие закуски",mains:"Основные блюда",sides:"Гарниры",cold:"Европейские холодные закуски",ehot:"Европейские горячие закуски",sand:"Сэндвичи и спринг-роллы"},
+ catS:{boxes:"Бокс на каждого гостя, от 20 штук",salads:"Шесть салатов в лотках",hot:"Пирожки, баурсаки, вонтоны, манты",mains:"Лагман, плов, дапанджи и другое",
+  sides:"Рис, лапша, картофель",cold:"Канапе и брускетты",ehot:"Шашлычки, мини-бургеры, жюльен",sand:"Сэндвичи и свежие роллы"},
+ fmH:"Всё меню",fmNote:"Цены без налога. Есть особая идея? Составим меню специально для вашего праздника.",fmNav:"Разделы меню",
+ trayNote:"Половина лотка — примерно на 6 гостей, полный лоток — на 12",
+ half:"Половина лотка",full:"Полный лоток",pcs:function(n){return n+" шт."},serves:function(n){return "На "+n+" гостей"},
+ calG:function(r,g){return "Около "+r+" ккал на "+g+" г"},calPc:function(r){return "Около "+r+" ккал за штуку"},calSrv:function(r){return "Около "+r+" ккал на порцию"},
+ boxP:"Основное блюдо с салатом и гарниром, по боксу на гостя. На выбор:",
+ boxKinds:["Жареный лагман","Дапанджи","Плов по-ташкентски","Манты","Куурдак"],
+ boxTier:function(a,b){return b?a+"–"+b+" боксов":"Больше "+(a-1)+" боксов"},each:"за бокс",
+ whH:"Готовим в Бруклине, привозим к вам",
+ whP:"Заказывайте минимум за 4 дня. Доставка бесплатная в радиусе 2 миль от кухни; дальше привезём в любую точку Нью-Йорка, стоимость согласуем с вами.",
+ s1h:"Вы оставляете заявку",s1p:"Имя, телефон, дата праздника и число гостей. Это займёт минуту.",
+ s2h:"Мы перезваниваем",s2p:"Менеджер обсудит с вами меню, доставку и все детали.",
+ s3h:"Кухня готовит",s3p:"Всё готовим свежим и бережно упаковываем в дорогу.",
+ s4h:"Всё приезжает к вашему столу",s4p:"Привезём или по желанию накроем с нашими поварами и официантами.",
+ nycH:"Доставляем по всему Нью-Йорку",boroughs:["Бруклин","Куинс","Манхэттен","Статен-Айленд","Бронкс"],
+ reachH:"Кейтеринг",yourTable:"ваш стол",mapCap:"Южный Бруклин, без масштаба.",
+ osH:"Заявка на кейтеринг",osNote:"Оставьте контакты — менеджер перезвонит и обсудит меню и все детали.",
+ osSideH:"Удобнее поговорить?",osT:["Заказ минимум за 4 дня","Предоплата 50% подтверждает заказ","Бесплатная доставка до 2 миль"],
+ fName:"Имя",fPhone:"Телефон",fDate:"Дата праздника",fGuests:"Число гостей",fNotes:"Что-то ещё",opt:"(необязательно)",
+ phGuests:"например, 40",phNotes:"Повод, адрес, блюда, которые понравились.",
+ consent:"Телефон нужен только чтобы обсудить этот праздник.",send:"Отправить заявку",sending:"Отправляем…",
+ eName:"Укажите имя.",ePhone:"Укажите телефон для связи.",eDate:"Выберите дату, начиная с завтрашней.",
+ eGuests:"Сколько гостей? Число от 1 до 5000.",eNotes:"Сократите, пожалуйста, до 600 знаков.",
+ sendErr:"Не получилось отправить. Позвоните (718) 247-4343, примем заявку по телефону.",rate:"Слишком много заявок с этого устройства. Позвоните (718) 247-4343.",
+ received:"Принято",doneP:function(r){return "Заявка "+r+". Менеджер перезвонит и обсудит все детали."},doneCall:"Нужно быстрее? Позвоните",
  knowH:"Полезно знать",
- faq:[["Какой самый маленький заказ?","10 гостей. Для компании поменьше <a href=\"order\">закажите онлайн</a> самовывоз или доставку."],
-  ["За сколько бронировать?","Пришлите дату, как только она известна. Мы сразу скажем, свободна ли кухня. Свадьбы лучше бронировать заранее."],
+ faq:[["За сколько заказывать?","Минимум за 4 дня до праздника."],
+  ["Нужна ли предоплата?","Да: предоплата 50% подтверждает заказ. Остаток — в день, когда заказ готов."],
+  ["Самовывоз или доставка?","И то и другое. Доставка бесплатная в радиусе 2 миль. Дальше привезём в любую точку Нью-Йорка (Бруклин, Куинс, Манхэттен, Статен-Айленд, Бронкс), стоимость согласуем с вами."],
+  ["Посуда и оборудование?","Предоставим всю нужную посуду и оборудование."],
+  ["Можно с поварами и официантами?","Да, есть выездное обслуживание с поварами и официантами. Детали и цену согласуем заранее."],
+  ["Можно изменить или отменить заказ?","Изменения — не позднее чем за 48 часов. При отмене менее чем за 48 часов до времени заказа предоплата не возвращается."],
   ["Еда халяль?","Наше меню халяль."],
-  ["Куда вы привозите?","Мы готовим в Бенсонхерсте, Грейвсенде и Шипсхед-Бей. Пришлите адрес, и менеджер подтвердит доставку."],
-  ["Аллергии или вегетарианцы?","Напишите в пожеланиях. Менеджер пройдётся с вами по каждому блюду."],
-  ["Как оплатить?","Менеджер подтвердит итоговую цену и способ оплаты. При отправке заявки ничего не списывается."]],
- fHome:"Главная",fMenu:"Меню",fOrder:"Заказ"},
-zh:{back:"← 返回主页",
+  ["Аллергии и особые пожелания?","Расскажите при заказе, и мы всё учтём. Меню и порции подбираем под ваш бюджет и число гостей."]],
+ fCat:"Кейтеринг",fHome:"Главная",fMenu:"Меню",fOrder:"Заказ"},
+zh:{back:"← 返回主页",fromAfter:true,
  mapAsk:"活动在哪里？",mapZipPh:"邮编，例如 11230",mapGo:"显示路线",mapReset:"完整地图",
- mapHint:"输入邮编或选择街区：我们会显示最近的厨房并画出路线。",
- mapUse:"在订单中使用此地址",mapUsed:"已加入订单",mapExample:"示例",
+ mapHint:"输入邮编或选择街区：我们会显示最近的厨房，以及是否免费配送。",
+ mapUse:"预订送到这里",mapUsed:"已加入预订",mapExample:"示例",
  gameHint:"切开食材",gameSkip:"跳过",gameDone:"上菜了",
  mapResult:function(k,mi,min){return "由 "+k+" 厨房烹制：约 "+mi+" 英里，驾车约 "+min+" 分钟。"},
- mapSmall:"仅供参考，厨房和配送由经理确认。",
- mapUnknown:"该邮编不在地图范围内。请在订单中填写，经理会确认。",mapInvalid:"请输入 5 位邮编。",
- tipCall:"致电",tipWay:"路线 ↗",tipCooks:"为布鲁克林南部承办宴席",cta:"估算费用",h1:"宴席外送",orCall:"或致电",
- sub:"手工拉面、大盘鸡和抓饭，10 至 400 位宾客均可承办。由我们位于 20 大道、康尼岛大道和埃蒙斯大道的厨房烹制。",
- press:'《纽约时报》于 {2024} 年将 Laghman Express 列入<b>纽约百佳餐厅</b>，{2025} 年再次入选，{2026} 年又一次入选。',
- n1b:"A 级",n1:"纽约市卫生局 2026 年检查：20 大道（3 月），康尼岛大道（7 月）。",
- n2b:"清真",n2:"我们的菜单为清真。",n3b:"手工",n3:"每一根面条都现点现拉，三家厨房做法一致。",
- quote:"值得穿过大半个布鲁克林去吃的扎实中亚菜。",
- msH:"宴席菜单",msNote:"价格按每位计算，仅供参考。经理致电时可更换任何菜品。",
- from:"每位",perGuest:"起",pick:"估算此套餐",stamp:"最常点",
- pk1n:"家宴",pk1f:"工作午餐、会议、家庭聚餐",
- pk2n:"长桌宴",pk2f:"生日、节日，全家围坐一桌",
- pk3n:"盛宴",pk3f:"婚礼、周年庆，百位宾客以上",
- pk1:["手工拉面或塔什干抓饭","两道沙拉","烤包子和馕","全桌茶水"],
- pk2:["拉面和抓饭","大盘鸡摆在餐桌中央","薄皮包子和烤包子","沙拉、馕、茶水"],
- pk3:["别什巴尔马克或大锅抓饭","大盘鸡和孜然羊肉","薄皮包子、烤包子、迷你包子","沙拉、甜点、茶水和饮品"],
- whH:"布鲁克林现做，送到您身边",whP:"我们有三家厨房承接宴席。经理会告诉您由哪家厨房制作、何时出发。",
- s1h:"您发送活动信息",s1p:"日期、人数、场合。下方订单两分钟即可填好。",
- s2h:"我们回电",s2p:"确认菜单、时间和最终价格。",
- s3h:"厨房烹制",s3p:"手工拉面、大锅抓饭，热腾腾打包上路。",
- s4h:"送到您的餐桌",s4p:"送达即可，或按需布置。",
- yourTable:"您的餐桌",mapCap:"布鲁克林南部，非比例图。",
- osH:"宴席订单",osNote:"填写活动信息，估价即时更新。现在无需付款，经理会致电确认。",osEvent:"活动",
- lGuests:"人数",lOcc:"场合",lMenu:"菜单",lService:"服务方式",lNotes:"给厨房的备注",
- phNotes:"儿童、素食者、用餐时间……",suggest:"请厨房推荐菜单",askHelp:"根据您的备注给出简短建议。",
- occ:{wedding:"婚礼",birthday:"生日",corporate:"公司活动",family:"家庭聚会",holiday:"节日",other:"其他"},
- pkN:{table:"家宴",dastarkhan:"长桌宴",feast:"盛宴"},
- sv:{dropoff:["送达","我们送到，您自行上菜。"],setup:["送达并布置","摆好餐桌后离开。"],staffed:["含服务员","按需安排，电话确认。"]},
- rcH:"参考估价",to:"至",byPhone:"电话确认",rDelivery:"配送",rFood:"餐食",rService:"服务",tax:"税",
- rNote:"此为估价，最终菜单和价格由经理电话确认。",rIdea:"厨房建议",
- pp:function(p){return "每位约 "+p},perGuestRow:function(p){return "每位 "+p},thinking:"正在为您搭配菜单…",
- ideaErr:"暂时无法推荐菜单，经理会在电话中为您安排。",
- send:"提交给经理",sendShort:"提交",
- fName:"姓名",fPhone:"电话",fDate:"活动日期",fTime:"开始时间",fAddr:"地址或街区",opt:"（选填）",
- consent:"您的电话仅用于沟通本次活动。",
- eName:"请填写姓名。",ePhone:"请填写可联系的电话。",eDate:"请选择明天或之后的日期。",eAddr:"请告诉我们活动地点。",eEmail:"邮箱格式不正确。",
- sending:"提交中…",sendErr:"提交失败，请致电任一厨房，我们电话受理。",rate:"此设备提交次数过多，请致电厨房。",
- received:"已收到",doneP:function(r){return "订单 "+r+"。经理会致电确认菜单。"},
- doneCall:"着急的话，请致电任一厨房：",doneCallNow:"为确保我们今天看到您的需求，请同时致电任一厨房：",
+ mapFree:"2 英里以内，免费配送。",mapFar:"超过 2 英里：配送费用电话商定。",
+ mapSmall:"仅供参考，配送由经理确认。",
+ mapUnknown:"该邮编不在地图范围内。我们配送至纽约市全境：提交预订后，经理会确认配送。",
+ mapInvalid:"请输入 5 位邮编。",
+ tipWay:"路线 ↗",tipCooks:"为布鲁克林南部承办宴席",
+ eventAt:function(p){return "活动地点："+p},
+ cta:"预订宴席",h1:"宴席外送",
+ sub:"从招牌手工拉面、乌兹别克抓饭，到精致小食、新鲜沙拉和派对拼盘——一份适合分享的菜单。用心烹制，精美呈现，为您的聚会量身定制。",
+ prNyt:"The New York Times",prTitle:"家纽约最佳餐厅",prYears:"《纽约时报》榜单年份",prTag:"非凡风味，难忘相聚。",
+ cyH:"宴席，随您所愿。",
+ cy1b:"正宗清真",cy1:"中亚经典美食与精致小食，用心烹制。",
+ cy2b:"为您的活动定制",cy2:"根据您的口味、场合和宾客人数定制菜单。",
+ cy3b:"从外送到全套服务",cy3:"餐食外送，或携厨师、服务员和设备上门服务。",
+ prFoot:"从我们的厨房，到您的庆典。",
+ msH:"宴席菜单",msNote:"滑动浏览菜单分类，所有菜品和价格见下方。",prev:"上一个",next:"下一个",
+ from:"起",unitBox:"每盒",unitHalf:"半盘",unitPlatter:"每份",seeMenu:"查看菜品",
+ cat:{boxes:"午餐盒",salads:"沙拉",hot:"中亚热小吃",mains:"主菜",sides:"配菜",cold:"欧式冷小食",ehot:"欧式热小食",sand:"三明治与春卷"},
+ catS:{boxes:"每位宾客一盒，20 盒起订",salads:"六款沙拉，按盘供应",hot:"小炸包、包尔萨克、馄饨、曼提",mains:"拉面、抓饭、大盘鸡等",
+  sides:"米饭、面条、土豆",cold:"小食与烤面包片",ehot:"烤串、迷你汉堡、酥盒",sand:"三明治拼盘与新鲜春卷"},
+ fmH:"完整菜单",fmNote:"价格未含税。有特别想法？我们可为您的活动定制菜单。",fmNav:"菜单分类",
+ trayNote:"半盘约供 6 人，整盘约供 12 人",
+ half:"半盘",full:"整盘",pcs:function(n){return n+" 件"},serves:function(n){return "供 "+n+" 人"},
+ calG:function(r,g){return "每 "+g+" 克约 "+r+" 千卡"},calPc:function(r){return "每件约 "+r+" 千卡"},calSrv:function(r){return "每份约 "+r+" 千卡"},
+ boxP:"主菜配沙拉和配菜，每位宾客一盒。可选：",
+ boxKinds:["干炒拉条子","大盘鸡","塔什干抓饭","曼提","库尔达克"],
+ boxTier:function(a,b){return b?a+"–"+b+" 盒":(a-1)+" 盒以上"},each:"每盒",
+ whH:"布鲁克林烹制，送到您身边",
+ whP:"请至少提前 4 天预订。厨房 2 英里以内免费配送；更远的地方，我们可配送至纽约市任何地点，费用与您商定。",
+ s1h:"提交预订",s1p:"姓名、电话、活动日期和宾客人数，一分钟即可完成。",
+ s2h:"我们回电",s2p:"经理会与您确认菜单、配送和所有细节。",
+ s3h:"厨房烹制",s3p:"所有菜品现做，并精心打包。",
+ s4h:"送到您的餐桌",s4p:"送餐上门，或按需由我们的厨师和服务员现场布置。",
+ nycH:"配送至纽约市全境",boroughs:["布鲁克林","皇后区","曼哈顿","史泰登岛","布朗克斯"],
+ reachH:"宴席预订",yourTable:"您的餐桌",mapCap:"布鲁克林南部，非比例图。",
+ osH:"预订宴席",osNote:"留下联系方式，经理会回电与您确认菜单和所有细节。",
+ osSideH:"想直接沟通？",osT:["请至少提前 4 天预订","支付 50% 定金即确认订单","2 英里以内免费配送"],
+ fName:"姓名",fPhone:"电话",fDate:"活动日期",fGuests:"宾客人数",fNotes:"其他需求",opt:"（选填）",
+ phGuests:"例如 40",phNotes:"场合、地址、喜欢的菜品。",
+ consent:"您的电话仅用于沟通本次活动。",send:"提交预订",sending:"正在发送…",
+ eName:"请填写姓名。",ePhone:"请填写可联系的电话。",eDate:"请选择明天或之后的日期。",
+ eGuests:"宾客人数？请输入 1 到 5000 的数字。",eNotes:"请控制在 600 字以内。",
+ sendErr:"发送失败。请致电 (718) 247-4343，我们电话受理。",rate:"此设备请求过多。请致电 (718) 247-4343。",
+ received:"已收到",doneP:function(r){return "预订 "+r+"。经理会回电与您确认细节。"},doneCall:"需要更快？请致电",
  knowH:"须知",
- faq:[["最少需要多少人？","10 位起。人数较少时，可<a href=\"order\">在线下单</a>自取或外送。"],
-  ["需要提前多久预订？","确定日期后请尽快告诉我们，我们会马上确认厨房是否有空。婚礼建议尽早预订。"],
-  ["食物是清真的吗？","我们的菜单为清真。"],
-  ["可以送到哪里？","我们的厨房位于本森赫斯特、格雷夫森德和羊头湾。告诉我们地址，经理会确认能否送达。"],
-  ["过敏或素食的客人？","请写在备注中，经理会和您逐道确认菜品。"],
-  ["如何付款？","经理会确认最终价格和付款方式。提交需求时不会扣款。"]],
- fHome:"主页",fMenu:"菜单",fOrder:"点餐"}
+ faq:[["需要提前多久预订？","至少在活动前 4 天。"],
+  ["需要定金吗？","需要：支付 50% 定金即确认订单，余款在订单备好当天支付。"],
+  ["自取还是配送？","都可以。2 英里以内免费配送；更远可配送至纽约市任何地点（布鲁克林、皇后区、曼哈顿、史泰登岛、布朗克斯），费用与您商定。"],
+  ["提供餐具和设备吗？","我们提供所需的全部餐具和设备。"],
+  ["可以派厨师和服务员吗？","可以，提供携厨师和服务员的上门全套服务，细节和价格提前商定。"],
+  ["可以修改或取消订单吗？","修改需至少提前 48 小时提出。距订单时间不足 48 小时取消的，定金不予退还。"],
+  ["食物是清真的吗？","我们的菜单是清真的。"],
+  ["过敏或特殊要求？","下单时告诉我们，我们会妥善安排。菜单和份量可根据您的预算和宾客人数定制。"]],
+ fCat:"宴席预订",fHome:"主页",fMenu:"菜单",fOrder:"点餐"}
 };
-var NYT={2024:"https://www.nytimes.com/shared/v2/interactive/2024/dining/best-nyc-restaurants/laghman-express.html",
-  2025:"https://www.nytimes.com/shared/v2/interactive/2025/dining/best-nyc-restaurants/laghman-express.html",
-  2026:"https://www.nytimes.com/shared/v2/interactive/2026/dining/best-nyc-restaurants/laghman-express.html"};
+
+/* dish names and descriptions, per language */
+var DISH={
+en:{"farmers-salad":["Farmer’s Salad","Crisp lettuce, cucumbers, cherry tomatoes, sweet bell peppers and crumbled feta with a light herb dressing."],
+ "caesar-salad":["Chicken Caesar Salad","Romaine with grilled chicken, cherry tomatoes, crunchy croutons and parmesan in a creamy Caesar dressing."],
+ "black-fungus-salad":["Black Fungus Salad","Wood ear mushrooms, cucumbers, sweet peppers and fresh cilantro in a savory garlic dressing."],
+ "smashed-cucumber-salad":["Smashed Cucumber Salad","Crunchy smashed cucumbers with sweet red peppers, garlic and cilantro in a tangy dressing."],
+ "tropical-shrimp-salad":["Tropical Shrimp Salad","Tender shrimp with mixed greens, avocado, mango, cucumbers and cherry tomatoes in a light citrus dressing."],
+ "citrus-salmon-salad":["Citrus Salmon Salad","Salmon with mixed greens, avocado, cucumbers, cherry tomatoes and sweet peppers in a bright citrus dressing."],
+ "fried-mini-buns":["Fried Mini Buns","Golden mini pastries filled with seasoned meat and onions, crisp outside and juicy inside."],
+ "baursaks":["Baursaks","Traditional Central Asian fried dough bites, golden outside, soft and fluffy inside."],
+ "fried-wontons":["Fried Wontons","Crispy dumplings filled with seasoned meat, fried to a golden crunch."],
+ "steamed-manti":["Steamed Manti","Traditional steamed dumplings with juicy meat and onions in delicate dough, served with dipping sauces."],
+ "kuurdak":["Kuurdak","Tender beef with golden potatoes and onions, seasoned with aromatic spices and finished with fresh herbs."],
+ "dry-fried-laghman":["Dry-Fried Laghman","Hand-pulled noodles stir-fried with tender beef, sweet peppers and vegetables in a savory sauce."],
+ "tashkent-plov":["Tashkent-Style Plov","Traditional Uzbek rice pilaf with tender meat, carrots and fragrant spices, garnished with quail eggs."],
+ "signature-chicken":["Signature Chicken","Golden roasted chicken in our signature spice blend: crisp skin, tender and juicy meat."],
+ "guyurou-laghman":["Guyurou Laghman","Tender beef stir-fried with sweet peppers, cabbage and wood ear mushrooms in a rich sauce, served with hand-pulled noodles."],
+ "dapanji":["Dapanji","A hearty chicken stew with potatoes, sweet peppers, garlic and warming spices in a rich, savory sauce."],
+ "french-fries":["French Fries","Golden fries, crisp outside and soft inside, lightly salted."],
+ "mashed-potatoes":["Mashed Potatoes","Smooth, creamy potatoes whipped with butter and milk."],
+ "steamed-rice":["Steamed Rice","Fluffy white rice, simply prepared to go with the main dishes."],
+ "vegetable-rice":["Vegetable Rice","Fluffy rice with colorful vegetables and light seasoning."],
+ "hand-pulled-noodles":["Hand-Pulled Noodles","Freshly pulled noodles with a tender, pleasantly chewy bite, made for our sauces and stir-fries."],
+ "elbow-macaroni":["Elbow Macaroni","Tender elbow pasta, a simple side for any main dish."],
+ "red-caviar-canapes":["Red Caviar Canapés","Mini blini with butter, red caviar and fresh dill."],
+ "brie-canapes":["Brie Cheese Canapés","Creamy brie with passion fruit sauce and crushed pistachios."],
+ "tiger-shrimp-canapes":["Tiger Shrimp Canapés","Tender tiger shrimp with green beans and a delicate mango sauce."],
+ "tuna-bruschetta":["Tuna Bruschetta","Crisp baguette with tuna, fresh arugula and creamy Caesar dressing."],
+ "roast-beef-canapes":["Roast Beef Canapés","Tender roast beef with creamy peppercorn sauce and tangy pickles."],
+ "salmon-bruschetta":["Salmon Bruschetta","Baguette with delicate salmon, a creamy spread and fragrant dill."],
+ "mozzarella-bruschetta":["Mozzarella & Sun-Dried Tomato Bruschetta","Baguette with fresh mozzarella, fragrant pesto and sun-dried tomatoes."],
+ "roast-beef-bruschetta":["Roast Beef Bruschetta","Baguette with tender roast beef, savory sauce, diced pickles and red peppers."],
+ "grilled-vegetable-platter":["Grilled Vegetable Platter","Grilled asparagus, corn, bell peppers, zucchini, eggplant, mushrooms and tomatoes."],
+ "chicken-skewers":["Grilled Chicken Skewers","Tender chicken skewers glazed with a savory sauce, finished with sesame seeds and fresh herbs."],
+ "mushroom-julienne":["Mushroom Julienne Puff Pastries","Flaky puff pastry shells with creamy mushrooms under golden melted cheese."],
+ "mini-cheeseburgers":["Mini Cheeseburgers","Juicy beef patties with melted cheese, tomatoes, crisp lettuce and creamy sauce in soft mini buns."],
+ "salmon-sandwich":["Salmon Sandwich","Lightly salted salmon with cucumbers, tomatoes, crisp romaine and a creamy cheese sauce."],
+ "fried-chicken-sandwich":["Fried Chicken Sandwich","Golden fried chicken with cheese, cucumbers, tomatoes, crisp romaine and a creamy ketchup-mayo sauce."],
+ "pastrami-sandwich":["Beef Pastrami Sandwich","Tender beef pastrami with cheese, cucumbers, tomatoes, crisp romaine and a creamy ketchup-mayo sauce."],
+ "spring-rolls":["Vegetable Spring Rolls","Fresh rolls with bell peppers, crisp romaine and arugula, served with sweet and sour sauce."]},
+ru:{"farmers-salad":["Фермерский салат","Хрустящий салат, огурцы, черри, сладкий перец и фета под лёгкой заправкой с травами."],
+ "caesar-salad":["Цезарь с курицей","Романо с курицей гриль, черри, хрустящими гренками и пармезаном в сливочном соусе «Цезарь»."],
+ "black-fungus-salad":["Салат с древесными грибами","Древесные грибы, огурцы, сладкий перец и свежая кинза в чесночной заправке."],
+ "smashed-cucumber-salad":["Битые огурцы","Хрустящие битые огурцы с красным перцем, чесноком и кинзой в пикантной заправке."],
+ "tropical-shrimp-salad":["Тропический салат с креветками","Креветки, микс салатов, авокадо, манго, огурцы и черри под лёгкой цитрусовой заправкой."],
+ "citrus-salmon-salad":["Цитрусовый салат с лососем","Лосось, микс салатов, авокадо, огурцы, черри и сладкий перец под яркой цитрусовой заправкой."],
+ "fried-mini-buns":["Жареные мини-пирожки","Золотистые пирожки с пряным мясом и луком: хрустящие снаружи, сочные внутри."],
+ "baursaks":["Баурсаки","Традиционные среднеазиатские пончики: золотистые снаружи, мягкие и пышные внутри."],
+ "fried-wontons":["Жареные вонтоны","Хрустящие пельмешки с пряным мясом, обжаренные до золотистой корочки."],
+ "steamed-manti":["Манты","Традиционные манты на пару с сочным мясом и луком в тонком тесте, с соусами."],
+ "kuurdak":["Куурдак","Нежная говядина с золотистым картофелем и луком, с ароматными специями и свежей зеленью."],
+ "dry-fried-laghman":["Жареный лагман","Тянутая вручную лапша, обжаренная с говядиной, сладким перцем и овощами в пикантном соусе."],
+ "tashkent-plov":["Плов по-ташкентски","Узбекский плов с нежным мясом, морковью и пряностями, с перепелиными яйцами."],
+ "signature-chicken":["Фирменная курица","Запечённая курица в нашей смеси специй: хрустящая кожица и сочное мясо."],
+ "guyurou-laghman":["Гуйру-лагман","Говядина со сладким перцем, капустой и древесными грибами в насыщенном соусе, с тянутой лапшой."],
+ "dapanji":["Дапанджи","Сытное рагу из курицы с картофелем, сладким перцем, чесноком и согревающими специями."],
+ "french-fries":["Картофель фри","Золотистый, хрустящий снаружи и мягкий внутри, слегка подсоленный."],
+ "mashed-potatoes":["Картофельное пюре","Нежное пюре со сливочным маслом и молоком."],
+ "steamed-rice":["Рис на пару","Рассыпчатый белый рис к основным блюдам."],
+ "vegetable-rice":["Рис с овощами","Рассыпчатый рис с яркими овощами и лёгкими специями."],
+ "hand-pulled-noodles":["Тянутая лапша","Свежая лапша ручной работы, нежная и упругая, к нашим соусам и жаркому."],
+ "elbow-macaroni":["Макароны-рожки","Простой гарнир к любому основному блюду."],
+ "red-caviar-canapes":["Канапе с красной икрой","Мини-блины со сливочным маслом, красной икрой и укропом."],
+ "brie-canapes":["Канапе с бри","Сливочный бри с соусом из маракуйи и дроблёными фисташками."],
+ "tiger-shrimp-canapes":["Канапе с тигровыми креветками","Тигровые креветки со стручковой фасолью и нежным соусом из манго."],
+ "tuna-bruschetta":["Брускетта с тунцом","Хрустящий багет с тунцом, рукколой и сливочным соусом «Цезарь»."],
+ "roast-beef-canapes":["Канапе с ростбифом","Нежный ростбиф со сливочным перечным соусом и маринованными огурчиками."],
+ "salmon-bruschetta":["Брускетта с лососем","Багет с нежным лососем, сливочным кремом и укропом."],
+ "mozzarella-bruschetta":["Брускетта с моцареллой и вялеными томатами","Багет со свежей моцареллой, песто и вялеными томатами."],
+ "roast-beef-bruschetta":["Брускетта с ростбифом","Багет с ростбифом, пикантным соусом, огурчиками и красным перцем."],
+ "grilled-vegetable-platter":["Овощи гриль","Спаржа, кукуруза, сладкий перец, цукини, баклажан, грибы и томаты на гриле."],
+ "chicken-skewers":["Шашлычки из курицы","Курица на шпажках в пикантной глазури, с кунжутом и зеленью."],
+ "mushroom-julienne":["Жюльен в слоёных корзинках","Хрустящее слоёное тесто, сливочные грибы и золотистый расплавленный сыр."],
+ "mini-cheeseburgers":["Мини-чизбургеры","Сочные котлеты с сыром, томатами, салатом и сливочным соусом в мягких булочках."],
+ "salmon-sandwich":["Сэндвич с лососем","Слабосолёный лосось, огурцы, томаты, романо и сливочный сырный соус."],
+ "fried-chicken-sandwich":["Сэндвич с жареной курицей","Золотистая курица, сыр, огурцы, томаты, романо и соус из кетчупа и майонеза."],
+ "pastrami-sandwich":["Сэндвич с пастрами","Говяжья пастрами, сыр, огурцы, томаты, романо и соус из кетчупа и майонеза."],
+ "spring-rolls":["Овощные спринг-роллы","Свежие роллы со сладким перцем, романо и рукколой, с кисло-сладким соусом."]},
+zh:{"farmers-salad":["田园沙拉","生菜、黄瓜、樱桃番茄、甜椒和羊奶酪碎，配清爽香草酱汁。"],
+ "caesar-salad":["鸡肉凯撒沙拉","罗马生菜配烤鸡、樱桃番茄、脆面包丁和帕玛森奶酪，拌凯撒酱。"],
+ "black-fungus-salad":["凉拌木耳","木耳、黄瓜、甜椒和香菜，拌蒜香酱汁。"],
+ "smashed-cucumber-salad":["拍黄瓜","爽脆拍黄瓜配红甜椒、大蒜和香菜，酸香开胃。"],
+ "tropical-shrimp-salad":["热带鲜虾沙拉","鲜虾配混合生菜、牛油果、芒果、黄瓜和樱桃番茄，淋清爽柑橘酱汁。"],
+ "citrus-salmon-salad":["柑橘三文鱼沙拉","三文鱼配混合生菜、牛油果、黄瓜、樱桃番茄和甜椒，淋柑橘酱汁。"],
+ "fried-mini-buns":["迷你炸包子","金黄小酥饼，内馅为调味肉和洋葱，外脆里嫩。"],
+ "baursaks":["包尔萨克","传统中亚炸面团，外皮金黄，内里松软。"],
+ "fried-wontons":["炸馄饨","调味肉馅馄饨，炸至金黄酥脆。"],
+ "steamed-manti":["曼提（蒸包子）","传统蒸包，多汁肉馅和洋葱裹在薄皮中，配蘸酱。"],
+ "kuurdak":["库尔达克","嫩牛肉配金黄土豆和洋葱，香料调味，撒上新鲜香草。"],
+ "dry-fried-laghman":["干炒拉条子","手工拉面与嫩牛肉、甜椒和蔬菜同炒，酱香浓郁。"],
+ "tashkent-plov":["塔什干抓饭","传统乌兹别克抓饭，配嫩肉、胡萝卜和香料，点缀鹌鹑蛋。"],
+ "signature-chicken":["招牌烤鸡","以招牌香料烤制，皮脆肉嫩多汁。"],
+ "guyurou-laghman":["过油肉拌面","牛肉与甜椒、包菜和木耳爆炒，酱汁浓郁，配手工拉面。"],
+ "dapanji":["大盘鸡","鸡肉配土豆、甜椒、大蒜和香料炖煮，汤汁浓郁。"],
+ "french-fries":["炸薯条","外酥里软，轻撒盐。"],
+ "mashed-potatoes":["土豆泥","用黄油和牛奶制成的绵滑土豆泥。"],
+ "steamed-rice":["白米饭","松软白米饭，搭配各式主菜。"],
+ "vegetable-rice":["蔬菜饭","松软米饭配多彩蔬菜，轻调味。"],
+ "hand-pulled-noodles":["手工拉面","现拉面条，柔韧筋道，适合搭配酱汁和炒菜。"],
+ "elbow-macaroni":["弯管意面","简单的意面配菜，适合任何主菜。"],
+ "red-caviar-canapes":["红鱼子酱小食","迷你薄饼配黄油、红鱼子酱和莳萝。"],
+ "brie-canapes":["布里奶酪小食","绵密布里奶酪配百香果酱和开心果碎。"],
+ "tiger-shrimp-canapes":["虎虾小食","虎虾配四季豆和芒果酱。"],
+ "tuna-bruschetta":["金枪鱼烤面包片","法棍片配金枪鱼、芝麻菜和凯撒酱。"],
+ "roast-beef-canapes":["烤牛肉小食","嫩烤牛肉配黑胡椒奶油酱和酸黄瓜。"],
+ "salmon-bruschetta":["三文鱼烤面包片","法棍片配三文鱼、奶油酱和莳萝。"],
+ "mozzarella-bruschetta":["马苏里拉番茄干烤面包片","法棍片配新鲜马苏里拉、青酱和番茄干。"],
+ "roast-beef-bruschetta":["烤牛肉烤面包片","法棍片配烤牛肉、酱汁、酸黄瓜丁和红甜椒。"],
+ "grilled-vegetable-platter":["烤蔬菜拼盘","烤芦笋、玉米、甜椒、西葫芦、茄子、蘑菇和番茄。"],
+ "chicken-skewers":["烤鸡肉串","鸡肉串刷上咸香酱汁，撒芝麻和香草。"],
+ "mushroom-julienne":["奶油蘑菇酥盒","酥皮盒内盛奶油蘑菇，覆盖金黄芝士。"],
+ "mini-cheeseburgers":["迷你芝士汉堡","多汁牛肉饼配芝士、番茄、生菜和奶油酱，夹在松软小面包中。"],
+ "salmon-sandwich":["三文鱼三明治","轻盐三文鱼配黄瓜、番茄、罗马生菜和奶油芝士酱。"],
+ "fried-chicken-sandwich":["炸鸡三明治","金黄炸鸡配芝士、黄瓜、番茄、罗马生菜和番茄蛋黄酱。"],
+ "pastrami-sandwich":["牛肉熏肉三明治","牛肉帕斯特拉米配芝士、黄瓜、番茄、罗马生菜和番茄蛋黄酱。"],
+ "spring-rolls":["蔬菜春卷","新鲜春卷，内有甜椒、罗马生菜和芝麻菜，配酸甜酱。"]}};
 
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 var lang=(function(){var s=store("lx_lang");if(s==="ru"||s==="zh"||s==="en")return s;
@@ -850,107 +1001,96 @@ var T=STR[lang];
 var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-var state={guests:40,occasion:"birthday",packageId:"dastarkhan",service:"setup",pkTouched:false};
-try{var d=JSON.parse(store("lx_catering")||"null");if(d&&typeof d==="object"){
-  if(d.guests>=10&&d.guests<=400)state.guests=d.guests|0;
-  if(OCC.indexOf(d.occasion)>=0)state.occasion=d.occasion;
-  if(PKS.indexOf(d.packageId)>=0){state.packageId=d.packageId;state.pkTouched=!!d.pkTouched}
-  if(SVS.indexOf(d.service)>=0)state.service=d.service;}}catch(e){}
-function save(){store("lx_catering",JSON.stringify(state))}
-
-function money(c){return "$"+Math.round(c/100).toLocaleString("en-US")}
-
-/* ── estimate: same arithmetic as the server; the server re-prices every request ── */
-function ceilStep(c){var st=CFG.roundToCents||1000;return Math.ceil(c/st)*st}
-function estimate(s){
-  var g=Math.max(CFG.minGuests,Math.min(CFG.maxGuests,s.guests|0));
-  var food=(CFG.packages[s.packageId]||0)*g, sv=CFG.services[s.service]||{}, service=0;
-  if(s.service==="staffed"){var staff=Math.ceil(g/(sv.guestsPerStaff||25));service=staff*(sv.staffHourlyCents||0)*(sv.minHours||4)}
-  else service=(sv.perGuestCents||0)*g;
-  var tax=Math.round((food+service)*CFG.taxRate), exact=food+service+tax;
-  return {guests:g,foodCents:food,serviceCents:service,taxCents:tax,totalLowCents:ceilStep(exact),totalHighCents:ceilStep(exact*CFG.highMultiplier),perPersonCents:Math.round(exact/g)};
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function cents(c){return "$"+(c/100).toFixed(2)}
+function low(c){
+  if(c.box)return Math.min.apply(null,c.box.map(function(r){return r[2]}));
+  return Math.min.apply(null,c.items.map(function(it){var o=it[1];return o.t?o.t[0]:o.s?o.s[1]:Math.min.apply(null,o.q.map(function(x){return x[1]}))}));
 }
+function photo(id,alt){var i=el("img");i.src="assets/catering/menu/"+id+".webp";i.alt=alt;i.width=560;i.height=420;i.loading="lazy";i.decoding="async";return i}
+/* the sticky header and the section tabs sit over the top of the page: jumps land below them */
+function openCat(id){var s=$("#fm-"+id);if(s)s.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}
+
+/* ── the menu carousel: one card per section of the menu ── */
+function renderCarousel(){
+  var tr=$("#crTrack");tr.innerHTML="";
+  MENU.forEach(function(c,i){
+    var a=el("a","cr-card");a.href="#fm-"+c.id;a.onclick=function(e){e.preventDefault();openCat(c.id)};
+    var f=el("div","cr-pic");f.appendChild(photo(c.pic,""));
+    var pr=el("p","cr-price"), b=el("b",null,cents(low(c)));
+    if(T.fromAfter){pr.appendChild(b);pr.appendChild(el("span",null,T.from+" · "))}else{pr.appendChild(el("span",null,T.from));pr.appendChild(b)}
+    pr.appendChild(el("span",null,c.box?T.unitBox:(c.tray?T.unitHalf:T.unitPlatter)));
+    var go=el("span","cr-go",T.seeMenu);go.appendChild(el("i",null,"→"));go.lastChild.setAttribute("aria-hidden","true");
+    [f,el("span","cr-i",String(i+1).padStart(2,"0")+" / "+String(MENU.length).padStart(2,"0")),el("h3",null,T.cat[c.id]),el("p",null,T.catS[c.id]),pr,go].forEach(function(x){a.appendChild(x)});
+    tr.appendChild(a);
+  });
+  crEnds();
+}
+function crStep(dir){var tr=$("#crTrack"),c=tr.firstElementChild;if(!c)return;
+  tr.scrollBy({left:dir*(c.getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||0)),behavior:reduce?"auto":"smooth"})}
+function crEnds(){var tr=$("#crTrack");$("#crPrev").disabled=tr.scrollLeft<=4;$("#crNext").disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4}
+$("#crPrev").onclick=function(){crStep(-1)};
+$("#crNext").onclick=function(){crStep(1)};
+$("#crTrack").addEventListener("scroll",function(){crEnds()},{passive:true});
+window.addEventListener("resize",crEnds);
+
+/* ── the full menu ── */
+function priceLine(o){
+  var p=el("p","fm-price");
+  function add(label,c){var s=el("span");s.appendChild(document.createTextNode(label+" "));s.appendChild(el("b",null,cents(c)));p.appendChild(s)}
+  if(o.t){add(T.half,o.t[0]);add(T.full,o.t[1])}
+  else if(o.s)add(T.serves(o.s[0]),o.s[1]);
+  else o.q.forEach(function(x){add(T.pcs(x[0]),x[1])});
+  return p;
+}
+function calories(r,per){return per==="pc"?T.calPc(r):per==="srv"?T.calSrv(r):T.calG(r,per)}
+var spyIO=null;
+function renderMenu(){
+  var nav=$("#fmNav"),box=$("#fmCats"),D=DISH[lang];nav.innerHTML="";box.innerHTML="";
+  MENU.forEach(function(c){
+    var a=el("a",null,T.cat[c.id]);a.href="#fm-"+c.id;a.setAttribute("data-c",c.id);a.onclick=function(e){e.preventDefault();openCat(c.id)};nav.appendChild(a);
+    var s=el("section","fm-cat");s.id="fm-"+c.id;s.setAttribute("aria-labelledby","fmh-"+c.id);
+    var hd=el("header"),h=el("h3",null,T.cat[c.id]);h.id="fmh-"+c.id;hd.appendChild(h);if(c.tray)hd.appendChild(el("p",null,T.trayNote));s.appendChild(hd);
+    if(c.box){
+      var w=el("div","fm-box"),f=el("div","fm-pic");f.appendChild(photo(c.pic,T.cat.boxes));w.appendChild(f);
+      var tx=el("div");tx.appendChild(el("p","fm-lead",T.boxP));
+      var ul=el("ul","fm-kinds");T.boxKinds.forEach(function(k){ul.appendChild(el("li",null,k))});tx.appendChild(ul);
+      var tb=el("div","fm-tiers");c.box.forEach(function(r){var row=el("div");row.appendChild(el("span",null,T.boxTier(r[0],r[1])));
+        var pr=el("span");pr.appendChild(el("b",null,cents(r[2])));pr.appendChild(document.createTextNode(" "+T.each));row.appendChild(pr);tb.appendChild(row)});
+      tx.appendChild(tb);w.appendChild(tx);s.appendChild(w);
+    }else{
+      var g=el("div","fm-grid");
+      c.items.forEach(function(it){var d=D[it[0]],ar=el("article","fm-item"),f2=el("div","fm-pic");f2.appendChild(photo(it[0],d[0]));
+        [f2,el("h4",null,d[0]),el("p",null,d[1]),el("p","fm-cal",calories(it[2],it[3])),priceLine(it[1])].forEach(function(x){ar.appendChild(x)});g.appendChild(ar)});
+      s.appendChild(g);
+    }
+    box.appendChild(s);
+  });
+  /* the tab of the section being read stays lit, and scrolls itself into view on a phone */
+  if(spyIO)spyIO.disconnect();
+  if("IntersectionObserver" in window){
+    spyIO=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var id=e.target.id.slice(3);
+      $$("a",nav).forEach(function(x){var on=x.getAttribute("data-c")===id;x.classList.toggle("on",on);if(on)x.setAttribute("aria-current","true");else x.removeAttribute("aria-current");
+        if(on)nav.scrollTo({left:x.offsetLeft-nav.clientWidth/2+x.offsetWidth/2,behavior:reduce?"auto":"smooth"})})})},{rootMargin:"-30% 0px -60% 0px"});
+    $$(".fm-cat",box).forEach(function(s){spyIO.observe(s)});
+  }
+}
+function hdrHeight(){document.documentElement.style.setProperty("--hdr",$(".hdr").offsetHeight+"px")}
+hdrHeight();window.addEventListener("resize",hdrHeight);
 
 /* ── i18n ── */
 function paint(){
   document.documentElement.lang=lang==="zh"?"zh-CN":lang;
   $$("[data-i]").forEach(function(el){var v=T[el.getAttribute("data-i")];if(typeof v==="string")el.textContent=v});
   $$("[data-ip]").forEach(function(el){el.placeholder=T[el.getAttribute("data-ip")]});
-  $$("[data-list]").forEach(function(ul){ul.innerHTML="";T[ul.getAttribute("data-list")].forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li)})});
-  $$("[data-from]").forEach(function(el){el.textContent=money(CFG.packages[el.getAttribute("data-from")])});
-  /* the press line carries three links: a static template, links from a fixed table */
-  $("#pressLead").innerHTML=T.press.replace(/\{(\d{4})\}/g,function(_,y){return '<a href="'+NYT[y]+'" target="_blank" rel="noopener">'+y+"</a>"});
-  $("#lTaxL").textContent=T.tax+" "+(CFG.taxRate*100).toFixed(3).replace(/0+$/,"")+"%";
-  var faq=$("#faq");faq.innerHTML="";T.faq.forEach(function(q){var w=document.createElement("div");var dt=document.createElement("dt");dt.textContent=q[0];
-    var dd=document.createElement("dd");dd.innerHTML=q[1];w.appendChild(dt);w.appendChild(dd);faq.appendChild(w)});
-  buildControls();renderEstimate(true);renderChips();paintResult();
+  $$("[data-ia]").forEach(function(el){el.setAttribute("aria-label",T[el.getAttribute("data-ia")])});
+  function list(id,arr){var ul=$(id);ul.innerHTML="";arr.forEach(function(t){ul.appendChild(el("li",null,t))})}
+  list("#boroughs",T.boroughs);list("#rqTerms",T.osT);
+  var faq=$("#faq");faq.innerHTML="";T.faq.forEach(function(q){var w=el("div");w.appendChild(el("dt",null,q[0]));w.appendChild(el("dd",null,q[1]));faq.appendChild(w)});
+  renderCarousel();renderMenu();renderChips();paintResult();
   var lg=$("#lang");lg.innerHTML="";[["en","EN"],["ru","RU"],["zh","中文"]].forEach(function(p){var b=document.createElement("button");b.type="button";b.textContent=p[1];
     b.className=p[0]===lang?"on":"";b.setAttribute("aria-pressed",p[0]===lang);b.onclick=function(){if(lang===p[0])return;lang=p[0];T=STR[lang];store("lx_lang",lang);paint()};lg.appendChild(b)});
 }
-
-/* ── controls ── */
-function pressed(group,attr,val){$$("button",group).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute(attr)===val)})}
-function row(parent,attr,val,title,sub,right,onpick){
-  var b=document.createElement("button");b.type="button";b.setAttribute(attr,val);
-  var mid=document.createElement("div");var n=document.createElement("b");n.textContent=title;var s=document.createElement("span");s.textContent=sub;
-  mid.appendChild(n);mid.appendChild(s);b.appendChild(mid);var r=document.createElement("em");r.textContent=right||"";b.appendChild(r);
-  b.onclick=onpick;parent.appendChild(b);
-}
-function buildControls(){
-  var occ=$("#occ");occ.innerHTML="";OCC.forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=T.occ[o];b.setAttribute("data-o",o);
-    b.onclick=function(){state.occasion=o;if(!state.pkTouched)state.packageId=OCC_PK[o]||"dastarkhan";sync()};occ.appendChild(b)});
-  var pk=$("#pkSeg");pk.innerHTML="";PKS.forEach(function(p,i){
-    row(pk,"data-p",p,T.pkN[p],T["pk"+(i+1)+"f"],T.perGuestRow(money(CFG.packages[p])),function(){state.packageId=p;state.pkTouched=true;sync()})});
-  var sv=$("#svSeg");sv.innerHTML="";SVS.forEach(function(v){row(sv,"data-s",v,T.sv[v][0],T.sv[v][1],"",function(){state.service=v;sync()})});
-  syncControls();
-}
-function syncControls(){
-  pressed($("#occ"),"data-o",state.occasion);pressed($("#pkSeg"),"data-p",state.packageId);pressed($("#svSeg"),"data-s",state.service);
-  $("#guests").value=state.guests;$("#gRange").value=state.guests;
-}
-function sync(){syncControls();renderEstimate();save();clearIdea()}
-
-var shown={low:0,high:0};
-function renderEstimate(instant){
-  var e=estimate(state);
-  $("#lFood").textContent=money(e.foodCents);$("#lTax").textContent=money(e.taxCents);
-  /* delivery terms are the manager's to quote, so a zero here is not a promise of free */
-  var drop=state.service==="dropoff"&&e.serviceCents===0;
-  $("#lServiceL").textContent=drop?T.rDelivery:T.rService;$("#lService").textContent=drop?T.byPhone:money(e.serviceCents);
-  $("#pp").textContent=T.pp(money(e.perPersonCents));
-  var to={low:e.totalLowCents,high:e.totalHighCents};
-  function draw(){$("#tLow").textContent=money(shown.low);$("#tHigh").textContent=T.to+" "+money(shown.high);
-    $("#ebTotal").textContent=money(shown.low)+"–"+money(shown.high)}
-  if(instant||reduce||!window.gsap){shown.low=to.low;shown.high=to.high;draw();return}
-  gsap.to(shown,{low:to.low,high:to.high,duration:.55,ease:"power3.out",overwrite:true,onUpdate:draw});
-}
-
-function setGuests(n){n=parseInt(n,10);if(isNaN(n))return;state.guests=Math.max(CFG.minGuests,Math.min(CFG.maxGuests,n));sync()}
-$("#gMinus").onclick=function(){setGuests(state.guests-(state.guests>100?10:5))};
-$("#gPlus").onclick=function(){setGuests(state.guests+(state.guests>=100?10:5))};
-$("#gRange").oninput=function(){setGuests(this.value)};
-$("#guests").onchange=function(){setGuests(this.value)};
-$("#guests").onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();setGuests(this.value)}};
-
-$$("[data-pick]").forEach(function(b){b.onclick=function(){state.packageId=b.getAttribute("data-pick");state.pkTouched=true;sync();
-  $("#order").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}});
-
-/* ── menu suggestion (the only call that wakes the model) ── */
-var ideaSeq=0;
-function clearIdea(){ideaSeq++;$("#idea").hidden=true}
-$("#suggestBtn").onclick=function(){
-  var seq=++ideaSeq, idea=$("#idea"), txt=$("#ideaText"), btn=this;
-  idea.hidden=false;idea.classList.add("load");txt.textContent=T.thinking;btn.disabled=true;
-  /* a menu the guest picked by hand stays theirs; otherwise the kitchen may suggest one */
-  fetchJSON(API+"/api/catering/estimate",{method:"POST",body:JSON.stringify({guests:state.guests,occasion:state.occasion,packageId:state.pkTouched?state.packageId:undefined,service:state.service,
-    notes:$("#notes").value.trim()||undefined,lang:lang,wantSuggestion:true})},20000)
-  .then(function(r){if(seq!==ideaSeq)return;idea.classList.remove("load");
-    if(r&&r.ok&&r.suggestion&&r.suggestion.text){txt.textContent=r.suggestion.text;
-      if(r.suggestion.packageId&&PKS.indexOf(r.suggestion.packageId)>=0&&r.suggestion.packageId!==state.packageId){state.packageId=r.suggestion.packageId;syncControls();renderEstimate();save()}}
-    else txt.textContent=T.ideaErr})
-  .catch(function(){if(seq!==ideaSeq)return;idea.classList.remove("load");txt.textContent=T.ideaErr})
-  .then(function(){btn.disabled=false});
-};
 
 function fetchJSON(url,opt,ms){
   opt=opt||{};opt.headers=Object.assign({"content-type":"application/json"},opt.headers||{});
@@ -960,7 +1100,7 @@ function fetchJSON(url,opt,ms){
     .finally(function(){t&&clearTimeout(t)});
 }
 
-/* ── request ── */
+/* ── the request: name, phone, date and guests go to the catering inbox; a manager calls back ── */
 function tomorrow(){var d=new Date();d.setDate(d.getDate()+1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 $("#fDate").min=tomorrow();
 function uuid(){if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
@@ -968,63 +1108,43 @@ function uuid(){if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();
   b[6]=(b[6]&15)|64;b[8]=(b[8]&63)|128;var h=Array.prototype.map.call(b,function(x){return (x+256).toString(16).slice(1)}).join("");
   return h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20)}
 var attempt=null;
-function showErr(k,msg){var p=$('[data-err="'+k+'"]');if(!p)return;p.textContent=msg||"";p.hidden=!msg;var i=$("#f"+k.charAt(0).toUpperCase()+k.slice(1));if(i)i.setAttribute("aria-invalid",!!msg)}
+var FIELD={name:["fName","eName"],phone:["fPhone","ePhone"],eventDate:["fDate","eDate"],guests:["fGuests","eGuests"],notes:["fNotes","eNotes"]};
+function showErr(k,msg){var p=$('[data-err="'+k+'"]');if(!p)return;p.textContent=msg||"";p.hidden=!msg;$("#"+FIELD[k][0]).setAttribute("aria-invalid",!!msg)}
 $("#reqForm").addEventListener("submit",function(ev){
   ev.preventDefault();
-  var f={name:$("#fName").value.trim(),phone:$("#fPhone").value.trim(),date:$("#fDate").value,time:$("#fTime").value||undefined,
-    address:$("#fAddr").value.trim(),email:$("#fEmail").value.trim()||undefined,website:$("#fWeb").value||undefined};
+  var g=$("#fGuests").value.trim();
+  var f={name:$("#fName").value.trim(),phone:$("#fPhone").value.trim(),eventDate:$("#fDate").value,guests:/^\d+$/.test(g)?parseInt(g,10):NaN,
+    notes:$("#fNotes").value.trim()||undefined,lang:lang,website:$("#fWeb").value||undefined};
   var bad=false, first=null;
-  function chk(k,ok,msg,id){showErr(k,ok?"":msg);if(!ok){bad=true;first=first||id}}
-  chk("name",f.name.length>=2,T.eName,"fName");
-  chk("phone",f.phone.replace(/\D/g,"").length>=10,T.ePhone,"fPhone");
-  chk("date",!!f.date&&f.date>=tomorrow(),T.eDate,"fDate");
-  chk("address",f.address.length>=3,T.eAddr,"fAddr");
-  chk("email",!f.email||/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(f.email),T.eEmail,"fEmail");
+  function chk(k,ok){showErr(k,ok?"":T[FIELD[k][1]]);if(!ok){bad=true;first=first||FIELD[k][0]}}
+  chk("name",f.name.length>=2);
+  chk("phone",f.phone.replace(/\D/g,"").length>=10);
+  chk("eventDate",!!f.eventDate&&f.eventDate>=tomorrow());
+  chk("guests",f.guests>=1&&f.guests<=5000);
+  chk("notes",!f.notes||f.notes.length<=600);
   if(bad){$("#"+first).focus();return}
-  var body=Object.assign({guests:state.guests,occasion:state.occasion,packageId:state.packageId,service:state.service,
-    notes:$("#notes").value.trim()||undefined,lang:lang},f);
-  var key=JSON.stringify(body);
+  var key=JSON.stringify(f);
   if(!attempt||attempt.key!==key)attempt={key:key,id:uuid()};
   var btn=$("#submitBtn"), err=$("#sendErr");btn.disabled=true;btn.firstChild.textContent=T.sending;err.hidden=true;
   fetchJSON(API+"/api/catering/leads",{method:"POST",headers:{"Idempotency-Key":attempt.id},body:key},20000)
   .then(function(r){
     if(r&&r.ok){done(r);return}
-    /* the server explains what it refused; say it rather than a generic error */
-    err.textContent=r&&r._status===429?T.rate:(r&&(r.code==="VALIDATION"||r.code==="CATERING_UNAVAILABLE")&&r.error?r.error:T.sendErr);err.hidden=false})
+    /* the server names the fields it refused: show our own words under each one */
+    if(r&&r._status===400&&r.fields&&typeof r.fields==="object"){var ks=Object.keys(r.fields).filter(function(k){return FIELD[k]});
+      if(ks.length){ks.forEach(function(k){showErr(k,T[FIELD[k][1]])});$("#"+FIELD[ks[0]][0]).focus();return}}
+    err.textContent=r&&r._status===429?T.rate:T.sendErr;err.hidden=false})
   .catch(function(){err.textContent=T.sendErr;err.hidden=false})
   .then(function(){if(document.body.contains(btn)){btn.disabled=false;btn.firstChild.textContent=T.send}});
 });
 function done(r){
   var c=$("#contact");c.innerHTML="";
-  var box=document.createElement("div");box.className="done";box.setAttribute("role","status");box.tabIndex=-1;
-  var st=document.createElement("span");st.className="received";st.textContent=T.received;
-  var p=document.createElement("p");var parts=T.doneP("\u0001").split("\u0001");
-  p.appendChild(document.createTextNode(parts[0]));var b=document.createElement("span");b.className="ref";b.textContent=r.reference||"";p.appendChild(b);p.appendChild(document.createTextNode(parts[1]||""));
-  var call=document.createElement("p");call.textContent=r.notified===false?T.doneCallNow:T.doneCall;
-  var ph=document.createElement("div");ph.className="phones";
-  [["20th Ave","+17182320525","(718) 232-0525"],["Coney Island Ave","+17182338333","(718) 233-8333"],["Emmons Ave","+17182474343","(718) 247-4343"]].forEach(function(k){
-    var a=document.createElement("a");a.href="tel:"+k[1];a.textContent=k[0]+" "+k[2];ph.appendChild(a)});
-  [st,p,call,ph].forEach(function(n){box.appendChild(n)});c.appendChild(box);box.focus({preventScroll:true});
-  store("lx_catering_done",r.reference||"1");
+  var box=el("div","done");box.setAttribute("role","status");box.tabIndex=-1;
+  var st=el("span","received",T.received);
+  var p=el("p"),parts=T.doneP("\u0001").split("\u0001");
+  p.appendChild(document.createTextNode(parts[0]));p.appendChild(el("span","ref",r.reference||""));p.appendChild(document.createTextNode(parts[1]||""));
+  var call=el("p");call.appendChild(document.createTextNode(T.doneCall+" "));var a=el("a","tel",PHONE);a.href="tel:"+TEL;call.appendChild(a);
+  [st,p,call].forEach(function(n){box.appendChild(n)});c.appendChild(box);box.focus({preventScroll:true});
   if(window.gsap&&!reduce)gsap.from(st,{scale:1.6,autoAlpha:0,rotation:-14,duration:.5,ease:"expo.out"});
-}
-
-/* ── live config: prices follow the server ── */
-fetchJSON(API+"/api/catering/config",{method:"GET",headers:{}},8000).then(function(c){
-  if(!c||!c.ok)return;
-  if(c.packages&&c.packages.forEach){c.packages.forEach(function(p){if(p&&p.id in CFG.packages&&p.perGuestCents>0)CFG.packages[p.id]=p.perGuestCents})}
-  if(c.services&&c.services.forEach){c.services.forEach(function(s){if(s&&CFG.services[s.id])Object.keys(s).forEach(function(k){if(k!=="id"&&typeof s[k]==="number")CFG.services[s.id][k]=s[k]})})}
-  ["minGuests","maxGuests","taxRate","highMultiplier","roundToCents"].forEach(function(k){if(typeof c[k]==="number")CFG[k]=c[k]});
-  $("#guests").min=$("#gRange").min=CFG.minGuests;$("#guests").max=$("#gRange").max=CFG.maxGuests;
-  paint();
-}).catch(function(){});
-
-/* ── phone total bar: shown while the event fields are on screen and the bill is not ── */
-if("IntersectionObserver" in window){
-  var vis={form:false,rc:false}, bar=$("#estbar");
-  var bo=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id==="estForm"?"form":"rc"]=e.isIntersecting});
-    bar.classList.toggle("on",vis.form&&!vis.rc)},{threshold:0});
-  bo.observe($("#estForm"));bo.observe($(".receipt"));
 }
 
 /* ── reveals ── */
@@ -1074,7 +1194,7 @@ function setTable(){
     .from(".menu-card",{y:-46,rotation:5,scale:1.06,autoAlpha:0,duration:1.1,ease:"expo.out"},.55);
   /* first visit: the table waits, laid but empty, while the ingredients are sliced over it */
   if(wantGame()){gamePlayed=true;tl.addPause(1.7,function(){game(tl)});dishAt=1.75}
-  [".d-laghman",".d-noodles",".d-dapanji",".d-tomatoes",".d-spoon"].forEach(function(sel,i){
+  [".d-plov",".d-canape",".d-veg",".d-beef",".d-sliders",".d-salmon",".d-mozz"].forEach(function(sel,i){
     var el=$(sel);if(!el||getComputedStyle(el).display==="none")return;
     tl.from(el,{y:-34,scale:1.12,rotation:i%2?7:-7,autoAlpha:0,duration:1,ease:"expo.out"},dishAt+i*.16);
   });
@@ -1316,7 +1436,9 @@ function paintResult(){
   var p=$("#mapResultText"),u=$("#mapUse"),r=res;p.textContent="";
   if(!r){p.textContent=T.mapHint;u.hidden=true;return}
   if(r.trip){var b=document.createElement("b");b.textContent=(r.example?T.mapExample+": ":"")+(r.hood!=null?HOODS[r.hood][lang]:r.label);
-    p.appendChild(b);p.appendChild(document.createTextNode(" — "+T.mapResult(KIT[r.k].name,r.mi,r.min)))}
+    p.appendChild(b);p.appendChild(document.createTextNode(" — "+T.mapResult(KIT[r.k].name,r.mi,r.min)));
+    /* the owner's rule: free within 2 miles, anything farther is agreed by phone */
+    var free=parseFloat(r.mi)<=2;p.appendChild(el("span","vd"+(free?"":" far"),free?T.mapFree:T.mapFar))}
   var sm=document.createElement("small");sm.textContent=T[r.trip?"mapSmall":r.msg];p.appendChild(sm);
   u.hidden=!r.use;if(!r.used){u.disabled=false;u.textContent=T.mapUse}else u.textContent=T.mapUsed;
 }
@@ -1373,9 +1495,10 @@ $("#mapForm").addEventListener("submit",function(e){
   go({lat:c[0],lng:c[1],label:z,zip:z});
 });
 $("#mapUse").onclick=function(){
-  /* fill the address only if it's empty or still holds what the map put there */
-  var a=$("#fAddr");if(dest&&(!a.value.trim()||a.value===autoAddr)){autoAddr=dest.label===dest.zip?dest.zip:dest.label+", Brooklyn "+dest.zip;a.value=autoAddr}
+  /* the place goes into the note, only if it's empty or still holds what the map put there */
+  var a=$("#fNotes");if(dest&&(!a.value.trim()||a.value===autoAddr)){autoAddr=T.eventAt(dest.label===dest.zip?dest.zip:dest.label+", Brooklyn "+dest.zip);a.value=autoAddr}
   if(res)res.used=true;this.textContent=T.mapUsed;this.disabled=true;
+  $("#order").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
 };
 renderChips();
 
@@ -1384,9 +1507,8 @@ function showTip(g){
   var k=KIT[g.getAttribute("data-k")], tip=$("#mapTip"), fr=$("#mapFrame").getBoundingClientRect(), r=g.querySelector(".k-dot").getBoundingClientRect();
   tip.innerHTML="";var b=document.createElement("b");b.textContent=k.full;var s1=document.createElement("span");s1.textContent=k.addr;
   var links=document.createElement("div");links.className="tip-links";
-  var call=document.createElement("a");call.href="tel:"+k.tel;call.textContent=T.tipCall+" "+k.phone;
   var way=document.createElement("a");way.href="https://www.google.com/maps/search/?api=1&query=Laghman+Express+"+k.q;way.target="_blank";way.rel="noopener";way.textContent=T.tipWay;
-  links.appendChild(call);links.appendChild(way);[b,s1,links].forEach(function(n){tip.appendChild(n)});
+  links.appendChild(way);[b,s1,links].forEach(function(n){tip.appendChild(n)});
   tip.style.left=Math.min(Math.max(r.left+r.width/2-fr.left,130),fr.width-130)+"px";tip.style.top=(r.top-fr.top)+"px";tip.hidden=false;
 }
 function hideTip(){var t=$("#mapTip");if(t)t.hidden=true}
