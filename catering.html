@@ -267,7 +267,18 @@ img{max-width:100%;display:block}
 .fm-box .fm-pic{margin:0;width:100%;max-width:460px;justify-self:center}
 .fm-lead{font-family:var(--display);font-size:clamp(1.15rem,1.8vw,1.4rem);line-height:1.35;color:#10261a}
 .fm-kinds{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 1.4rem;padding:0}
-.fm-kinds li{padding:.4rem .85rem;border-radius:100px;background:var(--card);border:1px solid var(--rule);font-size:.88rem}
+.fm-kinds button{padding:.4rem .85rem;border-radius:100px;background:var(--card);border:1px solid var(--rule);font-size:.88rem;color:inherit;cursor:pointer;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.fm-kinds button:hover{border-color:var(--pine)}
+.fm-kinds button[aria-pressed="true"]{background:var(--pine);color:var(--cream);border-color:var(--pine)}
+/* lunch boxes: the owner's photos one per slide, swiped or stepped with the arrows */
+.lb-gal{width:100%;max-width:460px;justify-self:center;min-width:0}
+.lb-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:8px}
+.lb-track::-webkit-scrollbar{display:none}
+.lb-track:focus-visible{outline:2px solid var(--pine);outline-offset:4px}
+.lb-track .fm-pic{margin:0;scroll-snap-align:center}
+.lb-ctl{justify-content:center;align-items:center;gap:1rem;margin-top:.5rem}
+.lb-count{min-width:3.4em;text-align:center;font-size:.86rem;color:var(--on-paper2);font-variant-numeric:tabular-nums}
 .fm-tiers{display:grid;border-top:2px solid var(--on-paper)}
 .fm-tiers div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--rule);font-size:.95rem}
 .fm-tiers b{font-family:var(--display);font-size:1.2rem;font-weight:600;color:#10261a;font-variant-numeric:tabular-nums}
@@ -667,7 +678,7 @@ var TEL="+17182474343", PHONE="(718) 247-4343";
 /* The catering menu as printed in the restaurant's own price list, prices in cents.
    t: half and full tray · q: [pieces, price] · s: [guests served, price]; then calories and what they are per (grams, "pc", "srv"). */
 var MENU=[
- {id:"boxes",pic:"lunch-box",box:[[20,50,1999],[51,100,1799],[101,0,1599]]},
+ {id:"boxes",pic:"lunch-box-laghman-dumplings",box:[[20,50,1999],[51,100,1799],[101,0,1599]]},
  {id:"salads",pic:"tropical-shrimp-salad",tray:true,items:[
   ["farmers-salad",{t:[2999,4999]},"180–260",200],["caesar-salad",{t:[2999,4999]},"300–400",200],
   ["black-fungus-salad",{t:[3299,5299]},"100–180",200],["smashed-cucumber-salad",{t:[3299,5299]},"80–150",200],
@@ -694,6 +705,11 @@ var MENU=[
  {id:"sand",pic:"salmon-sandwich",items:[
   ["salmon-sandwich",{q:[[6,2899],[12,5399]]},"225","pc"],["fried-chicken-sandwich",{q:[[6,2799],[12,5299]]},"250","pc"],
   ["pastrami-sandwich",{q:[[6,2999],[12,5499]]},"180","pc"],["spring-rolls",{q:[[10,1999],[20,3899]]},"70","pc"]]}];
+
+/* lunch box photos from the owner (17.11), in his order; the number is the dish in T.boxKinds:
+   0 laghman, 1 dapanji, 2 plov, 3 manti, 4 kuurdak */
+var LB=[["lunch-box-laghman-dumplings",0],["lunch-box-laghman-fries",0],["lunch-box-manti",3],["lunch-box-plov",2],
+  ["lunch-box-kuurdak",4],["lunch-box-dapanji-rice",1],["lunch-box-dapanji-veg-rice",1]], lbAt=0;
 
 var STR={
 en:{back:"← Main site",
@@ -1049,6 +1065,28 @@ function priceLine(o){
 }
 function calories(r,per){return per==="pc"?T.calPc(r):per==="srv"?T.calSrv(r):T.calG(r,per)}
 var spyIO=null;
+/* the lunch box photos: a snap-scrolling strip with arrows and a count; the dish chips light up with the photo shown */
+function lunchGallery(){
+  var g=el("div","lb-gal"),tr=el("div","lb-track"),ctl=el("div","cr-nav lb-ctl"),pv=el("button",null,"\u2190"),cnt=el("span","lb-count"),nx=el("button",null,"\u2192");
+  g.setAttribute("role","group");g.setAttribute("aria-roledescription","carousel");g.setAttribute("aria-label",T.cat.boxes);
+  tr.id="lbTrack";tr.tabIndex=0;
+  LB.forEach(function(p,i){var f=el("div","fm-pic"),im=photo(p[0],T.cat.boxes+": "+T.boxKinds[p[1]]);if(i===0)im.loading="eager";
+    f.setAttribute("role","group");f.setAttribute("aria-roledescription","slide");f.setAttribute("aria-label",(i+1)+" / "+LB.length);f.appendChild(im);tr.appendChild(f)});
+  pv.type=nx.type="button";pv.id="lbPrev";nx.id="lbNext";cnt.id="lbCount";cnt.setAttribute("aria-live","polite");
+  pv.setAttribute("aria-label",T.prev);nx.setAttribute("aria-label",T.next);
+  pv.onclick=function(){lbGo(lbAt-1)};nx.onclick=function(){lbGo(lbAt+1)};
+  [pv,cnt,nx].forEach(function(x){ctl.appendChild(x)});g.appendChild(tr);g.appendChild(ctl);
+  var tick=0;tr.addEventListener("scroll",function(){if(tick)return;tick=requestAnimationFrame(function(){tick=0;lbSync()})},{passive:true});
+  /* after a language switch the gallery is rebuilt on the same photo */
+  requestAnimationFrame(function(){tr.scrollLeft=lbAt*tr.clientWidth;lbSync()});
+  return g;
+}
+function lbGo(i){var tr=$("#lbTrack");if(!tr||i<0||i>=LB.length)return;tr.scrollTo({left:i*tr.clientWidth,behavior:reduce?"auto":"smooth"})}
+function lbSync(){var tr=$("#lbTrack");if(!tr||!tr.clientWidth)return;
+  lbAt=Math.max(0,Math.min(LB.length-1,Math.round(tr.scrollLeft/tr.clientWidth)));
+  $("#lbCount").textContent=(lbAt+1)+" / "+LB.length;$("#lbPrev").disabled=lbAt===0;$("#lbNext").disabled=lbAt===LB.length-1;
+  document.querySelectorAll(".fm-kinds button").forEach(function(b){b.setAttribute("aria-pressed",String(+b.getAttribute("data-k")===LB[lbAt][1]))});
+}
 function renderMenu(){
   var nav=$("#fmNav"),box=$("#fmCats"),D=DISH[lang];nav.innerHTML="";box.innerHTML="";
   MENU.forEach(function(c){
@@ -1056,9 +1094,10 @@ function renderMenu(){
     var s=el("section","fm-cat");s.id="fm-"+c.id;s.setAttribute("aria-labelledby","fmh-"+c.id);
     var hd=el("header"),h=el("h3",null,T.cat[c.id]);h.id="fmh-"+c.id;hd.appendChild(h);if(c.tray)hd.appendChild(el("p",null,T.trayNote));s.appendChild(hd);
     if(c.box){
-      var w=el("div","fm-box"),f=el("div","fm-pic");f.appendChild(photo(c.pic,T.cat.boxes));w.appendChild(f);
+      var w=el("div","fm-box");w.appendChild(lunchGallery());
       var tx=el("div");tx.appendChild(el("p","fm-lead",T.boxP));
-      var ul=el("ul","fm-kinds");T.boxKinds.forEach(function(k){ul.appendChild(el("li",null,k))});tx.appendChild(ul);
+      var ul=el("ul","fm-kinds");T.boxKinds.forEach(function(k,ki){var li=el("li"),b=el("button",null,k);b.type="button";b.setAttribute("data-k",ki);
+        b.setAttribute("aria-pressed","false");b.onclick=function(){lbGo(LB.findIndex(function(p){return p[1]===ki}))};li.appendChild(b);ul.appendChild(li)});tx.appendChild(ul);
       var tb=el("div","fm-tiers");c.box.forEach(function(r){var row=el("div");row.appendChild(el("span",null,T.boxTier(r[0],r[1])));
         var pr=el("span");pr.appendChild(el("b",null,cents(r[2])));pr.appendChild(document.createTextNode(" "+T.each));row.appendChild(pr);tb.appendChild(row)});
       tx.appendChild(tb);w.appendChild(tx);s.appendChild(w);
