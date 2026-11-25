@@ -423,12 +423,12 @@
      locations. Both live outside React's tree, so a re-render can only drop
      them, never break them; catering() puts back whatever is missing. */
   var CAT = {
-    en: { nav: "Catering", eyebrow: "Laghman Express", h: "Catering for 10 to 400 guests",
-      p: "Hand-pulled laghman, dapanji and plov from our Brooklyn kitchens. See the menus and price your event in a minute.", btn: "Order catering" },
-    ru: { nav: "Кейтеринг", eyebrow: "Laghman Express", h: "Кейтеринг на компанию до 400 гостей",
-      p: "Лагман ручной тяги, дапанджи и плов с наших кухонь в Бруклине. Посмотрите меню и рассчитайте стоимость за минуту.", btn: "Заказать кейтеринг" },
-    zh: { nav: "宴席外送", eyebrow: "Laghman Express", h: "宴席外送，10 至 400 位",
-      p: "手工拉面、大盘鸡和抓饭，由我们布鲁克林的厨房烹制。查看菜单，一分钟估算费用。", btn: "预订宴席" }
+    en: { nav: "Catering", eyebrow: "Laghman Express", h: "Catering for your gathering",
+      p: "Hand-pulled laghman and Uzbek plov, canapés, salads and party platters, made for sharing. See the menu and send a request: our manager will call you back.", btn: "Catering" },
+    ru: { nav: "Кейтеринг", eyebrow: "Laghman Express", h: "Кейтеринг для вашего праздника",
+      p: "Лагман ручной тяги и узбекский плов, канапе, салаты и закуски для большой компании. Посмотрите меню и оставьте заявку — менеджер перезвонит.", btn: "Кейтеринг" },
+    zh: { nav: "宴席外送", eyebrow: "Laghman Express", h: "为您的聚会提供宴席外送",
+      p: "手工拉面、乌兹别克抓饭、精致小食、沙拉和派对拼盘，适合分享。查看菜单并提交预订，经理会给您回电。", btn: "宴席外送" }
   };
   function catering() {
     var t = CAT[lang()] || CAT.en, href = BASE + "catering";
