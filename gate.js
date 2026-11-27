@@ -419,8 +419,8 @@
     }).observe(document.body, { childList: true, subtree: true });
   }
 
-  /* Catering (2026-10): a nav link and one invitation band before the
-     locations. Both live outside React's tree, so a re-render can only drop
+  /* Catering (2026-10): a nav link and one invitation band right under the
+     menu, before the kitchen clips (moved up 27.11; was before the locations). Both live outside React's tree, so a re-render can only drop
      them, never break them; catering() puts back whatever is missing. */
   var CAT = {
     en: { nav: "Catering", eyebrow: "Laghman Express", h: "Catering for your gathering",
@@ -495,7 +495,9 @@
       }
       if (a.textContent !== t.nav) a.textContent = t.nav;
     });
-    var where = document.getElementById("where");
+    /* the band's anchor: the clips section that follows the menu; the
+       locations if that section is ever missing */
+    var where = document.getElementById("kitchen") || document.getElementById("where");
     if (!where || !where.parentNode) return;
     var band = document.querySelector(".lx-catband");
     if (!band) {
