@@ -449,11 +449,22 @@
         ".lx-catband h2{font-family:Fraunces,'Playfair Display','Noto Serif SC',Georgia,serif;font-weight:600;letter-spacing:-.03em;" +
         "font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.06;margin:.8rem 0 .8rem;color:#f6f1e4;text-wrap:balance}" +
         ".lx-catband p{margin:0 0 1.6rem;max-width:38ch;font-size:1.04rem;color:rgba(246,241,228,.78)}" +
-        ".lx-catband__btn{display:inline-flex;align-items:center;gap:.7rem;padding:.55rem .55rem .55rem 1.35rem;border-radius:100px;background:#e0b25c;color:#22160a;" +
-        "font:600 .98rem/1 'Instrument Sans',system-ui,sans-serif;text-decoration:none;min-height:50px;transition:transform .5s cubic-bezier(.32,.72,0,1),background .3s}" +
-        ".lx-catband__btn i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(34,22,10,.12);font-style:normal;transition:transform .5s cubic-bezier(.32,.72,0,1)}" +
-        ".lx-catband__btn:hover{background:#f0d49a}.lx-catband__btn:hover i{transform:translateX(3px)}" +
-        ".lx-catband__btn:focus-visible{outline:2px solid #e0b25c;outline-offset:3px}" +
+        /* the one thing to press in this band: big, bright gold, a warm glow
+           and a ring that breathes a few times once the band is on screen */
+        ".lx-catband__btn{position:relative;display:inline-flex;align-items:center;justify-content:space-between;gap:1.1rem;min-width:300px;padding:.6rem .6rem .6rem 2.2rem;border-radius:100px;" +
+        "background:linear-gradient(180deg,#ffd983 0%,#f6b73c 100%);color:#1d1307;" +
+        "font:700 1.32rem/1 'Instrument Sans',system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;min-height:68px;" +
+        "box-shadow:0 16px 40px -12px rgba(246,183,60,.75),0 0 0 1px rgba(255,228,165,.6) inset,0 1px 0 rgba(255,255,255,.5) inset;" +
+        "transition:transform .5s cubic-bezier(.32,.72,0,1),box-shadow .4s,filter .3s}" +
+        ".lx-catband__btn::after{content:'';position:absolute;inset:-2px;border-radius:inherit;border:2px solid rgba(255,212,120,.8);opacity:0;pointer-events:none}" +
+        ".lx-catband.in .lx-catband__btn::after{animation:lxCatRing 2.4s cubic-bezier(.16,1,.3,1) .9s 4}" +
+        "@keyframes lxCatRing{0%{opacity:.85;transform:scale(1)}100%{opacity:0;transform:scale(1.22,1.5)}}" +
+        ".lx-catband__btn i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#1d1307;color:#ffd983;" +
+        "font-style:normal;font-size:1.3rem;transition:transform .5s cubic-bezier(.32,.72,0,1)}" +
+        ".lx-catband__btn:hover{transform:translateY(-2px);filter:brightness(1.06);" +
+        "box-shadow:0 22px 48px -12px rgba(246,183,60,.9),0 0 0 1px rgba(255,228,165,.7) inset,0 1px 0 rgba(255,255,255,.55) inset}" +
+        ".lx-catband__btn:hover i{transform:translateX(4px)}.lx-catband__btn:active{transform:scale(.98)}" +
+        ".lx-catband__btn:focus-visible{outline:3px solid #ffd983;outline-offset:4px}" +
         ".lx-catband__plate{position:absolute;z-index:1;height:auto;opacity:0;transform:translateY(-26px) scale(1.1);" +
         "filter:drop-shadow(0 22px 26px rgba(3,8,5,.5)) drop-shadow(0 4px 6px rgba(3,8,5,.4));" +
         "transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .6s}" +
@@ -465,8 +476,10 @@
         ".lx-catband::after{background:linear-gradient(180deg,#0d1510 0,#0d1510 40%,rgba(13,21,16,.3) 70%,rgba(13,21,16,.2))}" +
         ".lx-catband::before{top:50%;bottom:4%}" +
         ".lx-catband__plate.a{width:58vw;right:auto;left:-6vw;top:auto;bottom:1.5rem}" +
-        ".lx-catband__plate.b{width:54vw;right:-10vw;bottom:-1rem}}" +
-        "@media(prefers-reduced-motion:reduce){.lx-catband__plate{opacity:1;transform:none;transition:none}}";
+        ".lx-catband__plate.b{width:54vw;right:-10vw;bottom:-1rem}" +
+        ".lx-catband__btn{display:flex;width:100%;min-width:0;max-width:440px;min-height:64px;font-size:1.2rem}}" +
+        "@media(prefers-reduced-motion:reduce){.lx-catband__plate{opacity:1;transform:none;transition:none}" +
+        ".lx-catband.in .lx-catband__btn::after{animation:none}}";
       document.head.appendChild(css);
     }
     [".hdr__nav", ".mnav"].forEach(function (sel) {
